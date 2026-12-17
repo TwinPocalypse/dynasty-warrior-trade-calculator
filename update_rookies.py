@@ -46,18 +46,10 @@ def run(rows,ids):
     if not source_date: raise ValueError('Missing source date')
     if old.get('source_date','')>source_date: raise ValueError('Older upstream snapshot')
     out=dict(source='DynastyProcess / FantasyPros',source_date=source_date,retrieved=STAMP,scale=max(r['value'] for r in players),players=players,picks=picks)
-    boards=[]; upcoming=NOW.year+(NOW.month>=8)
-    for y in range(upcoming-1,upcoming+3):
-        p=ROOT/f'rookies-{y}.json'; prev=read(p); oldrows={r['id']:r for r in prev.get('prospects',[])}; ranked=sorted((r for r in players if r['year']==y and r['rank'] is not None),key=lambda r:r['rank']); prospects=[]
-        for i,r in enumerate(ranked,1):
-            key='dp:'+r['key']; before=oldrows.get(key,{})
-            prospects.append(dict(id=key,name=r['name'],pos=r['pos'],rank=i,previous_rank=before.get('previous_rank') if before.get('rank')==i else before.get('rank'),source_count=1,sources={'DynastyProcess / FantasyPros':r['rank']},sleeper_id=r['id'],nfl_team=r['team']))
-        if not prospects:
-            if not p.exists(): boards.append((p,dict(year=y,status='Awaiting upstream draft class coverage',prospects=[])))
-            continue
-        if prev.get('source')=='DynastyProcess' and len(prospects)<len(oldrows)*.7: raise ValueError('Rookie coverage fell sharply')
-        boards.append((p,dict(year=y,source='DynastyProcess',status='FantasyPros-derived rank within upstream draft year; eligibility not independently verified',updated=source_date,prospects=prospects)))
     publish(path,out,lambda x:{k:v for k,v in x.items() if k!='retrieved'})
-    for p,b in boards: publish(p,b,lambda x:x)
+    upcoming=NOW.year+(NOW.month>=8)
+    for y in range(upcoming-1,upcoming+3):
+        p=ROOT/f'rookies-{y}.json'
+        if not p.exists(): publish(p,dict(year=y,status='Awaiting upstream draft class coverage',prospects=[]),lambda x:x)
     print(f'Validated {len(players)} players, {len(picks)} picks; upstream {source_date}')
 if __name__=='__main__': run(fetch('values.csv'),fetch('db_playerids.csv'))
