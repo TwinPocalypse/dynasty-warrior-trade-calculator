@@ -3,7 +3,7 @@ name: Refresh rookie boards
 on:
   workflow_dispatch:
   schedule:
-    - cron: '23 10 * * *'
+    - cron: '23 10 * * 0'
   push:
     branches: [main]
 permissions:
