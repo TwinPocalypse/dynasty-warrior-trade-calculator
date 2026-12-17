@@ -1,38 +1,58 @@
-"""Publish authorized JSON feeds; no scraping or invented rankings."""
-import json, os, pathlib, datetime, urllib.request, statistics
-root=pathlib.Path(__file__).parent; data=root/'data'; data.mkdir(exist_ok=True)
-now=datetime.datetime.now(datetime.timezone.utc); year=now.year+(now.month>=8)
-for y in range(year,year+3):
- p=data/f'rookies-{y}.json'
- if not p.exists(): p.write_text(json.dumps({'year':y,'status':'Awaiting verified prospect data','prospects':[]},indent=2)+'\n')
-urls=json.loads(os.getenv('ROOKIE_FEEDS','[]'))
-if not urls: print('No authorized feeds configured; existing boards retained.'); raise SystemExit(0)
-feeds=[]
-for url in urls:
- if not url.startswith('https://'): raise ValueError('HTTPS required')
- with urllib.request.urlopen(url,timeout=30) as f: feeds.append(json.load(f))
-for y in sorted({int(f['year']) for f in feeds}):
- rows={}; names=set()
- for f in [f for f in feeds if int(f['year'])==y]:
-  source=f['source']; assert source not in names; names.add(source); seen=set()
-  for r in f['prospects']:
-   key=r['id']; assert key not in seen and r['pos'] in ['QB','RB','WR','TE']; seen.add(key)
-   x=rows.setdefault(key,{'id':key,'name':r['name'],'pos':r['pos'],'sources':{}})
-   assert x['name']==r['name'] and x['pos']==r['pos']
-   if r.get('rank') is not None:
-    rank=r['rank']; assert isinstance(rank,int) and rank>0; x['sources'][source]=rank
-   for k in ['school','college','combine','nfl_team','nfl_pick','sleeper_id','scouting']:
-    if r.get(k) is not None: x[k]=r[k]
- if not rows: raise ValueError('Empty feed; retain prior board')
- p=data/f'rookies-{y}.json'; old=json.loads(p.read_text()) if p.exists() else {}; prior={r['id']:r.get('rank') for r in old.get('prospects',[])}
- if len(rows)<len(prior)*.7: raise ValueError('Coverage fell sharply; review feed')
- ranked=sorted(rows.values(),key=lambda r:statistics.mean(r['sources'].values()) if r['sources'] else float('inf')); i=0
- for r in ranked:
-  r['source_count']=len(r['sources']); r['rank']=None
-  if r['source_count']: i+=1; r['rank']=i
-  r['previous_rank']=prior.get(r['id'])
- out={'year':y,'status':'Mean available source ranks; coverage varies','updated':now.isoformat(),'prospects':ranked}
- if old.get('prospects')==ranked: continue
- if p.exists():
-  snap=data/'snapshots'; snap.mkdir(exist_ok=True); (snap/f'{y}-{now:%Y%m%dT%H%M%S}.json').write_text(p.read_text())
- p.write_text(json.dumps(out,indent=2)+'\n')
+"""Refresh DynastyProcess single-QB values and observed draft classes. Fail closed."""
+import csv, datetime as dt, io, json, pathlib, re, urllib.request, math
+ROOT=pathlib.Path(__file__).parent/'data'; ROOT.mkdir(exist_ok=True)
+BASE='https://raw.githubusercontent.com/dynastyprocess/data/master/files/'
+NOW=dt.datetime.now(dt.timezone.utc); STAMP=NOW.isoformat()
+def fetch(name):
+    with urllib.request.urlopen(BASE+name,timeout=45) as f:
+        return list(csv.DictReader(io.StringIO(f.read().decode('utf-8-sig'))))
+def read(p): return json.loads(p.read_text()) if p.exists() else {}
+def num(x):
+    try:
+        n=float(x); return n if math.isfinite(n) and n>=0 else None
+    except (TypeError,ValueError): return None
+def ident(x): return str(x or '').strip().removesuffix('.0')
+def publish(p,obj,compare):
+    old=read(p)
+    if compare(old)==compare(obj): return
+    if p.exists():
+        folder=ROOT/'snapshots'; folder.mkdir(exist_ok=True)
+        (folder/f'{p.stem}-{NOW:%Y%m%dT%H%M%S}.json').write_text(p.read_text())
+    tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(obj,indent=2,ensure_ascii=False)+'\n'); tmp.replace(p)
+def run(rows,ids):
+    if not rows or not {'player','pos','value_1qb','draft_year','fp_id','ecr_1qb','scrape_date'}<=rows[0].keys(): raise ValueError('Unexpected values schema')
+    if not ids or not {'fp_id','sleeper_id'}<=ids[0].keys(): raise ValueError('Unexpected ID schema')
+    mapping={}
+    for r in ids:
+        f,s=ident(r['fp_id']),ident(r['sleeper_id'])
+        if f and s.isdigit(): mapping.setdefault(f,set()).add(s)
+    path=ROOT/'dynastyprocess.json'; old=read(path); prior={r['key']:r for r in old.get('players',[])}; players=[]; picks=[]; seen=set()
+    for r in rows:
+        value=num(r['value_1qb']); name=r['player'].strip(); pos=r['pos'].strip().upper(); fp=ident(r['fp_id']); rank=num(r['ecr_1qb'])
+        if not name or value is None: continue
+        if pos in ('QB','RB','WR','TE'):
+            key=fp or name+'|'+pos
+            if key in seen: raise ValueError('Duplicate player '+key)
+            seen.add(key); matches=mapping.get(fp,set()); year=num(r['draft_year']); prev=prior.get(key,{})
+            players.append(dict(key=key,id=next(iter(matches)) if len(matches)==1 else None,name=name,pos=pos,value=value,rank=rank,previous_rank=prev.get('previous_rank') if prev.get('rank')==rank else prev.get('rank'),year=int(year) if year else None,team=r.get('team')))
+        elif pos=='PICK' or re.search(r'\b20\d\d\b',name): picks.append(dict(name=name,value=value))
+    if len(players)<max(100,len(prior)*.7) or len(picks)<max(3,len(old.get('picks',[]))*.7): raise ValueError('Coverage too low; retaining previous dataset')
+    dates=sorted({r['scrape_date'] for r in rows if r['scrape_date']}); source_date=dates[-1] if dates else None
+    if not source_date: raise ValueError('Missing source date')
+    if old.get('source_date','')>source_date: raise ValueError('Older upstream snapshot')
+    out=dict(source='DynastyProcess / FantasyPros',source_date=source_date,retrieved=STAMP,scale=max(r['value'] for r in players),players=players,picks=picks)
+    boards=[]; upcoming=NOW.year+(NOW.month>=8)
+    for y in range(upcoming-1,upcoming+3):
+        p=ROOT/f'rookies-{y}.json'; prev=read(p); oldrows={r['id']:r for r in prev.get('prospects',[])}; ranked=sorted((r for r in players if r['year']==y and r['rank'] is not None),key=lambda r:r['rank']); prospects=[]
+        for i,r in enumerate(ranked,1):
+            key='dp:'+r['key']; before=oldrows.get(key,{})
+            prospects.append(dict(id=key,name=r['name'],pos=r['pos'],rank=i,previous_rank=before.get('previous_rank') if before.get('rank')==i else before.get('rank'),source_count=1,sources={'DynastyProcess / FantasyPros':r['rank']},sleeper_id=r['id'],nfl_team=r['team']))
+        if not prospects:
+            if not p.exists(): boards.append((p,dict(year=y,status='Awaiting upstream draft class coverage',prospects=[])))
+            continue
+        if prev.get('source')=='DynastyProcess' and len(prospects)<len(oldrows)*.7: raise ValueError('Rookie coverage fell sharply')
+        boards.append((p,dict(year=y,source='DynastyProcess',status='FantasyPros-derived rank within upstream draft year; eligibility not independently verified',updated=source_date,prospects=prospects)))
+    publish(path,out,lambda x:{k:v for k,v in x.items() if k!='retrieved'})
+    for p,b in boards: publish(p,b,lambda x:x)
+    print(f'Validated {len(players)} players, {len(picks)} picks; upstream {source_date}')
+if __name__=='__main__': run(fetch('values.csv'),fetch('db_playerids.csv'))
