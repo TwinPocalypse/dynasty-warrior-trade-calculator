@@ -1,0 +1,788 @@
+{
+  "year": 2026,
+  "source": "DynastyProcess",
+  "status": "FantasyPros-derived rank within upstream draft year; eligibility not independently verified",
+  "updated": "2026-12-11",
+  "prospects": [
+    {
+      "id": "dp:25403",
+      "name": "Jeremiyah Love",
+      "pos": "RB",
+      "rank": 1,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 12.3
+      },
+      "sleeper_id": "13287",
+      "nfl_team": "ARI"
+    },
+    {
+      "id": "dp:26009",
+      "name": "Carnell Tate",
+      "pos": "WR",
+      "rank": 2,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 24.7
+      },
+      "sleeper_id": "13279",
+      "nfl_team": "TEN"
+    },
+    {
+      "id": "dp:26035",
+      "name": "Jordyn Tyson",
+      "pos": "WR",
+      "rank": 3,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 45.2
+      },
+      "sleeper_id": "13281",
+      "nfl_team": "NO"
+    },
+    {
+      "id": "dp:27331",
+      "name": "KC Concepcion Jr.",
+      "pos": "WR",
+      "rank": 4,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 48.8
+      },
+      "sleeper_id": "13298",
+      "nfl_team": "CLE"
+    },
+    {
+      "id": "dp:27339",
+      "name": "Denzel Boston",
+      "pos": "WR",
+      "rank": 5,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 61.3
+      },
+      "sleeper_id": "13346",
+      "nfl_team": "CLE"
+    },
+    {
+      "id": "dp:25420",
+      "name": "Makai Lemon",
+      "pos": "WR",
+      "rank": 6,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 62.7
+      },
+      "sleeper_id": "13294",
+      "nfl_team": "PHI"
+    },
+    {
+      "id": "dp:27320",
+      "name": "Jonah Coleman",
+      "pos": "RB",
+      "rank": 7,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 66.0
+      },
+      "sleeper_id": "13345",
+      "nfl_team": "DEN"
+    },
+    {
+      "id": "dp:28127",
+      "name": "Omar Cooper Jr.",
+      "pos": "WR",
+      "rank": 8,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 78.3
+      },
+      "sleeper_id": "13276",
+      "nfl_team": "NYJ"
+    },
+    {
+      "id": "dp:26055",
+      "name": "Kenyon Sadiq",
+      "pos": "TE",
+      "rank": 9,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 81.3
+      },
+      "sleeper_id": "13330",
+      "nfl_team": "NYJ"
+    },
+    {
+      "id": "dp:27329",
+      "name": "Jadarian Price",
+      "pos": "RB",
+      "rank": 10,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 82.8
+      },
+      "sleeper_id": "13286",
+      "nfl_team": "SEA"
+    },
+    {
+      "id": "dp:28013",
+      "name": "Fernando Mendoza",
+      "pos": "QB",
+      "rank": 11,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 85.7
+      },
+      "sleeper_id": "13269",
+      "nfl_team": "LV"
+    },
+    {
+      "id": "dp:25418",
+      "name": "Antonio Williams",
+      "pos": "WR",
+      "rank": 12,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 92.5
+      },
+      "sleeper_id": "13301",
+      "nfl_team": "WAS"
+    },
+    {
+      "id": "dp:28138",
+      "name": "De'Zhaun Stribling",
+      "pos": "WR",
+      "rank": 13,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 94.5
+      },
+      "sleeper_id": "13417",
+      "nfl_team": "SF"
+    },
+    {
+      "id": "dp:28135",
+      "name": "Caleb Douglas",
+      "pos": "WR",
+      "rank": 14,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 106.3
+      },
+      "sleeper_id": "13296",
+      "nfl_team": "MIA"
+    },
+    {
+      "id": "dp:28107",
+      "name": "Emmett Johnson",
+      "pos": "RB",
+      "rank": 15,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 120.7
+      },
+      "sleeper_id": "13337",
+      "nfl_team": "KC"
+    },
+    {
+      "id": "dp:26038",
+      "name": "Chris Bell",
+      "pos": "WR",
+      "rank": 16,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 121.2
+      },
+      "sleeper_id": "13311",
+      "nfl_team": "MIA"
+    },
+    {
+      "id": "dp:26039",
+      "name": "Germie Bernard",
+      "pos": "WR",
+      "rank": 17,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 121.7
+      },
+      "sleeper_id": "13274",
+      "nfl_team": "PIT"
+    },
+    {
+      "id": "dp:27994",
+      "name": "Malachi Fields",
+      "pos": "WR",
+      "rank": 18,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 125.7
+      },
+      "sleeper_id": "13285",
+      "nfl_team": "NYG"
+    },
+    {
+      "id": "dp:28154",
+      "name": "Eli Raridon",
+      "pos": "TE",
+      "rank": 19,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 130.7
+      },
+      "sleeper_id": "13421",
+      "nfl_team": "NE"
+    },
+    {
+      "id": "dp:23144",
+      "name": "Eli Stowers",
+      "pos": "TE",
+      "rank": 20,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 133.8
+      },
+      "sleeper_id": "13349",
+      "nfl_team": "PHI"
+    },
+    {
+      "id": "dp:27337",
+      "name": "Ja'Kobi Lane",
+      "pos": "WR",
+      "rank": 21,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 138.0
+      },
+      "sleeper_id": "13293",
+      "nfl_team": "BAL"
+    },
+    {
+      "id": "dp:28108",
+      "name": "Mike Washington Jr.",
+      "pos": "RB",
+      "rank": 22,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 151.3
+      },
+      "sleeper_id": "13305",
+      "nfl_team": "LV"
+    },
+    {
+      "id": "dp:28130",
+      "name": "Ted Hurst III",
+      "pos": "WR",
+      "rank": 23,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 152.7
+      },
+      "sleeper_id": "13317",
+      "nfl_team": "TB"
+    },
+    {
+      "id": "dp:28401",
+      "name": "Kaelon Black",
+      "pos": "RB",
+      "rank": 24,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 155.8
+      },
+      "sleeper_id": "13414",
+      "nfl_team": "SF"
+    },
+    {
+      "id": "dp:25368",
+      "name": "Ty Simpson",
+      "pos": "QB",
+      "rank": 25,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 170.8
+      },
+      "sleeper_id": "13275",
+      "nfl_team": "LAR"
+    },
+    {
+      "id": "dp:25430",
+      "name": "Oscar Delp",
+      "pos": "TE",
+      "rank": 26,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 182.4
+      },
+      "sleeper_id": "13319",
+      "nfl_team": "NO"
+    },
+    {
+      "id": "dp:24343",
+      "name": "Nicholas Singleton",
+      "pos": "RB",
+      "rank": 27,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 197.0
+      },
+      "sleeper_id": "13288",
+      "nfl_team": "TEN"
+    },
+    {
+      "id": "dp:27993",
+      "name": "Max Klare",
+      "pos": "TE",
+      "rank": 28,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 203.8
+      },
+      "sleeper_id": "13278",
+      "nfl_team": "LAR"
+    },
+    {
+      "id": "dp:28424",
+      "name": "Cyrus Allen",
+      "pos": "WR",
+      "rank": 29,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 207.0
+      },
+      "sleeper_id": "13413",
+      "nfl_team": "KC"
+    },
+    {
+      "id": "dp:28129",
+      "name": "Bryce Lance",
+      "pos": "WR",
+      "rank": 30,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 209.0
+      },
+      "sleeper_id": "13420",
+      "nfl_team": "NO"
+    },
+    {
+      "id": "dp:23079",
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "rank": 31,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 212.8
+      },
+      "sleeper_id": "13424",
+      "nfl_team": "IND"
+    },
+    {
+      "id": "dp:25419",
+      "name": "Zachariah Branch",
+      "pos": "WR",
+      "rank": 32,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 213.0
+      },
+      "sleeper_id": "13320",
+      "nfl_team": "ATL"
+    },
+    {
+      "id": "dp:28067",
+      "name": "Kevin Coleman Jr.",
+      "pos": "WR",
+      "rank": 33,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 228.8
+      },
+      "sleeper_id": "13338",
+      "nfl_team": "MIA"
+    },
+    {
+      "id": "dp:28126",
+      "name": "Skyler Bell",
+      "pos": "WR",
+      "rank": 34,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 232.2
+      },
+      "sleeper_id": "13402",
+      "nfl_team": "BUF"
+    },
+    {
+      "id": "dp:27463",
+      "name": "Elijah Sarratt",
+      "pos": "WR",
+      "rank": 35,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 234.6
+      },
+      "sleeper_id": "13268",
+      "nfl_team": "BAL"
+    },
+    {
+      "id": "dp:22953",
+      "name": "Carson Beck",
+      "pos": "QB",
+      "rank": 36,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 241.2
+      },
+      "sleeper_id": "13272",
+      "nfl_team": "ARI"
+    },
+    {
+      "id": "dp:28047",
+      "name": "Chris Brazzell II",
+      "pos": "WR",
+      "rank": 37,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 249.4
+      },
+      "sleeper_id": "13353",
+      "nfl_team": "CAR"
+    },
+    {
+      "id": "dp:28161",
+      "name": "Sam Roush",
+      "pos": "TE",
+      "rank": 38,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 255.5
+      },
+      "sleeper_id": "13322",
+      "nfl_team": "CHI"
+    },
+    {
+      "id": "dp:28157",
+      "name": "Marlin Klein",
+      "pos": "TE",
+      "rank": 39,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 256.5
+      },
+      "sleeper_id": "13307",
+      "nfl_team": "HOU"
+    },
+    {
+      "id": "dp:24367",
+      "name": "Adam Randall",
+      "pos": "RB",
+      "rank": 40,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 263.6
+      },
+      "sleeper_id": "13302",
+      "nfl_team": "BAL"
+    },
+    {
+      "id": "dp:24345",
+      "name": "Drew Allar",
+      "pos": "QB",
+      "rank": 41,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 266.8
+      },
+      "sleeper_id": "13289",
+      "nfl_team": "PIT"
+    },
+    {
+      "id": "dp:28302",
+      "name": "Cole Payton",
+      "pos": "QB",
+      "rank": 42,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 268.8
+      },
+      "sleeper_id": "13335",
+      "nfl_team": "PHI"
+    },
+    {
+      "id": "dp:28428",
+      "name": "Jack Strand",
+      "pos": "QB",
+      "rank": 43,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 271.0
+      },
+      "sleeper_id": null,
+      "nfl_team": "ATL"
+    },
+    {
+      "id": "dp:24361",
+      "name": "Cade Klubnik",
+      "pos": "QB",
+      "rank": 44,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 271.2
+      },
+      "sleeper_id": "13303",
+      "nfl_team": "NYJ"
+    },
+    {
+      "id": "dp:26060",
+      "name": "Jalon Daniels",
+      "pos": "QB",
+      "rank": 45,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 281.8
+      },
+      "sleeper_id": "13425",
+      "nfl_team": "TB"
+    },
+    {
+      "id": "dp:28297",
+      "name": "Eli Heidenreich",
+      "pos": "RB",
+      "rank": 46,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 289.0
+      },
+      "sleeper_id": "13423",
+      "nfl_team": "PIT"
+    },
+    {
+      "id": "dp:28094",
+      "name": "Taylen Green",
+      "pos": "QB",
+      "rank": 47,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 289.2
+      },
+      "sleeper_id": "13306",
+      "nfl_team": "CLE"
+    },
+    {
+      "id": "dp:26037",
+      "name": "Colbie Young",
+      "pos": "WR",
+      "rank": 48,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 297.3
+      },
+      "sleeper_id": "13477",
+      "nfl_team": "CIN"
+    },
+    {
+      "id": "dp:28132",
+      "name": "Zavion Thomas",
+      "pos": "WR",
+      "rank": 49,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 297.7
+      },
+      "sleeper_id": "13411",
+      "nfl_team": "CHI"
+    },
+    {
+      "id": "dp:27499",
+      "name": "Tanner Koziol",
+      "pos": "TE",
+      "rank": 50,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 303.8
+      },
+      "sleeper_id": "13408",
+      "nfl_team": "JAC"
+    },
+    {
+      "id": "dp:28084",
+      "name": "Demond Claiborne",
+      "pos": "RB",
+      "rank": 51,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 311.2
+      },
+      "sleeper_id": "13347",
+      "nfl_team": "MIN"
+    },
+    {
+      "id": "dp:28133",
+      "name": "Brenen Thompson",
+      "pos": "WR",
+      "rank": 52,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 315.6
+      },
+      "sleeper_id": "13380",
+      "nfl_team": "LAC"
+    },
+    {
+      "id": "dp:25416",
+      "name": "Barion Brown",
+      "pos": "WR",
+      "rank": 53,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 317.0
+      },
+      "sleeper_id": "13533",
+      "nfl_team": "NO"
+    },
+    {
+      "id": "dp:27501",
+      "name": "Jack Endries",
+      "pos": "TE",
+      "rank": 54,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 322.0
+      },
+      "sleeper_id": "13282",
+      "nfl_team": "CIN"
+    },
+    {
+      "id": "dp:28079",
+      "name": "Justin Joly",
+      "pos": "TE",
+      "rank": 55,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 323.3
+      },
+      "sleeper_id": "13400",
+      "nfl_team": "MIA"
+    },
+    {
+      "id": "dp:26012",
+      "name": "Malik Benson",
+      "pos": "WR",
+      "rank": 56,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 323.3
+      },
+      "sleeper_id": "13329",
+      "nfl_team": "LV"
+    },
+    {
+      "id": "dp:27093",
+      "name": "Deion Burks",
+      "pos": "WR",
+      "rank": 57,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 331.0
+      },
+      "sleeper_id": "13333",
+      "nfl_team": "IND"
+    },
+    {
+      "id": "dp:22998",
+      "name": "Garrett Nussmeier",
+      "pos": "QB",
+      "rank": 58,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 340.0
+      },
+      "sleeper_id": "13404",
+      "nfl_team": "KC"
+    },
+    {
+      "id": "dp:28141",
+      "name": "Reggie Virgil",
+      "pos": "WR",
+      "rank": 59,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 344.5
+      },
+      "sleeper_id": "13297",
+      "nfl_team": "ARI"
+    },
+    {
+      "id": "dp:28125",
+      "name": "CJ Daniels",
+      "pos": "WR",
+      "rank": 60,
+      "previous_rank": null,
+      "source_count": 1,
+      "sources": {
+        "DynastyProcess / FantasyPros": 345.5
+      },
+      "sleeper_id": null,
+      "nfl_team": "LAR"
+    }
+  ]
+}
