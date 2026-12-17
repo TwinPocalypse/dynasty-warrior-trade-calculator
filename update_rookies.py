@@ -21,6 +21,11 @@ def publish(p,obj,compare):
     tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(obj,indent=2,ensure_ascii=False)+'\n'); tmp.replace(p)
 def run(rows,ids):
     if not rows or not {'player','pos','value_1qb','draft_year','fp_id','ecr_1qb','scrape_date'}<=rows[0].keys(): raise ValueError('Unexpected values schema')
+    # Normalize DynastyProcess player ID column names.
+    for row in ids:
+        if 'fantasypros_id' in row:
+            row['fp_id'] = row['fantasypros_id']
+
     if not ids or not {'fp_id','sleeper_id'}<=ids[0].keys(): raise ValueError('Unexpected ID schema')
     mapping={}
     for r in ids:
