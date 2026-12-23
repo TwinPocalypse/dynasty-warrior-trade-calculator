@@ -14,3 +14,6 @@
 - Live trade links preserve weights; immutable snapshots pending.
 - Prefer local rookie boards with explicit published reset; reset mock on class change.
 - Verify required deployed assets. Exact pick slots, duplicate base records, full browser regression and remaining security work pending.
+
+## v4.3.4.1 — Season integrity
+Separate regular and postseason scores, official bracket and hypothetical four-team bracket. Week 17 is the configured final; alternate seeding uses combined wins, half ties, then PF. Missing or tied playoff scores remain unresolved. Confirmed linear 10-team draft slots use exact/tier/generic/mid fallback. Remaining valuation reliability work deferred.

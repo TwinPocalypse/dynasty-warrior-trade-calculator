@@ -20,3 +20,6 @@ Partial implementation, not a security certification.
 - Live trade links preserve weights; immutable snapshots pending.
 - Prefer local rookie boards with explicit published reset; reset mock on class change.
 - Verify required deployed assets. Exact pick slots, duplicate base records, full browser regression and remaining security work pending.
+
+## Remaining after v4.3.4.1
+Full rollback, immutable snapshots, duplicate reconciliation, confidence indicators, browser tests, configurable playoff end and tiebreakers remain open.

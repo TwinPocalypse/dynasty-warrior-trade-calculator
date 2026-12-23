@@ -24,3 +24,6 @@ This package is based on the supplied v4.3.2 scripts/workflow and v4.3.2.2 HTML.
 - Live trade links preserve weights; immutable snapshots pending.
 - Prefer local rookie boards with explicit published reset; reset mock on class change.
 - Verify required deployed assets. Exact pick slots, duplicate base records, full browser regression and remaining security work pending.
+
+## v4.3.4.1 upgrade
+Overlay the ZIP on v4.3.4; preserve data and CSS. League tab includes a separate playoffs panel. Week 17 is the configured final. Alternate results use submitted scores, not reconstructed lineups.
