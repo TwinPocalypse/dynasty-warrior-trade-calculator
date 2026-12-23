@@ -1,8 +1,9 @@
 """Cache current FantasyCalc values; request reservation is persisted by CI before fetch."""
 import json, datetime as dt, urllib.request, re, math
-from update_rookies import ROOT, read, publish, NOW, STAMP, num
+from update_rookies import ROOT, read, publish, NOW, STAMP, num, bounded_read
 URL='https://api.fantasycalc.com/values/current?isDynasty=true&numQbs=1&numTeams=10&ppr=0.5'
 def normalize(rows):
+    if not isinstance(rows,list) or len(rows)>10000: raise ValueError("Invalid response records")
     players=[]; picks=[]; seen=set()
     for row in rows:
         p=row['player']; name=p['name']; pos=str(p.get('position','')).upper(); v=num(row['value'])
@@ -35,6 +36,6 @@ def merge():
 if __name__=='__main__':
     import sys
     if '--merge-only' not in sys.argv:
-        with urllib.request.urlopen(urllib.request.Request(URL,headers={'User-Agent':'DynastyWarrior/4.3.2'}),timeout=45) as f: rows=json.load(f)
+        with urllib.request.urlopen(urllib.request.Request(URL,headers={'User-Agent':'DynastyWarrior/4.3.3'}),timeout=45) as f: rows=json.loads(bounded_read(f))
         out=normalize(rows); publish(ROOT/'fantasycalc.json',out,lambda x:x)
     merge()
