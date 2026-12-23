@@ -78,7 +78,7 @@ jobs:
       - name: Verify published assets
         run: |
           for f in index.html assets/styles.css js/security.js js/season.js js/valuation.js js/performance.js js/app.js; do test -s "_site/$f" || exit 1; done
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
