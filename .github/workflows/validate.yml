@@ -8,5 +8,5 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
-      - run: node --check js/app.js && node --check js/security.js && node --check js/season.js && node --test tests/*.test.cjs
+      - run: node --check js/app.js && node --check js/security.js && node --check js/valuation.js && node --check js/season.js && node --test tests/*.test.cjs
       - run: python3 -m py_compile update_rookies.py update_fantasycalc.py
