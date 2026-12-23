@@ -3,13 +3,17 @@ import csv, datetime as dt, io, json, pathlib, re, urllib.request, math
 ROOT=pathlib.Path(__file__).parent/'data'; ROOT.mkdir(exist_ok=True)
 BASE='https://raw.githubusercontent.com/dynastyprocess/data/master/files/'
 NOW=dt.datetime.now(dt.timezone.utc); STAMP=NOW.isoformat()
+def bounded_read(f, limit=10_000_000):
+    raw=f.read(limit+1)
+    if len(raw)>limit: raise ValueError("Response exceeds size limit")
+    return raw
 def fetch(name):
     with urllib.request.urlopen(BASE+name,timeout=45) as f:
-        return list(csv.DictReader(io.StringIO(f.read().decode('utf-8-sig'))))
+        return list(csv.DictReader(io.StringIO(bounded_read(f).decode('utf-8-sig'))))
 def read(p): return json.loads(p.read_text()) if p.exists() else {}
 def num(x):
     try:
-        n=float(x); return n if math.isfinite(n) and n>=0 else None
+        n=float(x); return n if math.isfinite(n) and 0<=n<=1_000_000 else None
     except (TypeError,ValueError): return None
 def ident(x): return str(x or '').strip().removesuffix('.0')
 def publish(p,obj,compare):
