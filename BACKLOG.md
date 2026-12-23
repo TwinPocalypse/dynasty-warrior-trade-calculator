@@ -12,3 +12,11 @@ Partial implementation, not a security certification.
 - INF: validation workflow, timeouts, reservation validation and restricted publication added; CodeQL, secret scanning, branch protection and snapshot retention pending.
 - Next: data integrity, API caching/backoff, modularization, browser tests and CSP; then franchise intelligence, trade intelligence, draft broadcast, analytics, player profiles, league history and authorized automation.
 - Provider permissions: FantasyCalc substitute-calculator restriction unresolved; obtain written permission before public deployment. Verify other providers' redistribution terms.
+
+
+## v4.3.4 — Data integrity increment
+- Stage provider mapping before committing values; rendering rollback remains outstanding.
+- Guard league identity at sync commit; warn on incompatible scoring.
+- Live trade links preserve weights; immutable snapshots pending.
+- Prefer local rookie boards with explicit published reset; reset mock on class change.
+- Verify required deployed assets. Exact pick slots, duplicate base records, full browser regression and remaining security work pending.

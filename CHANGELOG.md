@@ -6,3 +6,11 @@
 - Scope workflow permissions, add timeouts, validate reservation timestamp, publish only active data.
 - Add dependency update configuration and automated syntax/helper tests.
 - Preserve existing valuation model and refresh schedules.
+
+
+## v4.3.4 — Data integrity increment
+- Stage provider mapping before committing values; rendering rollback remains outstanding.
+- Guard league identity at sync commit; warn on incompatible scoring.
+- Live trade links preserve weights; immutable snapshots pending.
+- Prefer local rookie boards with explicit published reset; reset mock on class change.
+- Verify required deployed assets. Exact pick slots, duplicate base records, full browser regression and remaining security work pending.

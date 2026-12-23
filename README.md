@@ -16,3 +16,11 @@ Replace index.html, update_rookies.py, add update_fantasycalc.py, and replace .g
 
 ## v4.3.3 upgrade
 This package is based on the supplied v4.3.2 scripts/workflow and v4.3.2.2 HTML. It is an overlay, not a full repository backup. Preserve the existing data directory and request reservation file. Upload all files including assets/, js/, tests/ and hidden .github/ files in one commit (prefer a branch and pull request). The updated Pages workflow must be installed at the same time as the new HTML. Run `node --test tests/*.test.cjs` and `python3 -m py_compile update_rookies.py update_fantasycalc.py`. No live API request is needed to test this release. Do not deploy publicly until provider permissions are resolved. See BACKLOG.md for remaining risks.
+
+
+## v4.3.4 — Data integrity increment
+- Stage provider mapping before committing values; rendering rollback remains outstanding.
+- Guard league identity at sync commit; warn on incompatible scoring.
+- Live trade links preserve weights; immutable snapshots pending.
+- Prefer local rookie boards with explicit published reset; reset mock on class change.
+- Verify required deployed assets. Exact pick slots, duplicate base records, full browser regression and remaining security work pending.
