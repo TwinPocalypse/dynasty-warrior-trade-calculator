@@ -1,3 +1,4 @@
+
 name: Refresh rookie boards
 on:
   workflow_dispatch:
@@ -7,20 +8,30 @@ on:
   push:
     branches: [main]
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 concurrency:
   group: dynasty-pages
   cancel-in-progress: false
 jobs:
   refresh:
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pages: read
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: main
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - name: Validate application
+        run: |
+          node --check js/app.js
+          node --check js/security.js
+          node --test tests/*.test.cjs
+          python -m py_compile update_rookies.py update_fantasycalc.py
       - name: Refresh data
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 10 * * 0'
         run: python update_rookies.py
@@ -31,6 +42,8 @@ jobs:
           mkdir -p data
           now=$(date +%s)
           last=$(cat data/fantasycalc-request.txt 2>/dev/null || echo 0)
+          if ! [[ "$last" =~ ^[0-9]{1,10}$ ]]; then echo "Invalid reservation timestamp" >&2; exit 1; fi
+          last=$((10#$last))
           if [ "$((now-last))" -lt 10800 ]; then
             echo 'allowed=false' >> "$GITHUB_OUTPUT"
           else
@@ -57,16 +70,22 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html _site/
-          cp -r assets _site/
-          cp -r js _site/
-          cp -r data _site/
-          rm -f _site/data/fantasycalc-request.txt
-          rm -rf _site/data/snapshots
+          cp -r assets js _site/
+          mkdir -p _site/data
+          find data -maxdepth 1 -type f \( -name "dynastyprocess.json" -o -name "fantasycalc.json" -o -name "rookies-*.json" \) -exec cp {} _site/data/ \;
+      - name: Verify published assets
+        run: |
+          for f in index.html assets/styles.css js/security.js js/app.js; do test -s "_site/$f" || exit 1; done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
   deploy:
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     needs: refresh
     runs-on: ubuntu-latest
     environment:
