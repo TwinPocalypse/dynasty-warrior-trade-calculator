@@ -24,4 +24,7 @@ function validateProvider(x){
   for(const r of x.picks)if(!r||!name(r.name)||!num(r.value))throw Error('Invalid provider pick');
   return x;
 }
-if(typeof module!=='undefined')module.exports={csvCell,readImport,boundedJSON,validWeights,safeHash,validateProvider};
+function sameLeagueRequest(requested,selected,returned){return String(requested)===String(selected).trim()&&String(requested)===String(returned)}
+function validTradeWeights(w){return Array.isArray(w)&&w.length===4&&w.every(v=>typeof v==='number'&&Number.isFinite(v)&&v>=0&&v<=100)}
+function leagueCompatibility(l,count){const slots=l.roster_positions||[],sc=l.scoring_settings||{};const ok=count===10&&slots.filter(x=>x==='QB').length===1&&!slots.includes('SUPER_FLEX')&&sc.rec===0.5&&Number(l.settings?.type)===2;return ok?'':'Warning: league format differs from or cannot be verified against 10-team single-QB half-PPR dynasty values. ';}
+if(typeof module!=='undefined')module.exports={csvCell,readImport,boundedJSON,validWeights,safeHash,validateProvider,sameLeagueRequest,validTradeWeights,leagueCompatibility};
