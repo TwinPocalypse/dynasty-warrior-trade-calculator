@@ -27,3 +27,6 @@ Full rollback, immutable snapshots, duplicate reconciliation, confidence indicat
 ## Remaining after v4.3.4.2
 - Browser regression and live deployment verification; snapshot viewer/share and tamper evidence; ambiguous same-name reconciliation and source freshness per asset; complete UI rollback and import transaction tests; configurable playoff end and tiebreakers.
 - Next: API efficiency, then modularization/CSP. Provider permissions and remaining security findings stay open.
+
+## v4.3.5 follow-up
+Measure real browser request rates; target <=40/hour in normal browsing is not yet verified and may be exceeded during playoffs, manual refresh or retries. Persistent endpoint caching, cancellation on league switch, cross-tab deduplication, full browser tests and richer per-endpoint freshness remain pending.

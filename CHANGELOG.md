@@ -23,3 +23,9 @@ Separate regular and postseason scores, official bracket and hypothetical four-t
 - Add source evidence and trade snapshot JSON export.
 - Guard provider identity and duplicate IDs; restore data on failed provider commit.
 - Add four regression tests and publish valuation module.
+
+## v4.3.5
+- Endpoint-specific session caching, in-flight deduplication, exponential retry backoff and bounded Sleeper responses.
+- Skip future matchup requests during automatic sync; preserve valid prior same-league scores on partial failure.
+- Pause hidden draft polling and stop completed draft polling; add session API counters.
+- Add five unit tests and deployment asset guard for performance.js.
