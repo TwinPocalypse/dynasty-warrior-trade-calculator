@@ -17,3 +17,9 @@
 
 ## v4.3.4.1 — Season integrity
 Separate regular and postseason scores, official bracket and hypothetical four-team bracket. Week 17 is the configured final; alternate seeding uses combined wins, half ties, then PF. Missing or tied playoff scores remain unresolved. Confirmed linear 10-team draft slots use exact/tier/generic/mid fallback. Remaining valuation reliability work deferred.
+
+## v4.3.4.2
+- Fix playoff tab routing; explicit tab assignment takes precedence.
+- Add source evidence and trade snapshot JSON export.
+- Guard provider identity and duplicate IDs; restore data on failed provider commit.
+- Add four regression tests and publish valuation module.

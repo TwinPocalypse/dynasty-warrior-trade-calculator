@@ -27,3 +27,6 @@ This package is based on the supplied v4.3.2 scripts/workflow and v4.3.2.2 HTML.
 
 ## v4.3.4.1 upgrade
 Overlay the ZIP on v4.3.4; preserve data and CSS. League tab includes a separate playoffs panel. Week 17 is the configured final. Alternate results use submitted scores, not reconstructed lineups.
+
+## v4.3.4.2
+Playoffs are explicitly assigned to League. Rankings show enabled-source count and normalized value spread (not a confidence probability). Export trade snapshot downloads a point-in-time JSON record; live links still recalculate. Provider IDs take precedence over names; duplicate asset IDs reject staged refreshes. Provider refresh restores previous data and selections on render failure, with best-effort UI recovery. Deploy index.html, js/app.js, js/valuation.js, tests/valuation.test.cjs, both workflows and documentation. Preserve existing data and CSS.

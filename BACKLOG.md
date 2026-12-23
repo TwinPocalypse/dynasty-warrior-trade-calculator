@@ -23,3 +23,7 @@ Partial implementation, not a security certification.
 
 ## Remaining after v4.3.4.1
 Full rollback, immutable snapshots, duplicate reconciliation, confidence indicators, browser tests, configurable playoff end and tiebreakers remain open.
+
+## Remaining after v4.3.4.2
+- Browser regression and live deployment verification; snapshot viewer/share and tamper evidence; ambiguous same-name reconciliation and source freshness per asset; complete UI rollback and import transaction tests; configurable playoff end and tiebreakers.
+- Next: API efficiency, then modularization/CSP. Provider permissions and remaining security findings stay open.
