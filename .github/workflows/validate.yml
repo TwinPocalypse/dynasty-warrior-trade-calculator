@@ -7,6 +7,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - run: node --check js/performance.js && node --check js/app.js && node --check js/security.js && node --check js/valuation.js && node --check js/season.js && node --test tests/*.test.cjs
       - run: python3 -m py_compile update_rookies.py update_fantasycalc.py
