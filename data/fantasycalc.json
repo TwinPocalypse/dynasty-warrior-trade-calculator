@@ -1,1130 +1,1130 @@
 {
   "source": "FantasyCalc",
-  "retrieved": "2026-12-28T21:41:15.214372+00:00",
+  "retrieved": "2026-12-29T19:07:23.568310+00:00",
   "source_date": null,
-  "scale": 11987.0,
+  "scale": 12006.0,
   "players": [
     {
       "key": "9821",
       "id": "9221",
       "name": "Jahmyr Gibbs",
       "pos": "RB",
-      "value": 11987.0,
+      "value": 12006.0,
       "rank": 1.0,
       "year": null,
       "team": "DET",
-      "trend": 353
+      "trend": 245
     },
     {
       "key": "9924",
       "id": "9488",
       "name": "Jaxon Smith-Njigba",
       "pos": "WR",
-      "value": 10303.0,
+      "value": 10233.0,
       "rank": 2.0,
       "year": null,
       "team": "SEA",
-      "trend": 211
+      "trend": 23
     },
     {
       "key": "9833",
       "id": "9509",
       "name": "Bijan Robinson",
       "pos": "RB",
-      "value": 9164.0,
+      "value": 9087.0,
       "rank": 3.0,
       "year": null,
       "team": "ATL",
-      "trend": -516
+      "trend": -640
     },
     {
       "key": "5856",
       "id": "7564",
       "name": "Ja'Marr Chase",
       "pos": "WR",
-      "value": 8942.0,
+      "value": 8944.0,
       "rank": 4.0,
       "year": null,
       "team": "CIN",
-      "trend": 57
+      "trend": 95
     },
     {
       "key": "4835",
       "id": "6786",
       "name": "CeeDee Lamb",
       "pos": "WR",
-      "value": 7156.0,
+      "value": 7036.0,
       "rank": 5.0,
       "year": null,
       "team": "DAL",
-      "trend": 318
-    },
-    {
-      "key": "1749",
-      "id": "8151",
-      "name": "Kenneth Walker III",
-      "pos": "RB",
-      "value": 6831.0,
-      "rank": 6.0,
-      "year": null,
-      "team": "KC",
-      "trend": 262
+      "trend": 187
     },
     {
       "key": "11702",
       "id": "11604",
       "name": "Brock Bowers",
       "pos": "TE",
-      "value": 6820.0,
-      "rank": 7.0,
+      "value": 6871.0,
+      "rank": 6.0,
       "year": null,
       "team": "LV",
-      "trend": 337
+      "trend": 349
+    },
+    {
+      "key": "1749",
+      "id": "8151",
+      "name": "Kenneth Walker III",
+      "pos": "RB",
+      "value": 6868.0,
+      "rank": 7.0,
+      "year": null,
+      "team": "KC",
+      "trend": 535
     },
     {
       "key": "11737",
       "id": "11632",
       "name": "Malik Nabers",
       "pos": "WR",
-      "value": 6555.0,
+      "value": 6690.0,
       "rank": 8.0,
       "year": null,
       "team": "NYG",
-      "trend": -64
-    },
-    {
-      "key": "7569",
-      "id": "6794",
-      "name": "Justin Jefferson",
-      "pos": "WR",
-      "value": 6355.0,
-      "rank": 9.0,
-      "year": null,
-      "team": "MIN",
-      "trend": 629
+      "trend": -59
     },
     {
       "key": "1527",
       "id": "7547",
       "name": "Amon-Ra St. Brown",
       "pos": "WR",
-      "value": 6209.0,
-      "rank": 10.0,
+      "value": 6292.0,
+      "rank": 9.0,
       "year": null,
       "team": "DET",
-      "trend": -1096
+      "trend": -925
+    },
+    {
+      "key": "7569",
+      "id": "6794",
+      "name": "Justin Jefferson",
+      "pos": "WR",
+      "value": 6289.0,
+      "rank": 10.0,
+      "year": null,
+      "team": "MIN",
+      "trend": 498
     },
     {
       "key": "9822",
       "id": "9493",
       "name": "Puka Nacua",
       "pos": "WR",
-      "value": 6170.0,
+      "value": 6239.0,
       "rank": 11.0,
       "year": null,
       "team": "LAR",
-      "trend": -52
-    },
-    {
-      "key": "7325",
-      "id": "8130",
-      "name": "Trey McBride",
-      "pos": "TE",
-      "value": 6032.0,
-      "rank": 12.0,
-      "year": null,
-      "team": "ARI",
-      "trend": 644
+      "trend": 115
     },
     {
       "key": "12612",
       "id": "12527",
       "name": "Ashton Jeanty",
       "pos": "RB",
-      "value": 6020.0,
-      "rank": 13.0,
+      "value": 6025.0,
+      "rank": 12.0,
       "year": null,
       "team": "LV",
-      "trend": 581
+      "trend": 568
+    },
+    {
+      "key": "7325",
+      "id": "8130",
+      "name": "Trey McBride",
+      "pos": "TE",
+      "value": 5983.0,
+      "rank": 13.0,
+      "year": null,
+      "team": "ARI",
+      "trend": 561
     },
     {
       "key": "182",
       "id": "8138",
       "name": "James Cook III",
       "pos": "RB",
-      "value": 5883.0,
+      "value": 5876.0,
       "rank": 14.0,
       "year": null,
       "team": "BUF",
-      "trend": 95
+      "trend": 50
     },
     {
       "key": "12672",
       "id": "12501",
       "name": "Matthew Golden",
       "pos": "WR",
-      "value": 5542.0,
+      "value": 5507.0,
       "rank": 15.0,
       "year": null,
       "team": "GB",
-      "trend": 804
+      "trend": 887
     },
     {
       "key": "13485",
       "id": "13287",
       "name": "Jeremiyah Love",
       "pos": "RB",
-      "value": 5518.0,
+      "value": 5468.0,
       "rank": 16.0,
       "year": null,
       "team": "ARI",
-      "trend": -84
+      "trend": 52
     },
     {
       "key": "12635",
       "id": "12526",
       "name": "Tetairoa McMillan",
       "pos": "WR",
-      "value": 5115.0,
+      "value": 5194.0,
       "rank": 17.0,
       "year": null,
       "team": "CAR",
-      "trend": 861
-    },
-    {
-      "key": "183",
-      "id": "7594",
-      "name": "Chuba Hubbard",
-      "pos": "RB",
-      "value": 4953.0,
-      "rank": 18.0,
-      "year": null,
-      "team": "CAR",
-      "trend": 1052
-    },
-    {
-      "key": "6170",
-      "id": "4984",
-      "name": "Josh Allen",
-      "pos": "QB",
-      "value": 4932.0,
-      "rank": 19.0,
-      "year": null,
-      "team": "BUF",
-      "trend": -130
+      "trend": 994
     },
     {
       "key": "13483",
       "id": "13279",
       "name": "Carnell Tate",
       "pos": "WR",
-      "value": 4921.0,
-      "rank": 20.0,
+      "value": 4961.0,
+      "rank": 18.0,
       "year": null,
       "team": "TEN",
-      "trend": 1454
+      "trend": 1468
+    },
+    {
+      "key": "6170",
+      "id": "4984",
+      "name": "Josh Allen",
+      "pos": "QB",
+      "value": 4949.0,
+      "rank": 19.0,
+      "year": null,
+      "team": "BUF",
+      "trend": -118
+    },
+    {
+      "key": "183",
+      "id": "7594",
+      "name": "Chuba Hubbard",
+      "pos": "RB",
+      "value": 4938.0,
+      "rank": 20.0,
+      "year": null,
+      "team": "CAR",
+      "trend": 1075
     },
     {
       "key": "5494",
       "id": "4034",
       "name": "Christian McCaffrey",
       "pos": "RB",
-      "value": 4877.0,
+      "value": 4798.0,
       "rank": 21.0,
       "year": null,
       "team": "SF",
-      "trend": 40
+      "trend": -215
     },
     {
       "key": "3046",
       "id": "6813",
       "name": "Jonathan Taylor",
       "pos": "RB",
-      "value": 4707.0,
+      "value": 4738.0,
       "rank": 22.0,
       "year": null,
       "team": "IND",
-      "trend": 449
+      "trend": 227
     },
     {
       "key": "998",
       "id": "8112",
       "name": "Drake London",
       "pos": "WR",
-      "value": 4650.0,
+      "value": 4589.0,
       "rank": 23.0,
       "year": null,
       "team": "ATL",
-      "trend": -47
+      "trend": -178
     },
     {
       "key": "2548",
       "id": "8144",
       "name": "Chris Olave",
       "pos": "WR",
-      "value": 4607.0,
+      "value": 4582.0,
       "rank": 24.0,
       "year": null,
       "team": "NO",
-      "trend": 239
+      "trend": 209
     },
     {
       "key": "9894",
       "id": "9487",
       "name": "Parker Washington",
       "pos": "WR",
-      "value": 4476.0,
+      "value": 4457.0,
       "rank": 25.0,
       "year": null,
       "team": "JAX",
-      "trend": 17
-    },
-    {
-      "key": "5981",
-      "id": "8167",
-      "name": "Christian Watson",
-      "pos": "WR",
-      "value": 4442.0,
-      "rank": 26.0,
-      "year": null,
-      "team": "GB",
-      "trend": 259
+      "trend": 237
     },
     {
       "key": "9930",
       "id": "9997",
       "name": "Zay Flowers",
       "pos": "WR",
-      "value": 4437.0,
-      "rank": 27.0,
+      "value": 4407.0,
+      "rank": 26.0,
       "year": null,
       "team": "BAL",
-      "trend": 162
+      "trend": 175
+    },
+    {
+      "key": "5981",
+      "id": "8167",
+      "name": "Christian Watson",
+      "pos": "WR",
+      "value": 4398.0,
+      "rank": 27.0,
+      "year": null,
+      "team": "GB",
+      "trend": 303
     },
     {
       "key": "9969",
       "id": "9226",
       "name": "De'Von Achane",
       "pos": "RB",
-      "value": 4286.0,
+      "value": 4266.0,
       "rank": 28.0,
       "year": null,
       "team": "MIA",
-      "trend": -157
+      "trend": -128
     },
     {
       "key": "12620",
       "id": "12490",
       "name": "Bhayshul Tuten",
       "pos": "RB",
-      "value": 4182.0,
+      "value": 4161.0,
       "rank": 29.0,
       "year": null,
       "team": "JAX",
-      "trend": 487
+      "trend": 517
     },
     {
       "key": "5531",
       "id": "6801",
       "name": "Tee Higgins",
       "pos": "WR",
-      "value": 4174.0,
+      "value": 4154.0,
       "rank": 30.0,
       "year": null,
       "team": "CIN",
-      "trend": 59
-    },
-    {
-      "key": "13522",
-      "id": "13345",
-      "name": "Jonah Coleman",
-      "pos": "RB",
-      "value": 4072.0,
-      "rank": 31.0,
-      "year": null,
-      "team": "DEN",
-      "trend": -90
+      "trend": 159
     },
     {
       "key": "1436",
       "id": "8137",
       "name": "George Pickens",
       "pos": "WR",
-      "value": 4057.0,
-      "rank": 32.0,
+      "value": 4152.0,
+      "rank": 31.0,
       "year": null,
       "team": "DAL",
-      "trend": -275
+      "trend": -113
+    },
+    {
+      "key": "13522",
+      "id": "13345",
+      "name": "Jonah Coleman",
+      "pos": "RB",
+      "value": 4066.0,
+      "rank": 32.0,
+      "year": null,
+      "team": "DEN",
+      "trend": -145
     },
     {
       "key": "11708",
       "id": "11560",
       "name": "Caleb Williams",
       "pos": "QB",
-      "value": 4035.0,
+      "value": 4022.0,
       "rank": 33.0,
       "year": null,
       "team": "CHI",
-      "trend": 216
+      "trend": 178
     },
     {
       "key": "1002",
       "id": "6770",
       "name": "Joe Burrow",
       "pos": "QB",
-      "value": 3893.0,
+      "value": 3903.0,
       "rank": 34.0,
       "year": null,
       "team": "CIN",
-      "trend": -292
-    },
-    {
-      "key": "11747",
-      "id": "11586",
-      "name": "Blake Corum",
-      "pos": "RB",
-      "value": 3824.0,
-      "rank": 35.0,
-      "year": null,
-      "team": "LAR",
-      "trend": 848
+      "trend": -307
     },
     {
       "key": "6963",
       "id": "7588",
       "name": "Javonte Williams",
       "pos": "RB",
-      "value": 3781.0,
-      "rank": 36.0,
+      "value": 3795.0,
+      "rank": 35.0,
       "year": null,
       "team": "DAL",
-      "trend": -115
+      "trend": -229
     },
     {
       "key": "12573",
       "id": "12507",
       "name": "Omarion Hampton",
       "pos": "RB",
-      "value": 3744.0,
-      "rank": 37.0,
+      "value": 3785.0,
+      "rank": 36.0,
       "year": null,
       "team": "LAC",
-      "trend": 466
+      "trend": 560
     },
     {
-      "key": "12590",
-      "id": "12519",
-      "name": "Luther Burden III",
-      "pos": "WR",
-      "value": 3715.0,
-      "rank": 38.0,
+      "key": "11747",
+      "id": "11586",
+      "name": "Blake Corum",
+      "pos": "RB",
+      "value": 3775.0,
+      "rank": 37.0,
       "year": null,
-      "team": "CHI",
-      "trend": -290
+      "team": "LAR",
+      "trend": 737
     },
     {
       "key": "12659",
       "id": "12506",
       "name": "Harold Fannin Jr.",
       "pos": "TE",
-      "value": 3708.0,
-      "rank": 39.0,
+      "value": 3728.0,
+      "rank": 38.0,
       "year": null,
       "team": "CLE",
-      "trend": 684
+      "trend": 733
     },
     {
       "key": "6813",
       "id": "8146",
       "name": "Garrett Wilson",
       "pos": "WR",
-      "value": 3680.0,
-      "rank": 40.0,
+      "value": 3695.0,
+      "rank": 39.0,
       "year": null,
       "team": "NYJ",
-      "trend": -6
+      "trend": -33
+    },
+    {
+      "key": "12590",
+      "id": "12519",
+      "name": "Luther Burden III",
+      "pos": "WR",
+      "value": 3688.0,
+      "rank": 40.0,
+      "year": null,
+      "team": "CHI",
+      "trend": -384
     },
     {
       "key": "5570",
       "id": "8183",
       "name": "Brock Purdy",
       "pos": "QB",
-      "value": 3588.0,
+      "value": 3610.0,
       "rank": 41.0,
       "year": null,
       "team": "SF",
-      "trend": 295
+      "trend": 376
     },
     {
       "key": "5030",
       "id": "7569",
       "name": "Nico Collins",
       "pos": "WR",
-      "value": 3576.0,
+      "value": 3600.0,
       "rank": 42.0,
       "year": null,
       "team": "HOU",
-      "trend": -531
-    },
-    {
-      "key": "11763",
-      "id": "11620",
-      "name": "Rome Odunze",
-      "pos": "WR",
-      "value": 3501.0,
-      "rank": 43.0,
-      "year": null,
-      "team": "CHI",
-      "trend": 855
+      "trend": -462
     },
     {
       "key": "7402",
       "id": "8131",
       "name": "Isaiah Likely",
       "pos": "TE",
-      "value": 3409.0,
-      "rank": 44.0,
+      "value": 3504.0,
+      "rank": 43.0,
       "year": null,
       "team": "NYG",
-      "trend": 207
+      "trend": 435
+    },
+    {
+      "key": "11763",
+      "id": "11620",
+      "name": "Rome Odunze",
+      "pos": "WR",
+      "value": 3468.0,
+      "rank": 44.0,
+      "year": null,
+      "team": "CHI",
+      "trend": 754
     },
     {
       "key": "12578",
       "id": "12517",
       "name": "Colston Loveland",
       "pos": "TE",
-      "value": 3362.0,
+      "value": 3356.0,
       "rank": 45.0,
       "year": null,
       "team": "CHI",
-      "trend": -300
-    },
-    {
-      "key": "11696",
-      "id": "11564",
-      "name": "Drake Maye",
-      "pos": "QB",
-      "value": 3237.0,
-      "rank": 46.0,
-      "year": null,
-      "team": "NE",
-      "trend": -28
-    },
-    {
-      "key": "1574",
-      "id": "6790",
-      "name": "D'Andre Swift",
-      "pos": "RB",
-      "value": 3180.0,
-      "rank": 47.0,
-      "year": null,
-      "team": "CHI",
-      "trend": -102
+      "trend": -275
     },
     {
       "key": "1100",
       "id": "8148",
       "name": "Jameson Williams",
       "pos": "WR",
-      "value": 3151.0,
-      "rank": 48.0,
+      "value": 3356.0,
+      "rank": 46.0,
       "year": null,
       "team": "DET",
-      "trend": 442
+      "trend": 709
+    },
+    {
+      "key": "11696",
+      "id": "11564",
+      "name": "Drake Maye",
+      "pos": "QB",
+      "value": 3249.0,
+      "rank": 47.0,
+      "year": null,
+      "team": "NE",
+      "trend": 105
+    },
+    {
+      "key": "1574",
+      "id": "6790",
+      "name": "D'Andre Swift",
+      "pos": "RB",
+      "value": 3227.0,
+      "rank": 48.0,
+      "year": null,
+      "team": "CHI",
+      "trend": -160
     },
     {
       "key": "13544",
       "id": "13298",
       "name": "KC Concepcion Jr.",
       "pos": "WR",
-      "value": 3075.0,
+      "value": 3077.0,
       "rank": 49.0,
       "year": null,
       "team": "CLE",
-      "trend": 509
-    },
-    {
-      "key": "4576",
-      "id": "8155",
-      "name": "Breece Hall",
-      "pos": "RB",
-      "value": 3038.0,
-      "rank": 50.0,
-      "year": null,
-      "team": "NYJ",
-      "trend": -822
+      "trend": 442
     },
     {
       "key": "6635",
       "id": "7525",
       "name": "DeVonta Smith",
       "pos": "WR",
-      "value": 3032.0,
-      "rank": 51.0,
+      "value": 3063.0,
+      "rank": 50.0,
       "year": null,
       "team": "PHI",
-      "trend": -35
-    },
-    {
-      "key": "13498",
-      "id": "13281",
-      "name": "Jordyn Tyson",
-      "pos": "WR",
-      "value": 3003.0,
-      "rank": 52.0,
-      "year": null,
-      "team": "NO",
-      "trend": -73
-    },
-    {
-      "key": "11779",
-      "id": "11584",
-      "name": "Bucky Irving",
-      "pos": "RB",
-      "value": 3003.0,
-      "rank": 53.0,
-      "year": null,
-      "team": "TB",
-      "trend": -2056
+      "trend": -170
     },
     {
       "key": "12592",
       "id": "12518",
       "name": "Tyler Warren",
       "pos": "TE",
-      "value": 3000.0,
-      "rank": 54.0,
+      "value": 3017.0,
+      "rank": 51.0,
       "year": null,
       "team": "IND",
-      "trend": 243
+      "trend": 281
+    },
+    {
+      "key": "4576",
+      "id": "8155",
+      "name": "Breece Hall",
+      "pos": "RB",
+      "value": 2998.0,
+      "rank": 52.0,
+      "year": null,
+      "team": "NYJ",
+      "trend": -693
+    },
+    {
+      "key": "13498",
+      "id": "13281",
+      "name": "Jordyn Tyson",
+      "pos": "WR",
+      "value": 2992.0,
+      "rank": 53.0,
+      "year": null,
+      "team": "NO",
+      "trend": -86
+    },
+    {
+      "key": "11779",
+      "id": "11584",
+      "name": "Bucky Irving",
+      "pos": "RB",
+      "value": 2984.0,
+      "rank": 54.0,
+      "year": null,
+      "team": "TB",
+      "trend": -2163
     },
     {
       "key": "12632",
       "id": "12512",
       "name": "Quinshon Judkins",
       "pos": "RB",
-      "value": 2975.0,
+      "value": 2973.0,
       "rank": 55.0,
       "year": null,
       "team": "CLE",
-      "trend": -144
+      "trend": -150
     },
     {
       "key": "11766",
       "id": "11635",
       "name": "Ladd McConkey",
       "pos": "WR",
-      "value": 2947.0,
+      "value": 2948.0,
       "rank": 56.0,
       "year": null,
       "team": "LAC",
-      "trend": 331
+      "trend": 467
     },
     {
       "key": "1086",
       "id": "7523",
       "name": "Trevor Lawrence",
       "pos": "QB",
-      "value": 2937.0,
+      "value": 2938.0,
       "rank": 57.0,
       "year": null,
       "team": "JAX",
-      "trend": -292
+      "trend": -182
     },
     {
       "key": "3651",
       "id": "6804",
       "name": "Jordan Love",
       "pos": "QB",
-      "value": 2827.0,
+      "value": 2810.0,
       "rank": 58.0,
       "year": null,
       "team": "GB",
-      "trend": 191
+      "trend": 200
     },
     {
       "key": "9967",
       "id": "9224",
       "name": "Chase Brown",
       "pos": "RB",
-      "value": 2782.0,
+      "value": 2762.0,
       "rank": 59.0,
       "year": null,
       "team": "CIN",
-      "trend": -521
+      "trend": -423
     },
     {
       "key": "407",
       "id": "5967",
       "name": "Tony Pollard",
       "pos": "RB",
-      "value": 2738.0,
+      "value": 2726.0,
       "rank": 60.0,
       "year": null,
       "team": "TEN",
-      "trend": 459
+      "trend": 400
     },
     {
       "key": "9843",
       "id": "10859",
       "name": "Sam LaPorta",
       "pos": "TE",
-      "value": 2732.0,
+      "value": 2723.0,
       "rank": 61.0,
       "year": null,
       "team": "DET",
-      "trend": 109
-    },
-    {
-      "key": "1326",
-      "id": "5850",
-      "name": "Josh Jacobs",
-      "pos": "RB",
-      "value": 2725.0,
-      "rank": 62.0,
-      "year": null,
-      "team": "GB",
-      "trend": 469
+      "trend": 30
     },
     {
       "key": "12643",
       "id": "12481",
       "name": "Cam Skattebo",
       "pos": "RB",
-      "value": 2682.0,
-      "rank": 63.0,
+      "value": 2721.0,
+      "rank": 62.0,
       "year": null,
       "team": "NYG",
-      "trend": -403
+      "trend": -201
     },
     {
-      "key": "880",
-      "id": "4046",
-      "name": "Patrick Mahomes",
-      "pos": "QB",
-      "value": 2633.0,
-      "rank": 64.0,
-      "year": null,
-      "team": "KC",
-      "trend": -312
-    },
-    {
-      "key": "12595",
-      "id": "12514",
-      "name": "Emeka Egbuka",
-      "pos": "WR",
-      "value": 2618.0,
-      "rank": 65.0,
-      "year": null,
-      "team": "TB",
-      "trend": -104
-    },
-    {
-      "key": "7315",
-      "id": "8150",
-      "name": "Kyren Williams",
+      "key": "1326",
+      "id": "5850",
+      "name": "Josh Jacobs",
       "pos": "RB",
-      "value": 2617.0,
-      "rank": 66.0,
+      "value": 2708.0,
+      "rank": 63.0,
       "year": null,
-      "team": "LAR",
-      "trend": -463
+      "team": "GB",
+      "trend": 371
     },
     {
       "key": "3101",
       "id": "4881",
       "name": "Lamar Jackson",
       "pos": "QB",
-      "value": 2612.0,
-      "rank": 67.0,
+      "value": 2642.0,
+      "rank": 64.0,
       "year": null,
       "team": "BAL",
-      "trend": -58
+      "trend": 8
     },
     {
       "key": "9921",
       "id": "9753",
       "name": "Zach Charbonnet",
       "pos": "RB",
-      "value": 2610.0,
-      "rank": 68.0,
+      "value": 2624.0,
+      "rank": 65.0,
       "year": null,
       "team": "SEA",
-      "trend": 444
+      "trend": 469
+    },
+    {
+      "key": "12595",
+      "id": "12514",
+      "name": "Emeka Egbuka",
+      "pos": "WR",
+      "value": 2621.0,
+      "rank": 66.0,
+      "year": null,
+      "team": "TB",
+      "trend": -134
+    },
+    {
+      "key": "880",
+      "id": "4046",
+      "name": "Patrick Mahomes",
+      "pos": "QB",
+      "value": 2615.0,
+      "rank": 67.0,
+      "year": null,
+      "team": "KC",
+      "trend": -377
+    },
+    {
+      "key": "7315",
+      "id": "8150",
+      "name": "Kyren Williams",
+      "pos": "RB",
+      "value": 2578.0,
+      "rank": 68.0,
+      "year": null,
+      "team": "LAR",
+      "trend": -639
     },
     {
       "key": "9838",
       "id": "9758",
       "name": "C.J. Stroud",
       "pos": "QB",
-      "value": 2537.0,
+      "value": 2576.0,
       "rank": 69.0,
       "year": null,
       "team": "HOU",
-      "trend": -103
+      "trend": -131
     },
     {
       "key": "11701",
       "id": "11566",
       "name": "Jayden Daniels",
       "pos": "QB",
-      "value": 2531.0,
+      "value": 2547.0,
       "rank": 70.0,
       "year": null,
       "team": "WAS",
-      "trend": -476
-    },
-    {
-      "key": "6285",
-      "id": "8228",
-      "name": "Jaylen Warren",
-      "pos": "RB",
-      "value": 2497.0,
-      "rank": 71.0,
-      "year": null,
-      "team": "PIT",
-      "trend": -159
-    },
-    {
-      "key": "5709",
-      "id": "4217",
-      "name": "George Kittle",
-      "pos": "TE",
-      "value": 2473.0,
-      "rank": 72.0,
-      "year": null,
-      "team": "SF",
-      "trend": 68
+      "trend": -440
     },
     {
       "key": "12634",
       "id": "12492",
       "name": "Pat Bryant",
       "pos": "WR",
-      "value": 2449.0,
-      "rank": 73.0,
+      "value": 2460.0,
+      "rank": 71.0,
       "year": null,
       "team": "DEN",
-      "trend": 1259
+      "trend": 1238
     },
     {
-      "key": "4294",
-      "id": "7611",
-      "name": "Rhamondre Stevenson",
+      "key": "5709",
+      "id": "4217",
+      "name": "George Kittle",
+      "pos": "TE",
+      "value": 2450.0,
+      "rank": 72.0,
+      "year": null,
+      "team": "SF",
+      "trend": 120
+    },
+    {
+      "key": "6285",
+      "id": "8228",
+      "name": "Jaylen Warren",
       "pos": "RB",
-      "value": 2422.0,
-      "rank": 74.0,
+      "value": 2432.0,
+      "rank": 73.0,
       "year": null,
-      "team": "NE",
-      "trend": 571
-    },
-    {
-      "key": "13550",
-      "id": "13294",
-      "name": "Makai Lemon",
-      "pos": "WR",
-      "value": 2410.0,
-      "rank": 75.0,
-      "year": null,
-      "team": "PHI",
-      "trend": 88
+      "team": "PIT",
+      "trend": -121
     },
     {
       "key": "13467",
       "id": "13286",
       "name": "Jadarian Price",
       "pos": "RB",
-      "value": 2406.0,
-      "rank": 76.0,
+      "value": 2428.0,
+      "rank": 74.0,
       "year": null,
       "team": "SEA",
-      "trend": -203
+      "trend": -231
+    },
+    {
+      "key": "13550",
+      "id": "13294",
+      "name": "Makai Lemon",
+      "pos": "WR",
+      "value": 2415.0,
+      "rank": 75.0,
+      "year": null,
+      "team": "PHI",
+      "trend": 9
+    },
+    {
+      "key": "4294",
+      "id": "7611",
+      "name": "Rhamondre Stevenson",
+      "pos": "RB",
+      "value": 2402.0,
+      "rank": 76.0,
+      "year": null,
+      "team": "NE",
+      "trend": 425
     },
     {
       "key": "7257",
       "id": "4866",
       "name": "Saquon Barkley",
       "pos": "RB",
-      "value": 2375.0,
+      "value": 2347.0,
       "rank": 77.0,
       "year": null,
       "team": "PHI",
-      "trend": -134
+      "trend": -46
     },
     {
       "key": "6637",
       "id": "3294",
       "name": "Dak Prescott",
       "pos": "QB",
-      "value": 2324.0,
+      "value": 2331.0,
       "rank": 78.0,
       "year": null,
       "team": "DAL",
-      "trend": 64
+      "trend": -40
     },
     {
       "key": "13497",
       "id": "13269",
       "name": "Fernando Mendoza",
       "pos": "QB",
-      "value": 2279.0,
+      "value": 2306.0,
       "rank": 79.0,
       "year": null,
       "team": "LV",
-      "trend": -49
+      "trend": 3
     },
     {
       "key": "12603",
       "id": "12522",
       "name": "Cam Ward",
       "pos": "QB",
-      "value": 2272.0,
+      "value": 2303.0,
       "rank": 80.0,
       "year": null,
       "team": "TEN",
-      "trend": 710
-    },
-    {
-      "key": "3156",
-      "id": "7543",
-      "name": "Travis Etienne Jr.",
-      "pos": "RB",
-      "value": 2256.0,
-      "rank": 81.0,
-      "year": null,
-      "team": "NO",
-      "trend": 166
+      "trend": 652
     },
     {
       "key": "11748",
       "id": "11576",
       "name": "Braelon Allen",
       "pos": "RB",
-      "value": 2252.0,
-      "rank": 82.0,
+      "value": 2266.0,
+      "rank": 81.0,
       "year": null,
       "team": "NYJ",
-      "trend": 184
-    },
-    {
-      "key": "6110",
-      "id": "4983",
-      "name": "DJ Moore",
-      "pos": "WR",
-      "value": 2252.0,
-      "rank": 83.0,
-      "year": null,
-      "team": "BUF",
-      "trend": 90
-    },
-    {
-      "key": "13521",
-      "id": "13346",
-      "name": "Denzel Boston",
-      "pos": "WR",
-      "value": 2246.0,
-      "rank": 84.0,
-      "year": null,
-      "team": "CLE",
-      "trend": -56
-    },
-    {
-      "key": "12601",
-      "id": "12489",
-      "name": "RJ Harvey",
-      "pos": "RB",
-      "value": 2221.0,
-      "rank": 85.0,
-      "year": null,
-      "team": "DEN",
-      "trend": 508
+      "trend": 269
     },
     {
       "key": "5421",
       "id": "3198",
       "name": "Derrick Henry",
       "pos": "RB",
-      "value": 2220.0,
-      "rank": 86.0,
+      "value": 2255.0,
+      "rank": 82.0,
       "year": null,
       "team": "BAL",
-      "trend": -668
+      "trend": -482
+    },
+    {
+      "key": "6110",
+      "id": "4983",
+      "name": "DJ Moore",
+      "pos": "WR",
+      "value": 2250.0,
+      "rank": 83.0,
+      "year": null,
+      "team": "BUF",
+      "trend": 63
+    },
+    {
+      "key": "13521",
+      "id": "13346",
+      "name": "Denzel Boston",
+      "pos": "WR",
+      "value": 2248.0,
+      "rank": 84.0,
+      "year": null,
+      "team": "CLE",
+      "trend": -12
+    },
+    {
+      "key": "3156",
+      "id": "7543",
+      "name": "Travis Etienne Jr.",
+      "pos": "RB",
+      "value": 2225.0,
+      "rank": 85.0,
+      "year": null,
+      "team": "NO",
+      "trend": 163
+    },
+    {
+      "key": "12601",
+      "id": "12489",
+      "name": "RJ Harvey",
+      "pos": "RB",
+      "value": 2215.0,
+      "rank": 86.0,
+      "year": null,
+      "team": "DEN",
+      "trend": 529
     },
     {
       "key": "12580",
       "id": "12529",
       "name": "TreVeyon Henderson",
       "pos": "RB",
-      "value": 2208.0,
+      "value": 2214.0,
       "rank": 87.0,
       "year": null,
       "team": "NE",
-      "trend": 244
-    },
-    {
-      "key": "12711",
-      "id": "12534",
-      "name": "Kyle Monangai",
-      "pos": "RB",
-      "value": 2180.0,
-      "rank": 88.0,
-      "year": null,
-      "team": "CHI",
-      "trend": 175
+      "trend": 126
     },
     {
       "key": "13503",
       "id": "13337",
       "name": "Emmett Johnson",
       "pos": "RB",
-      "value": 2142.0,
-      "rank": 89.0,
+      "value": 2162.0,
+      "rank": 88.0,
       "year": null,
       "team": "KC",
-      "trend": -834
+      "trend": -811
     },
     {
       "key": "13500",
       "id": "13276",
       "name": "Omar Cooper Jr.",
       "pos": "WR",
-      "value": 2135.0,
-      "rank": 90.0,
+      "value": 2155.0,
+      "rank": 89.0,
       "year": null,
       "team": "NYJ",
-      "trend": 34
+      "trend": 109
+    },
+    {
+      "key": "12711",
+      "id": "12534",
+      "name": "Kyle Monangai",
+      "pos": "RB",
+      "value": 2150.0,
+      "rank": 90.0,
+      "year": null,
+      "team": "CHI",
+      "trend": 219
     },
     {
       "key": "11734",
       "id": "11628",
       "name": "Marvin Harrison Jr.",
       "pos": "WR",
-      "value": 2085.0,
+      "value": 2100.0,
       "rank": 91.0,
       "year": null,
       "team": "HOU",
-      "trend": 448
+      "trend": 359
     },
     {
       "key": "8587",
       "id": "3163",
       "name": "Jared Goff",
       "pos": "QB",
-      "value": 2084.0,
+      "value": 2086.0,
       "rank": 92.0,
       "year": null,
       "team": "DET",
-      "trend": 87
+      "trend": 65
     },
     {
       "key": "9824",
       "id": "9484",
       "name": "Tucker Kraft",
       "pos": "TE",
-      "value": 2083.0,
+      "value": 2072.0,
       "rank": 93.0,
       "year": null,
       "team": "GB",
-      "trend": -258
-    },
-    {
-      "key": "9944",
-      "id": "9228",
-      "name": "Bryce Young",
-      "pos": "QB",
-      "value": 2069.0,
-      "rank": 94.0,
-      "year": null,
-      "team": "CAR",
-      "trend": 387
-    },
-    {
-      "key": "8448",
-      "id": "6797",
-      "name": "Justin Herbert",
-      "pos": "QB",
-      "value": 2058.0,
-      "rank": 95.0,
-      "year": null,
-      "team": "LAC",
-      "trend": 342
-    },
-    {
-      "key": "11783",
-      "id": "11646",
-      "name": "Jalen Coker",
-      "pos": "WR",
-      "value": 2049.0,
-      "rank": 96.0,
-      "year": null,
-      "team": "CAR",
-      "trend": 347
-    },
-    {
-      "key": "9915",
-      "id": "9506",
-      "name": "Sean Tucker",
-      "pos": "RB",
-      "value": 2039.0,
-      "rank": 97.0,
-      "year": null,
-      "team": "TB",
-      "trend": 1914
+      "trend": -144
     },
     {
       "key": "12609",
       "id": "12508",
       "name": "Jaxson Dart",
       "pos": "QB",
-      "value": 2021.0,
-      "rank": 98.0,
+      "value": 2067.0,
+      "rank": 94.0,
       "year": null,
       "team": "NYG",
-      "trend": -5
+      "trend": 77
+    },
+    {
+      "key": "9944",
+      "id": "9228",
+      "name": "Bryce Young",
+      "pos": "QB",
+      "value": 2060.0,
+      "rank": 95.0,
+      "year": null,
+      "team": "CAR",
+      "trend": 363
+    },
+    {
+      "key": "8448",
+      "id": "6797",
+      "name": "Justin Herbert",
+      "pos": "QB",
+      "value": 2052.0,
+      "rank": 96.0,
+      "year": null,
+      "team": "LAC",
+      "trend": 303
+    },
+    {
+      "key": "11783",
+      "id": "11646",
+      "name": "Jalen Coker",
+      "pos": "WR",
+      "value": 2031.0,
+      "rank": 97.0,
+      "year": null,
+      "team": "CAR",
+      "trend": 290
+    },
+    {
+      "key": "9915",
+      "id": "9506",
+      "name": "Sean Tucker",
+      "pos": "RB",
+      "value": 2016.0,
+      "rank": 98.0,
+      "year": null,
+      "team": "TB",
+      "trend": 1792
     },
     {
       "key": "9929",
       "id": "10229",
       "name": "Rashee Rice",
       "pos": "WR",
-      "value": 1986.0,
+      "value": 2010.0,
       "rank": 99.0,
       "year": null,
       "team": "KC",
-      "trend": -486
+      "trend": -605
     },
     {
       "key": "9952",
       "id": "10232",
       "name": "Michael Wilson",
       "pos": "WR",
-      "value": 1948.0,
+      "value": 1939.0,
       "rank": 100.0,
       "year": null,
       "team": "ARI",
-      "trend": -98
+      "trend": -184
     },
     {
       "key": "9847",
       "id": "9756",
       "name": "Jordan Addison",
       "pos": "WR",
-      "value": 1911.0,
+      "value": 1905.0,
       "rank": 101.0,
       "year": null,
       "team": "MIN",
-      "trend": 194
+      "trend": 242
     },
     {
       "key": "9936",
       "id": "9500",
       "name": "Josh Downs",
       "pos": "WR",
-      "value": 1900.0,
+      "value": 1886.0,
       "rank": 102.0,
       "year": null,
       "team": "KC",
-      "trend": 33
+      "trend": 25
     },
     {
       "key": "13422",
@@ -1135,358 +1135,347 @@
       "rank": 103.0,
       "year": null,
       "team": "WAS",
-      "trend": -255
+      "trend": -198
     },
     {
       "key": "8607",
       "id": "8134",
       "name": "Khalil Shakir",
       "pos": "WR",
-      "value": 1872.0,
+      "value": 1865.0,
       "rank": 104.0,
       "year": null,
       "team": "BUF",
-      "trend": 642
+      "trend": 577
     },
     {
       "key": "8215",
       "id": "5844",
       "name": "T.J. Hockenson",
       "pos": "TE",
-      "value": 1850.0,
+      "value": 1847.0,
       "rank": 105.0,
       "year": null,
       "team": "MIN",
-      "trend": 302
+      "trend": 248
     },
     {
       "key": "4118",
       "id": "5859",
       "name": "A.J. Brown",
       "pos": "WR",
-      "value": 1833.0,
+      "value": 1830.0,
       "rank": 106.0,
       "year": null,
       "team": "NE",
-      "trend": -126
-    },
-    {
-      "key": "13592",
-      "id": "13414",
-      "name": "Kaelon Black",
-      "pos": "RB",
-      "value": 1812.0,
-      "rank": 107.0,
-      "year": null,
-      "team": "SF",
-      "trend": 121
-    },
-    {
-      "key": "13446",
-      "id": "13330",
-      "name": "Kenyon Sadiq",
-      "pos": "TE",
-      "value": 1809.0,
-      "rank": 108.0,
-      "year": null,
-      "team": "NYJ",
-      "trend": -28
+      "trend": -121
     },
     {
       "key": "12616",
       "id": "12495",
       "name": "Ollie Gordon II",
       "pos": "RB",
-      "value": 1787.0,
-      "rank": 109.0,
+      "value": 1820.0,
+      "rank": 107.0,
       "year": null,
       "team": "MIA",
-      "trend": -155
+      "trend": -151
+    },
+    {
+      "key": "13446",
+      "id": "13330",
+      "name": "Kenyon Sadiq",
+      "pos": "TE",
+      "value": 1817.0,
+      "rank": 108.0,
+      "year": null,
+      "team": "NYJ",
+      "trend": -27
+    },
+    {
+      "key": "13592",
+      "id": "13414",
+      "name": "Kaelon Black",
+      "pos": "RB",
+      "value": 1804.0,
+      "rank": 109.0,
+      "year": null,
+      "team": "SF",
+      "trend": 121
     },
     {
       "key": "12697",
       "id": "12533",
       "name": "Jacory Croskey-Merritt",
       "pos": "RB",
-      "value": 1772.0,
+      "value": 1783.0,
       "rank": 110.0,
       "year": null,
       "team": "WAS",
-      "trend": 124
+      "trend": 131
     },
     {
       "key": "7495",
       "id": "2216",
       "name": "Mike Evans",
       "pos": "WR",
-      "value": 1764.0,
+      "value": 1753.0,
       "rank": 111.0,
       "year": null,
       "team": "SF",
-      "trend": -314
+      "trend": -259
     },
     {
       "key": "11728",
       "id": "11563",
       "name": "Bo Nix",
       "pos": "QB",
-      "value": 1750.0,
+      "value": 1743.0,
       "rank": 112.0,
       "year": null,
       "team": "DEN",
-      "trend": -58
+      "trend": -43
     },
     {
       "key": "280",
       "id": "7553",
       "name": "Kyle Pitts Sr.",
       "pos": "TE",
-      "value": 1738.0,
+      "value": 1715.0,
       "rank": 113.0,
       "year": null,
       "team": "ATL",
-      "trend": 160
+      "trend": 76
     },
     {
       "key": "9819",
       "id": "10236",
       "name": "Dalton Kincaid",
       "pos": "TE",
-      "value": 1715.0,
+      "value": 1713.0,
       "rank": 114.0,
       "year": null,
       "team": "BUF",
-      "trend": -27
-    },
-    {
-      "key": "13586",
-      "id": "13417",
-      "name": "De'Zhaun Stribling",
-      "pos": "WR",
-      "value": 1685.0,
-      "rank": 115.0,
-      "year": null,
-      "team": "SF",
-      "trend": -77
-    },
-    {
-      "key": "5240",
-      "id": "5846",
-      "name": "DK Metcalf",
-      "pos": "WR",
-      "value": 1663.0,
-      "rank": 116.0,
-      "year": null,
-      "team": "PIT",
-      "trend": 248
+      "trend": 14
     },
     {
       "key": "11726",
       "id": "11631",
       "name": "Brian Thomas Jr.",
       "pos": "WR",
-      "value": 1655.0,
-      "rank": 117.0,
+      "value": 1702.0,
+      "rank": 115.0,
       "year": null,
       "team": "JAX",
-      "trend": -5
+      "trend": 71
+    },
+    {
+      "key": "13586",
+      "id": "13417",
+      "name": "De'Zhaun Stribling",
+      "pos": "WR",
+      "value": 1674.0,
+      "rank": 116.0,
+      "year": null,
+      "team": "SF",
+      "trend": -143
+    },
+    {
+      "key": "5240",
+      "id": "5846",
+      "name": "DK Metcalf",
+      "pos": "WR",
+      "value": 1656.0,
+      "rank": 117.0,
+      "year": null,
+      "team": "PIT",
+      "trend": 250
     },
     {
       "key": "1503",
       "id": "2133",
       "name": "Davante Adams",
       "pos": "WR",
-      "value": 1649.0,
+      "value": 1655.0,
       "rank": 118.0,
       "year": null,
       "team": "LAR",
-      "trend": -446
-    },
-    {
-      "key": "1409",
-      "id": "7526",
-      "name": "Jaylen Waddle",
-      "pos": "WR",
-      "value": 1624.0,
-      "rank": 119.0,
-      "year": null,
-      "team": "DEN",
-      "trend": -260
-    },
-    {
-      "key": "6407",
-      "id": "6904",
-      "name": "Jalen Hurts",
-      "pos": "QB",
-      "value": 1610.0,
-      "rank": 120.0,
-      "year": null,
-      "team": "PHI",
-      "trend": -113
+      "trend": -432
     },
     {
       "key": "13451",
       "id": "13296",
       "name": "Caleb Douglas",
       "pos": "WR",
-      "value": 1608.0,
-      "rank": 121.0,
+      "value": 1645.0,
+      "rank": 119.0,
       "year": null,
       "team": "MIA",
-      "trend": -86
+      "trend": -3
+    },
+    {
+      "key": "1409",
+      "id": "7526",
+      "name": "Jaylen Waddle",
+      "pos": "WR",
+      "value": 1636.0,
+      "rank": 120.0,
+      "year": null,
+      "team": "DEN",
+      "trend": -279
+    },
+    {
+      "key": "6407",
+      "id": "6904",
+      "name": "Jalen Hurts",
+      "pos": "QB",
+      "value": 1633.0,
+      "rank": 121.0,
+      "year": null,
+      "team": "PHI",
+      "trend": -25
     },
     {
       "key": "5433",
       "id": "8142",
       "name": "Alec Pierce",
       "pos": "WR",
-      "value": 1597.0,
+      "value": 1614.0,
       "rank": 122.0,
       "year": null,
       "team": "IND",
-      "trend": -77
+      "trend": -46
     },
     {
       "key": "6408",
       "id": "8132",
       "name": "Tyler Allgeier",
       "pos": "RB",
-      "value": 1589.0,
+      "value": 1587.0,
       "rank": 123.0,
       "year": null,
       "team": "ARI",
-      "trend": 346
-    },
-    {
-      "key": "2204",
-      "id": "1466",
-      "name": "Travis Kelce",
-      "pos": "TE",
-      "value": 1541.0,
-      "rank": 124.0,
-      "year": null,
-      "team": "KC",
-      "trend": 21
-    },
-    {
-      "key": "13516",
-      "id": "13274",
-      "name": "Germie Bernard",
-      "pos": "WR",
-      "value": 1511.0,
-      "rank": 125.0,
-      "year": null,
-      "team": "PIT",
-      "trend": -84
+      "trend": 376
     },
     {
       "key": "4174",
       "id": "8154",
       "name": "Brian Robinson Jr.",
       "pos": "RB",
-      "value": 1509.0,
-      "rank": 126.0,
+      "value": 1546.0,
+      "rank": 124.0,
       "year": null,
       "team": "ATL",
-      "trend": 811
+      "trend": 897
+    },
+    {
+      "key": "2204",
+      "id": "1466",
+      "name": "Travis Kelce",
+      "pos": "TE",
+      "value": 1527.0,
+      "rank": 125.0,
+      "year": null,
+      "team": "KC",
+      "trend": 33
     },
     {
       "key": "12638",
       "id": "12469",
       "name": "Dylan Sampson",
       "pos": "RB",
-      "value": 1502.0,
-      "rank": 127.0,
+      "value": 1512.0,
+      "rank": 126.0,
       "year": null,
       "team": "CLE",
-      "trend": 192
+      "trend": 184
+    },
+    {
+      "key": "13516",
+      "id": "13274",
+      "name": "Germie Bernard",
+      "pos": "WR",
+      "value": 1509.0,
+      "rank": 127.0,
+      "year": null,
+      "team": "PIT",
+      "trend": -71
     },
     {
       "key": "13536",
       "id": "13317",
       "name": "Ted Hurst III",
       "pos": "WR",
-      "value": 1490.0,
+      "value": 1488.0,
       "rank": 128.0,
       "year": null,
       "team": "TB",
-      "trend": 346
+      "trend": 314
     },
     {
       "key": "13517",
       "id": "13305",
       "name": "Mike Washington Jr.",
       "pos": "RB",
-      "value": 1459.0,
+      "value": 1483.0,
       "rank": 129.0,
       "year": null,
       "team": "LV",
-      "trend": -47
+      "trend": -88
     },
     {
       "key": "12599",
       "id": "12474",
       "name": "Woody Marks",
       "pos": "RB",
-      "value": 1454.0,
+      "value": 1448.0,
       "rank": 130.0,
       "year": null,
       "team": "HOU",
-      "trend": 96
-    },
-    {
-      "key": "2463",
-      "id": "5947",
-      "name": "Jakobi Meyers",
-      "pos": "WR",
-      "value": 1452.0,
-      "rank": 131.0,
-      "year": null,
-      "team": "JAX",
-      "trend": 91
-    },
-    {
-      "key": "30127",
-      "id": "13670",
-      "name": "Harrison Wallace III",
-      "pos": "WR",
-      "value": 1421.0,
-      "rank": 132.0,
-      "year": null,
-      "team": "ARI",
-      "trend": 1007
-    },
-    {
-      "key": "2495",
-      "id": "5872",
-      "name": "Deebo Samuel Sr.",
-      "pos": "WR",
-      "value": 1416.0,
-      "rank": 133.0,
-      "year": null,
-      "team": "SF",
-      "trend": 156
+      "trend": 120
     },
     {
       "key": "13475",
       "id": "13285",
       "name": "Malachi Fields",
       "pos": "WR",
-      "value": 1410.0,
-      "rank": 134.0,
+      "value": 1447.0,
+      "rank": 131.0,
       "year": null,
       "team": "NYG",
-      "trend": 146
+      "trend": 246
     },
     {
-      "key": "2382",
-      "id": "4199",
-      "name": "Aaron Jones Sr.",
-      "pos": "RB",
-      "value": 1399.0,
-      "rank": 135.0,
+      "key": "2463",
+      "id": "5947",
+      "name": "Jakobi Meyers",
+      "pos": "WR",
+      "value": 1447.0,
+      "rank": 132.0,
       "year": null,
-      "team": "MIN",
+      "team": "JAX",
+      "trend": 55
+    },
+    {
+      "key": "30127",
+      "id": "13670",
+      "name": "Harrison Wallace III",
+      "pos": "WR",
+      "value": 1426.0,
+      "rank": 133.0,
+      "year": null,
+      "team": "ARI",
+      "trend": 1012
+    },
+    {
+      "key": "2495",
+      "id": "5872",
+      "name": "Deebo Samuel Sr.",
+      "pos": "WR",
+      "value": 1412.0,
+      "rank": 134.0,
+      "year": null,
+      "team": "SF",
       "trend": 55
     },
     {
@@ -1494,231 +1483,253 @@
       "id": "13421",
       "name": "Eli Raridon",
       "pos": "TE",
-      "value": 1395.0,
-      "rank": 136.0,
+      "value": 1411.0,
+      "rank": 135.0,
       "year": null,
       "team": "NE",
-      "trend": 293
+      "trend": 264
     },
     {
-      "key": "12623",
-      "id": "12499",
-      "name": "Elic Ayomanor",
-      "pos": "WR",
-      "value": 1393.0,
-      "rank": 137.0,
+      "key": "2382",
+      "id": "4199",
+      "name": "Aaron Jones Sr.",
+      "pos": "RB",
+      "value": 1408.0,
+      "rank": 136.0,
       "year": null,
-      "team": "TEN",
-      "trend": 511
-    },
-    {
-      "key": "13445",
-      "id": "13349",
-      "name": "Eli Stowers",
-      "pos": "TE",
-      "value": 1391.0,
-      "rank": 138.0,
-      "year": null,
-      "team": "PHI",
-      "trend": 171
+      "team": "MIN",
+      "trend": 18
     },
     {
       "key": "3463",
       "id": "4147",
       "name": "Samaje Perine",
       "pos": "RB",
-      "value": 1384.0,
-      "rank": 139.0,
+      "value": 1404.0,
+      "rank": 137.0,
       "year": null,
       "team": "CIN",
-      "trend": 445
+      "trend": 426
+    },
+    {
+      "key": "13445",
+      "id": "13349",
+      "name": "Eli Stowers",
+      "pos": "TE",
+      "value": 1390.0,
+      "rank": 138.0,
+      "year": null,
+      "team": "PHI",
+      "trend": 164
+    },
+    {
+      "key": "12623",
+      "id": "12499",
+      "name": "Elic Ayomanor",
+      "pos": "WR",
+      "value": 1387.0,
+      "rank": 139.0,
+      "year": null,
+      "team": "TEN",
+      "trend": 583
     },
     {
       "key": "11725",
       "id": "11583",
       "name": "Jonathon Brooks",
       "pos": "RB",
-      "value": 1377.0,
+      "value": 1383.0,
       "rank": 140.0,
       "year": null,
       "team": "CAR",
-      "trend": 37
+      "trend": 69
     },
     {
       "key": "13523",
       "id": "13293",
       "name": "Ja'Kobi Lane",
       "pos": "WR",
-      "value": 1369.0,
+      "value": 1366.0,
       "rank": 141.0,
       "year": null,
       "team": "BAL",
-      "trend": 64
+      "trend": 37
     },
     {
       "key": "5469",
       "id": "8408",
       "name": "Jordan Mason",
       "pos": "RB",
-      "value": 1340.0,
+      "value": 1358.0,
       "rank": 142.0,
       "year": null,
       "team": "MIN",
-      "trend": 110
-    },
-    {
-      "key": "9925",
-      "id": "9225",
-      "name": "Tank Bigsby",
-      "pos": "RB",
-      "value": 1326.0,
-      "rank": 143.0,
-      "year": null,
-      "team": "PHI",
-      "trend": 646
+      "trend": 118
     },
     {
       "key": "9879",
       "id": "9754",
       "name": "Quentin Johnston",
       "pos": "WR",
-      "value": 1318.0,
-      "rank": 144.0,
+      "value": 1325.0,
+      "rank": 143.0,
       "year": null,
       "team": "LAC",
-      "trend": 211
+      "trend": 213
+    },
+    {
+      "key": "9925",
+      "id": "9225",
+      "name": "Tank Bigsby",
+      "pos": "RB",
+      "value": 1321.0,
+      "rank": 144.0,
+      "year": null,
+      "team": "PHI",
+      "trend": 756
     },
     {
       "key": "9948",
       "id": "9480",
       "name": "Brenton Strange",
       "pos": "TE",
-      "value": 1309.0,
+      "value": 1319.0,
       "rank": 145.0,
       "year": null,
       "team": "JAX",
-      "trend": -141
+      "trend": -93
     },
     {
-      "key": "12686",
-      "id": "12545",
-      "name": "Tyler Shough",
-      "pos": "QB",
-      "value": 1304.0,
+      "key": "12679",
+      "id": "12535",
+      "name": "Isaac TeSlaa",
+      "pos": "WR",
+      "value": 1300.0,
       "rank": 146.0,
       "year": null,
-      "team": "NO",
-      "trend": -359
+      "team": "DET",
+      "trend": 648
     },
     {
       "key": "7515",
       "id": "5892",
       "name": "David Montgomery",
       "pos": "RB",
-      "value": 1301.0,
+      "value": 1299.0,
       "rank": 147.0,
       "year": null,
       "team": "HOU",
-      "trend": -435
-    },
-    {
-      "key": "3214",
-      "id": "2449",
-      "name": "Stefon Diggs",
-      "pos": "WR",
-      "value": 1296.0,
-      "rank": 148.0,
-      "year": null,
-      "team": "WAS",
-      "trend": -257
-    },
-    {
-      "key": "12596",
-      "id": "12487",
-      "name": "Terrance Ferguson",
-      "pos": "TE",
-      "value": 1292.0,
-      "rank": 149.0,
-      "year": null,
-      "team": "LAR",
-      "trend": -76
-    },
-    {
-      "key": "11422",
-      "id": "11435",
-      "name": "Emanuel Wilson",
-      "pos": "RB",
-      "value": 1279.0,
-      "rank": 150.0,
-      "year": null,
-      "team": "SEA",
-      "trend": 1172
+      "trend": -460
     },
     {
       "key": "8007",
       "id": "4943",
       "name": "Sam Darnold",
       "pos": "QB",
-      "value": 1271.0,
+      "value": 1297.0,
+      "rank": 148.0,
+      "year": null,
+      "team": "SEA",
+      "trend": 125
+    },
+    {
+      "key": "12686",
+      "id": "12545",
+      "name": "Tyler Shough",
+      "pos": "QB",
+      "value": 1290.0,
+      "rank": 149.0,
+      "year": null,
+      "team": "NO",
+      "trend": -347
+    },
+    {
+      "key": "12596",
+      "id": "12487",
+      "name": "Terrance Ferguson",
+      "pos": "TE",
+      "value": 1289.0,
+      "rank": 150.0,
+      "year": null,
+      "team": "LAR",
+      "trend": -104
+    },
+    {
+      "key": "11422",
+      "id": "11435",
+      "name": "Emanuel Wilson",
+      "pos": "RB",
+      "value": 1288.0,
       "rank": 151.0,
       "year": null,
       "team": "SEA",
-      "trend": 85
+      "trend": 1051
+    },
+    {
+      "key": "3214",
+      "id": "2449",
+      "name": "Stefon Diggs",
+      "pos": "WR",
+      "value": 1282.0,
+      "rank": 152.0,
+      "year": null,
+      "team": "WAS",
+      "trend": -234
     },
     {
       "key": "13453",
       "id": "13311",
       "name": "Chris Bell",
       "pos": "WR",
-      "value": 1259.0,
-      "rank": 152.0,
+      "value": 1251.0,
+      "rank": 153.0,
       "year": null,
       "team": "MIA",
-      "trend": 58
+      "trend": 67
     },
     {
       "key": "12652",
       "id": "12484",
       "name": "Jayden Higgins",
       "pos": "WR",
-      "value": 1236.0,
-      "rank": 153.0,
-      "year": null,
-      "team": "HOU",
-      "trend": -140
-    },
-    {
-      "key": "4864",
-      "id": "5927",
-      "name": "Terry McLaurin",
-      "pos": "WR",
-      "value": 1234.0,
+      "value": 1240.0,
       "rank": 154.0,
       "year": null,
-      "team": "WAS",
-      "trend": 185
+      "team": "HOU",
+      "trend": -111
     },
     {
       "key": "4091",
       "id": "8126",
       "name": "Wan'Dale Robinson",
       "pos": "WR",
-      "value": 1233.0,
+      "value": 1236.0,
       "rank": 155.0,
       "year": null,
       "team": "TEN",
-      "trend": -41
+      "trend": -25
     },
     {
-      "key": "2737",
-      "id": "4892",
-      "name": "Baker Mayfield",
-      "pos": "QB",
-      "value": 1231.0,
+      "key": "13582",
+      "id": "13424",
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "value": 1234.0,
       "rank": 156.0,
       "year": null,
-      "team": "TB",
-      "trend": 52
+      "team": "IND",
+      "trend": -24
+    },
+    {
+      "key": "4864",
+      "id": "5927",
+      "name": "Terry McLaurin",
+      "pos": "WR",
+      "value": 1232.0,
+      "rank": 157.0,
+      "year": null,
+      "team": "WAS",
+      "trend": 93
     },
     {
       "key": "11752",
@@ -1726,142 +1737,131 @@
       "name": "Ricky Pearsall",
       "pos": "WR",
       "value": 1230.0,
-      "rank": 157.0,
-      "year": null,
-      "team": "SF",
-      "trend": -98
-    },
-    {
-      "key": "13582",
-      "id": "13424",
-      "name": "Seth McGowan",
-      "pos": "RB",
-      "value": 1216.0,
       "rank": 158.0,
       "year": null,
-      "team": "IND",
-      "trend": -7
+      "team": "SF",
+      "trend": -113
     },
     {
-      "key": "12679",
-      "id": "12535",
-      "name": "Isaac TeSlaa",
-      "pos": "WR",
-      "value": 1215.0,
+      "key": "2737",
+      "id": "4892",
+      "name": "Baker Mayfield",
+      "pos": "QB",
+      "value": 1222.0,
       "rank": 159.0,
       "year": null,
-      "team": "DET",
-      "trend": 556
-    },
-    {
-      "key": "11711",
-      "id": "11625",
-      "name": "Adonai Mitchell",
-      "pos": "WR",
-      "value": 1205.0,
-      "rank": 160.0,
-      "year": null,
-      "team": "NYJ",
-      "trend": 68
-    },
-    {
-      "key": "5149",
-      "id": "6806",
-      "name": "J.K. Dobbins",
-      "pos": "RB",
-      "value": 1199.0,
-      "rank": 161.0,
-      "year": null,
-      "team": "JAX",
-      "trend": 422
+      "team": "TB",
+      "trend": -7
     },
     {
       "key": "7388",
       "id": "7694",
       "name": "Tommy Tremble",
       "pos": "TE",
-      "value": 1186.0,
-      "rank": 162.0,
+      "value": 1205.0,
+      "rank": 160.0,
       "year": null,
       "team": "CAR",
-      "trend": 1042
+      "trend": 1049
+    },
+    {
+      "key": "5149",
+      "id": "6806",
+      "name": "J.K. Dobbins",
+      "pos": "RB",
+      "value": 1200.0,
+      "rank": 161.0,
+      "year": null,
+      "team": "JAX",
+      "trend": 465
+    },
+    {
+      "key": "11711",
+      "id": "11625",
+      "name": "Adonai Mitchell",
+      "pos": "WR",
+      "value": 1196.0,
+      "rank": 162.0,
+      "year": null,
+      "team": "NYJ",
+      "trend": 13
     },
     {
       "key": "12587",
       "id": "12524",
       "name": "Shedeur Sanders",
       "pos": "QB",
-      "value": 1183.0,
+      "value": 1178.0,
       "rank": 163.0,
       "year": null,
       "team": "CLE",
-      "trend": 594
-    },
-    {
-      "key": "9873",
-      "id": "10213",
-      "name": "Tre Tucker",
-      "pos": "WR",
-      "value": 1166.0,
-      "rank": 164.0,
-      "year": null,
-      "team": "LV",
-      "trend": -12
-    },
-    {
-      "key": "1334",
-      "id": "1479",
-      "name": "Keenan Allen",
-      "pos": "WR",
-      "value": 1157.0,
-      "rank": 165.0,
-      "year": null,
-      "team": "SF",
-      "trend": 211
+      "trend": 509
     },
     {
       "key": "5156",
       "id": "5995",
       "name": "Justice Hill",
       "pos": "RB",
-      "value": 1132.0,
-      "rank": 166.0,
+      "value": 1175.0,
+      "rank": 164.0,
       "year": null,
       "team": "BAL",
-      "trend": 51
+      "trend": 131
+    },
+    {
+      "key": "9873",
+      "id": "10213",
+      "name": "Tre Tucker",
+      "pos": "WR",
+      "value": 1168.0,
+      "rank": 165.0,
+      "year": null,
+      "team": "LV",
+      "trend": -31
+    },
+    {
+      "key": "1334",
+      "id": "1479",
+      "name": "Keenan Allen",
+      "pos": "WR",
+      "value": 1151.0,
+      "rank": 166.0,
+      "year": null,
+      "team": "SF",
+      "trend": 228
+    },
+    {
+      "key": "1465",
+      "id": "7021",
+      "name": "Rico Dowdle",
+      "pos": "RB",
+      "value": 1143.0,
+      "rank": 167.0,
+      "year": null,
+      "team": "PIT",
+      "trend": -150
     },
     {
       "key": "675",
       "id": "3214",
       "name": "Hunter Henry",
       "pos": "TE",
-      "value": 1132.0,
-      "rank": 167.0,
-      "year": null,
-      "team": "NE",
-      "trend": 427
-    },
-    {
-      "key": "9931",
-      "id": "9482",
-      "name": "Michael Mayer",
-      "pos": "TE",
-      "value": 1128.0,
+      "value": 1142.0,
       "rank": 168.0,
       "year": null,
-      "team": "LV",
-      "trend": 3
+      "team": "NE",
+      "trend": 218
     },
     {
       "key": "2550",
       "id": "7600",
       "name": "Pat Freiermuth",
       "pos": "TE",
-      "value": 1124.0,
+      "value": 1128.0,
       "rank": 169.0,
       "year": null,
       "team": "PIT",
-      "trend": -68
+      "trend": -28
     },
     {
       "key": "11736",
@@ -1872,18 +1872,7 @@
       "rank": 170.0,
       "year": null,
       "team": "KC",
-      "trend": -52
-    },
-    {
-      "key": "2021",
-      "id": "8111",
-      "name": "Cade Otton",
-      "pos": "TE",
-      "value": 1121.0,
-      "rank": 171.0,
-      "year": null,
-      "team": "TB",
-      "trend": 711
+      "trend": -74
     },
     {
       "key": "9863",
@@ -1891,65 +1880,98 @@
       "name": "Jayden Reed",
       "pos": "WR",
       "value": 1119.0,
-      "rank": 172.0,
+      "rank": 171.0,
       "year": null,
       "team": "GB",
-      "trend": -18
+      "trend": -7
+    },
+    {
+      "key": "9931",
+      "id": "9482",
+      "name": "Michael Mayer",
+      "pos": "TE",
+      "value": 1117.0,
+      "rank": 172.0,
+      "year": null,
+      "team": "LV",
+      "trend": -51
+    },
+    {
+      "key": "2021",
+      "id": "8111",
+      "name": "Cade Otton",
+      "pos": "TE",
+      "value": 1117.0,
+      "rank": 173.0,
+      "year": null,
+      "team": "TB",
+      "trend": 710
     },
     {
       "key": "12826",
       "id": "12718",
       "name": "Konata Mumpfield",
       "pos": "WR",
-      "value": 1117.0,
-      "rank": 173.0,
-      "year": null,
-      "team": "LAR",
-      "trend": 15
-    },
-    {
-      "key": "1465",
-      "id": "7021",
-      "name": "Rico Dowdle",
-      "pos": "RB",
-      "value": 1113.0,
+      "value": 1116.0,
       "rank": 174.0,
       "year": null,
-      "team": "PIT",
-      "trend": -228
+      "team": "LAR",
+      "trend": 9
     },
     {
       "key": "12641",
       "id": "12472",
       "name": "Raheim Sanders",
       "pos": "RB",
-      "value": 1107.0,
+      "value": 1103.0,
       "rank": 175.0,
       "year": null,
       "team": "CLE",
-      "trend": 923
-    },
-    {
-      "key": "536",
-      "id": "1166",
-      "name": "Kirk Cousins",
-      "pos": "QB",
-      "value": 1105.0,
-      "rank": 176.0,
-      "year": null,
-      "team": "MIN",
-      "trend": 55
+      "trend": 912
     },
     {
       "key": "11720",
       "id": "11603",
       "name": "AJ Barner",
       "pos": "TE",
-      "value": 1100.0,
-      "rank": 177.0,
+      "value": 1099.0,
+      "rank": 176.0,
       "year": null,
       "team": "SEA",
-      "trend": 175
+      "trend": 90
+    },
+    {
+      "key": "536",
+      "id": "1166",
+      "name": "Kirk Cousins",
+      "pos": "QB",
+      "value": 1097.0,
+      "rank": 177.0,
+      "year": null,
+      "team": "MIN",
+      "trend": 12
+    },
+    {
+      "key": "12640",
+      "id": "12502",
+      "name": "Gunnar Helm",
+      "pos": "TE",
+      "value": 1094.0,
+      "rank": 178.0,
+      "year": null,
+      "team": "TEN",
+      "trend": 239
+    },
+    {
+      "key": "12593",
+      "id": "12509",
+      "name": "Tre' Harris",
+      "pos": "WR",
+      "value": 1092.0,
+      "rank": 179.0,
+      "year": null,
+      "team": "LAC",
+      "trend": 77
     },
     {
       "key": "11740",
@@ -1957,21 +1979,10 @@
       "name": "J.J. McCarthy",
       "pos": "QB",
       "value": 1091.0,
-      "rank": 178.0,
+      "rank": 180.0,
       "year": null,
       "team": "NYG",
-      "trend": 9
-    },
-    {
-      "key": "12640",
-      "id": "12502",
-      "name": "Gunnar Helm",
-      "pos": "TE",
-      "value": 1079.0,
-      "rank": 179.0,
-      "year": null,
-      "team": "TEN",
-      "trend": 312
+      "trend": 24
     },
     {
       "key": "6785",
@@ -1979,109 +1990,87 @@
       "name": "Jake Ferguson",
       "pos": "TE",
       "value": 1077.0,
-      "rank": 180.0,
-      "year": null,
-      "team": "DAL",
-      "trend": -12
-    },
-    {
-      "key": "12593",
-      "id": "12509",
-      "name": "Tre' Harris",
-      "pos": "WR",
-      "value": 1063.0,
       "rank": 181.0,
       "year": null,
-      "team": "LAC",
-      "trend": 13
-    },
-    {
-      "key": "722",
-      "id": "8210",
-      "name": "Chig Okonkwo",
-      "pos": "TE",
-      "value": 1058.0,
-      "rank": 182.0,
-      "year": null,
-      "team": "WAS",
-      "trend": -193
-    },
-    {
-      "key": "9951",
-      "id": "9229",
-      "name": "Anthony Richardson Sr.",
-      "pos": "QB",
-      "value": 1054.0,
-      "rank": 183.0,
-      "year": null,
-      "team": "IND",
-      "trend": 278
-    },
-    {
-      "key": "11873",
-      "id": "11783",
-      "name": "Ryan Flournoy",
-      "pos": "WR",
-      "value": 1049.0,
-      "rank": 184.0,
-      "year": null,
       "team": "DAL",
-      "trend": -125
-    },
-    {
-      "key": "12123",
-      "id": "11655",
-      "name": "Tyrone Tracy Jr.",
-      "pos": "RB",
-      "value": 1030.0,
-      "rank": 185.0,
-      "year": null,
-      "team": "NYG",
-      "trend": 516
-    },
-    {
-      "key": "13495",
-      "id": "13275",
-      "name": "Ty Simpson",
-      "pos": "QB",
-      "value": 1018.0,
-      "rank": 186.0,
-      "year": null,
-      "team": "LAR",
-      "trend": 28
-    },
-    {
-      "key": "12576",
-      "id": "12493",
-      "name": "Oronde Gadsden",
-      "pos": "TE",
-      "value": 1016.0,
-      "rank": 187.0,
-      "year": null,
-      "team": "LAC",
-      "trend": -69
-    },
-    {
-      "key": "5552",
-      "id": "7002",
-      "name": "Juwan Johnson",
-      "pos": "TE",
-      "value": 1012.0,
-      "rank": 188.0,
-      "year": null,
-      "team": "NO",
-      "trend": 244
+      "trend": -32
     },
     {
       "key": "11776",
       "id": "11579",
       "name": "Audric Estime",
       "pos": "RB",
-      "value": 1011.0,
-      "rank": 189.0,
+      "value": 1071.0,
+      "rank": 182.0,
       "year": null,
       "team": "NO",
-      "trend": 644
+      "trend": 696
+    },
+    {
+      "key": "13515",
+      "id": "13288",
+      "name": "Nicholas Singleton",
+      "pos": "RB",
+      "value": 1062.0,
+      "rank": 183.0,
+      "year": null,
+      "team": "TEN",
+      "trend": 320
+    },
+    {
+      "key": "722",
+      "id": "8210",
+      "name": "Chig Okonkwo",
+      "pos": "TE",
+      "value": 1054.0,
+      "rank": 184.0,
+      "year": null,
+      "team": "WAS",
+      "trend": -158
+    },
+    {
+      "key": "11873",
+      "id": "11783",
+      "name": "Ryan Flournoy",
+      "pos": "WR",
+      "value": 1053.0,
+      "rank": 185.0,
+      "year": null,
+      "team": "DAL",
+      "trend": -129
+    },
+    {
+      "key": "9951",
+      "id": "9229",
+      "name": "Anthony Richardson Sr.",
+      "pos": "QB",
+      "value": 1040.0,
+      "rank": 186.0,
+      "year": null,
+      "team": "IND",
+      "trend": 167
+    },
+    {
+      "key": "12123",
+      "id": "11655",
+      "name": "Tyrone Tracy Jr.",
+      "pos": "RB",
+      "value": 1036.0,
+      "rank": 187.0,
+      "year": null,
+      "team": "NYG",
+      "trend": 529
+    },
+    {
+      "key": "13495",
+      "id": "13275",
+      "name": "Ty Simpson",
+      "pos": "QB",
+      "value": 1010.0,
+      "rank": 188.0,
+      "year": null,
+      "team": "LAR",
+      "trend": 48
     },
     {
       "key": "9950",
@@ -2089,197 +2078,175 @@
       "name": "Tank Dell",
       "pos": "WR",
       "value": 1010.0,
-      "rank": 190.0,
+      "rank": 189.0,
       "year": null,
       "team": "HOU",
-      "trend": -279
+      "trend": -243
     },
     {
-      "key": "2419",
-      "id": "8121",
-      "name": "Romeo Doubs",
-      "pos": "WR",
-      "value": 1001.0,
+      "key": "5552",
+      "id": "7002",
+      "name": "Juwan Johnson",
+      "pos": "TE",
+      "value": 1008.0,
+      "rank": 190.0,
+      "year": null,
+      "team": "NO",
+      "trend": 315
+    },
+    {
+      "key": "12576",
+      "id": "12493",
+      "name": "Oronde Gadsden",
+      "pos": "TE",
+      "value": 1008.0,
       "rank": 191.0,
       "year": null,
-      "team": "NE",
-      "trend": -184
-    },
-    {
-      "key": "13515",
-      "id": "13288",
-      "name": "Nicholas Singleton",
-      "pos": "RB",
-      "value": 993.0,
-      "rank": 192.0,
-      "year": null,
-      "team": "TEN",
-      "trend": 192
-    },
-    {
-      "key": "12642",
-      "id": "12498",
-      "name": "Mason Taylor",
-      "pos": "TE",
-      "value": 979.0,
-      "rank": 193.0,
-      "year": null,
-      "team": "NYJ",
-      "trend": 266
-    },
-    {
-      "key": "4476",
-      "id": "7567",
-      "name": "Kenny Gainwell",
-      "pos": "RB",
-      "value": 972.0,
-      "rank": 194.0,
-      "year": null,
-      "team": "TB",
-      "trend": -402
-    },
-    {
-      "key": "13494",
-      "id": "13394",
-      "name": "Josh Cameron",
-      "pos": "WR",
-      "value": 969.0,
-      "rank": 195.0,
-      "year": null,
-      "team": "JAX",
-      "trend": -30
+      "team": "LAC",
+      "trend": -70
     },
     {
       "key": "11770",
       "id": "11610",
       "name": "Malik Washington",
       "pos": "WR",
-      "value": 957.0,
-      "rank": 196.0,
+      "value": 983.0,
+      "rank": 192.0,
       "year": null,
       "team": "MIA",
-      "trend": -232
+      "trend": -176
+    },
+    {
+      "key": "12642",
+      "id": "12498",
+      "name": "Mason Taylor",
+      "pos": "TE",
+      "value": 977.0,
+      "rank": 193.0,
+      "year": null,
+      "team": "NYJ",
+      "trend": 75
+    },
+    {
+      "key": "13494",
+      "id": "13394",
+      "name": "Josh Cameron",
+      "pos": "WR",
+      "value": 972.0,
+      "rank": 194.0,
+      "year": null,
+      "team": "JAX",
+      "trend": -124
+    },
+    {
+      "key": "4476",
+      "id": "7567",
+      "name": "Kenny Gainwell",
+      "pos": "RB",
+      "value": 959.0,
+      "rank": 195.0,
+      "year": null,
+      "team": "TB",
+      "trend": -395
+    },
+    {
+      "key": "2419",
+      "id": "8121",
+      "name": "Romeo Doubs",
+      "pos": "WR",
+      "value": 956.0,
+      "rank": 196.0,
+      "year": null,
+      "team": "NE",
+      "trend": -238
     },
     {
       "key": "3611",
       "id": "421",
       "name": "Matthew Stafford",
       "pos": "QB",
-      "value": 941.0,
+      "value": 950.0,
       "rank": 197.0,
       "year": null,
       "team": "LAR",
-      "trend": -187
+      "trend": -105
     },
     {
       "key": "13605",
       "id": "13413",
       "name": "Cyrus Allen",
       "pos": "WR",
-      "value": 937.0,
+      "value": 940.0,
       "rank": 198.0,
       "year": null,
       "team": "KC",
-      "trend": -35
+      "trend": -33
     },
     {
       "key": "13508",
       "id": "13297",
       "name": "Reggie Virgil",
       "pos": "WR",
-      "value": 894.0,
+      "value": 897.0,
       "rank": 199.0,
       "year": null,
       "team": "ARI",
-      "trend": 803
+      "trend": 659
     },
     {
       "key": "6888",
       "id": "8161",
       "name": "Malik Willis",
       "pos": "QB",
-      "value": 885.0,
+      "value": 874.0,
       "rank": 200.0,
       "year": null,
       "team": "MIA",
-      "trend": 100
-    },
-    {
-      "key": "12649",
-      "id": "12520",
-      "name": "Xavier Restrepo",
-      "pos": "WR",
-      "value": 835.0,
-      "rank": 201.0,
-      "year": null,
-      "team": "TEN",
-      "trend": 814
-    },
-    {
-      "key": "13280",
-      "id": "12787",
-      "name": "Josh Williams",
-      "pos": "RB",
-      "value": 823.0,
-      "rank": 202.0,
-      "year": null,
-      "team": "TB",
-      "trend": 815
+      "trend": 89
     },
     {
       "key": "13496",
       "id": "13320",
       "name": "Zachariah Branch",
       "pos": "WR",
-      "value": 818.0,
-      "rank": 203.0,
+      "value": 870.0,
+      "rank": 201.0,
       "year": null,
       "team": "ATL",
-      "trend": 358
+      "trend": 374
     },
     {
-      "key": "12710",
-      "id": "12536",
-      "name": "Jaylin Noel",
+      "key": "12617",
+      "id": "12530",
+      "name": "Travis Hunter",
       "pos": "WR",
-      "value": 804.0,
+      "value": 853.0,
+      "rank": 202.0,
+      "year": null,
+      "team": "JAX",
+      "trend": 113
+    },
+    {
+      "key": "12649",
+      "id": "12520",
+      "name": "Xavier Restrepo",
+      "pos": "WR",
+      "value": 845.0,
+      "rank": 203.0,
+      "year": null,
+      "team": "TEN",
+      "trend": 820
+    },
+    {
+      "key": "13280",
+      "id": "12787",
+      "name": "Josh Williams",
+      "pos": "RB",
+      "value": 825.0,
       "rank": 204.0,
       "year": null,
-      "team": "HOU",
-      "trend": -236
-    },
-    {
-      "key": "4519",
-      "id": "5012",
-      "name": "Mark Andrews",
-      "pos": "TE",
-      "value": 799.0,
-      "rank": 205.0,
-      "year": null,
-      "team": "BAL",
-      "trend": -368
-    },
-    {
-      "key": "8259",
-      "id": "6819",
-      "name": "Michael Pittman Jr.",
-      "pos": "WR",
-      "value": 792.0,
-      "rank": 206.0,
-      "year": null,
-      "team": "PIT",
-      "trend": -321
-    },
-    {
-      "key": "11716",
-      "id": "11637",
-      "name": "Keon Coleman",
-      "pos": "WR",
-      "value": 788.0,
-      "rank": 207.0,
-      "year": null,
-      "team": "BUF",
-      "trend": -278
+      "team": "TB",
+      "trend": 817
     },
     {
       "key": "6305",
@@ -2287,87 +2254,131 @@
       "name": "Geno Smith",
       "pos": "QB",
       "value": 783.0,
-      "rank": 208.0,
+      "rank": 205.0,
       "year": null,
       "team": "NYJ",
-      "trend": -42
+      "trend": 13
     },
     {
-      "key": "6429",
-      "id": "6803",
-      "name": "Brandon Aiyuk",
+      "key": "8259",
+      "id": "6819",
+      "name": "Michael Pittman Jr.",
       "pos": "WR",
-      "value": 771.0,
-      "rank": 209.0,
+      "value": 781.0,
+      "rank": 206.0,
       "year": null,
-      "team": "WAS",
-      "trend": -471
-    },
-    {
-      "key": "12617",
-      "id": "12530",
-      "name": "Travis Hunter",
-      "pos": "WR",
-      "value": 770.0,
-      "rank": 210.0,
-      "year": null,
-      "team": "JAX",
-      "trend": 59
+      "team": "PIT",
+      "trend": -356
     },
     {
       "key": "9854",
       "id": "10218",
       "name": "Xavier Hutchinson",
       "pos": "WR",
-      "value": 731.0,
-      "rank": 211.0,
+      "value": 769.0,
+      "rank": 207.0,
       "year": null,
       "team": "HOU",
-      "trend": -161
+      "trend": -109
     },
     {
-      "key": "3550",
-      "id": "8172",
-      "name": "Greg Dulcich",
+      "key": "12710",
+      "id": "12536",
+      "name": "Jaylin Noel",
+      "pos": "WR",
+      "value": 768.0,
+      "rank": 208.0,
+      "year": null,
+      "team": "HOU",
+      "trend": -152
+    },
+    {
+      "key": "6429",
+      "id": "6803",
+      "name": "Brandon Aiyuk",
+      "pos": "WR",
+      "value": 766.0,
+      "rank": 209.0,
+      "year": null,
+      "team": "WAS",
+      "trend": -467
+    },
+    {
+      "key": "4519",
+      "id": "5012",
+      "name": "Mark Andrews",
       "pos": "TE",
-      "value": 714.0,
+      "value": 763.0,
+      "rank": 210.0,
+      "year": null,
+      "team": "BAL",
+      "trend": -391
+    },
+    {
+      "key": "11958",
+      "id": "11729",
+      "name": "Sione Vaki",
+      "pos": "RB",
+      "value": 754.0,
+      "rank": 211.0,
+      "year": null,
+      "team": "DET",
+      "trend": 254
+    },
+    {
+      "key": "11716",
+      "id": "11637",
+      "name": "Keon Coleman",
+      "pos": "WR",
+      "value": 752.0,
       "rank": 212.0,
       "year": null,
-      "team": "MIA",
-      "trend": 285
+      "team": "BUF",
+      "trend": -245
     },
     {
-      "key": "11719",
-      "id": "11562",
-      "name": "Spencer Rattler",
-      "pos": "QB",
-      "value": 713.0,
+      "key": "3777",
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "value": 741.0,
       "rank": 213.0,
       "year": null,
-      "team": "NO",
-      "trend": 676
-    },
-    {
-      "key": "12693",
-      "id": "12540",
-      "name": "Chimere Dike",
-      "pos": "WR",
-      "value": 712.0,
-      "rank": 214.0,
-      "year": null,
-      "team": "TEN",
-      "trend": -306
+      "team": "DET",
+      "trend": 522
     },
     {
       "key": "11908",
       "id": "11834",
       "name": "Devaughn Vele",
       "pos": "WR",
-      "value": 711.0,
+      "value": 733.0,
+      "rank": 214.0,
+      "year": null,
+      "team": "NO",
+      "trend": -230
+    },
+    {
+      "key": "11719",
+      "id": "11562",
+      "name": "Spencer Rattler",
+      "pos": "QB",
+      "value": 729.0,
       "rank": 215.0,
       "year": null,
       "team": "NO",
-      "trend": -255
+      "trend": 655
+    },
+    {
+      "key": "12693",
+      "id": "12540",
+      "name": "Chimere Dike",
+      "pos": "WR",
+      "value": 709.0,
+      "rank": 216.0,
+      "year": null,
+      "team": "TEN",
+      "trend": -316
     },
     {
       "key": "6814",
@@ -2375,494 +2386,494 @@
       "name": "Mac Jones",
       "pos": "QB",
       "value": 702.0,
-      "rank": 216.0,
+      "rank": 217.0,
       "year": null,
       "team": "SF",
-      "trend": -73
+      "trend": -93
     },
     {
       "key": "9831",
       "id": "10219",
       "name": "Chris Rodriguez Jr.",
       "pos": "RB",
-      "value": 694.0,
-      "rank": 217.0,
-      "year": null,
-      "team": "JAX",
-      "trend": -665
-    },
-    {
-      "key": "2042",
-      "id": "3257",
-      "name": "Jacoby Brissett",
-      "pos": "QB",
-      "value": 694.0,
+      "value": 700.0,
       "rank": 218.0,
       "year": null,
-      "team": "BAL",
-      "trend": -48
+      "team": "JAX",
+      "trend": -757
     },
     {
       "key": "7291",
       "id": "4993",
       "name": "Mike Gesicki",
       "pos": "TE",
-      "value": 693.0,
+      "value": 691.0,
       "rank": 219.0,
       "year": null,
       "team": "CIN",
-      "trend": -373
+      "trend": -393
     },
     {
-      "key": "11958",
-      "id": "11729",
-      "name": "Sione Vaki",
-      "pos": "RB",
-      "value": 676.0,
+      "key": "2042",
+      "id": "3257",
+      "name": "Jacoby Brissett",
+      "pos": "QB",
+      "value": 691.0,
       "rank": 220.0,
       "year": null,
-      "team": "DET",
-      "trend": 154
+      "team": "BAL",
+      "trend": -23
     },
     {
-      "key": "11739",
-      "id": "11559",
-      "name": "Michael Penix Jr.",
-      "pos": "QB",
-      "value": 675.0,
+      "key": "3550",
+      "id": "8172",
+      "name": "Greg Dulcich",
+      "pos": "TE",
+      "value": 682.0,
       "rank": 221.0,
       "year": null,
-      "team": "ATL",
-      "trend": -391
-    },
-    {
-      "key": "13448",
-      "id": "13272",
-      "name": "Carson Beck",
-      "pos": "QB",
-      "value": 668.0,
-      "rank": 222.0,
-      "year": null,
-      "team": "ARI",
-      "trend": -27
-    },
-    {
-      "key": "11772",
-      "id": "11557",
-      "name": "Joe Milton",
-      "pos": "QB",
-      "value": 665.0,
-      "rank": 223.0,
-      "year": null,
-      "team": "PHI",
-      "trend": -215
-    },
-    {
-      "key": "4578",
-      "id": "4018",
-      "name": "Joe Mixon",
-      "pos": "RB",
-      "value": 665.0,
-      "rank": 224.0,
-      "year": null,
-      "team": "SEA",
-      "trend": 659
+      "team": "MIA",
+      "trend": 187
     },
     {
       "key": "13417",
       "id": "13302",
       "name": "Adam Randall",
       "pos": "RB",
-      "value": 658.0,
-      "rank": 225.0,
+      "value": 676.0,
+      "rank": 222.0,
       "year": null,
       "team": "BAL",
-      "trend": -40
+      "trend": 32
     },
     {
-      "key": "3777",
-      "id": "8205",
-      "name": "Isiah Pacheco",
+      "key": "13448",
+      "id": "13272",
+      "name": "Carson Beck",
+      "pos": "QB",
+      "value": 669.0,
+      "rank": 223.0,
+      "year": null,
+      "team": "ARI",
+      "trend": -20
+    },
+    {
+      "key": "11772",
+      "id": "11557",
+      "name": "Joe Milton",
+      "pos": "QB",
+      "value": 666.0,
+      "rank": 224.0,
+      "year": null,
+      "team": "PHI",
+      "trend": -205
+    },
+    {
+      "key": "11739",
+      "id": "11559",
+      "name": "Michael Penix Jr.",
+      "pos": "QB",
+      "value": 659.0,
+      "rank": 225.0,
+      "year": null,
+      "team": "ATL",
+      "trend": -374
+    },
+    {
+      "key": "4578",
+      "id": "4018",
+      "name": "Joe Mixon",
       "pos": "RB",
-      "value": 653.0,
+      "value": 649.0,
       "rank": 226.0,
       "year": null,
-      "team": "DET",
-      "trend": 403
+      "team": "SEA",
+      "trend": 644
     },
     {
       "key": "5",
       "id": "5870",
       "name": "Daniel Jones",
       "pos": "QB",
-      "value": 640.0,
+      "value": 641.0,
       "rank": 227.0,
       "year": null,
       "team": "ATL",
-      "trend": -8
-    },
-    {
-      "key": "12626",
-      "id": "12483",
-      "name": "Jack Bech",
-      "pos": "WR",
-      "value": 629.0,
-      "rank": 228.0,
-      "year": null,
-      "team": "LV",
-      "trend": -413
-    },
-    {
-      "key": "9909",
-      "id": "9486",
-      "name": "Dontayvion Wicks",
-      "pos": "WR",
-      "value": 608.0,
-      "rank": 229.0,
-      "year": null,
-      "team": "PHI",
-      "trend": -136
+      "trend": 118
     },
     {
       "key": "9817",
       "id": "9508",
       "name": "Tyjae Spears",
       "pos": "RB",
-      "value": 597.0,
-      "rank": 230.0,
+      "value": 637.0,
+      "rank": 228.0,
       "year": null,
       "team": "TEN",
-      "trend": -106
+      "trend": -13
+    },
+    {
+      "key": "12626",
+      "id": "12483",
+      "name": "Jack Bech",
+      "pos": "WR",
+      "value": 626.0,
+      "rank": 229.0,
+      "year": null,
+      "team": "LV",
+      "trend": -454
     },
     {
       "key": "9840",
       "id": "9501",
       "name": "DeMario Douglas",
       "pos": "WR",
-      "value": 594.0,
-      "rank": 231.0,
+      "value": 589.0,
+      "rank": 230.0,
       "year": null,
       "team": "NE",
-      "trend": -381
-    },
-    {
-      "key": "13612",
-      "id": "13411",
-      "name": "Zavion Thomas",
-      "pos": "WR",
-      "value": 592.0,
-      "rank": 232.0,
-      "year": null,
-      "team": "CHI",
-      "trend": 11
-    },
-    {
-      "key": "13527",
-      "id": "13278",
-      "name": "Max Klare",
-      "pos": "TE",
-      "value": 553.0,
-      "rank": 233.0,
-      "year": null,
-      "team": "LAR",
-      "trend": 198
-    },
-    {
-      "key": "5988",
-      "id": "5022",
-      "name": "Dallas Goedert",
-      "pos": "TE",
-      "value": 550.0,
-      "rank": 234.0,
-      "year": null,
-      "team": "PHI",
-      "trend": -517
-    },
-    {
-      "key": "11781",
-      "id": "11643",
-      "name": "Jaylen Wright",
-      "pos": "RB",
-      "value": 546.0,
-      "rank": 235.0,
-      "year": null,
-      "team": "MIA",
-      "trend": 250
-    },
-    {
-      "key": "4655",
-      "id": "5001",
-      "name": "Dalton Schultz",
-      "pos": "TE",
-      "value": 543.0,
-      "rank": 236.0,
-      "year": null,
-      "team": "HOU",
-      "trend": -132
-    },
-    {
-      "key": "11533",
-      "id": "11292",
-      "name": "Tommy DeVito",
-      "pos": "QB",
-      "value": 538.0,
-      "rank": 237.0,
-      "year": null,
-      "team": "NE",
-      "trend": 79
-    },
-    {
-      "key": "6513",
-      "id": "4033",
-      "name": "David Njoku",
-      "pos": "TE",
-      "value": 520.0,
-      "rank": 238.0,
-      "year": null,
-      "team": "LAC",
-      "trend": 383
-    },
-    {
-      "key": "11785",
-      "id": "11648",
-      "name": "Kedon Slovis",
-      "pos": "QB",
-      "value": 517.0,
-      "rank": 239.0,
-      "year": null,
-      "team": "ARI",
-      "trend": 534
-    },
-    {
-      "key": "11754",
-      "id": "11618",
-      "name": "Jalen McMillan",
-      "pos": "WR",
-      "value": 513.0,
-      "rank": 240.0,
-      "year": null,
-      "team": "TB",
-      "trend": -64
-    },
-    {
-      "key": "13540",
-      "id": "13322",
-      "name": "Sam Roush",
-      "pos": "TE",
-      "value": 497.0,
-      "rank": 241.0,
-      "year": null,
-      "team": "CHI",
-      "trend": -27
-    },
-    {
-      "key": "12598",
-      "id": "12504",
-      "name": "Kaleb Johnson",
-      "pos": "RB",
-      "value": 493.0,
-      "rank": 242.0,
-      "year": null,
-      "team": "GB",
-      "trend": -448
-    },
-    {
-      "key": "2427",
-      "id": "6783",
-      "name": "Jerry Jeudy",
-      "pos": "WR",
-      "value": 489.0,
-      "rank": 243.0,
-      "year": null,
-      "team": "CLE",
-      "trend": 116
+      "trend": -359
     },
     {
       "key": "13538",
       "id": "13289",
       "name": "Drew Allar",
       "pos": "QB",
-      "value": 485.0,
-      "rank": 244.0,
+      "value": 580.0,
+      "rank": 231.0,
       "year": null,
       "team": "PIT",
-      "trend": -71
+      "trend": -23
+    },
+    {
+      "key": "9909",
+      "id": "9486",
+      "name": "Dontayvion Wicks",
+      "pos": "WR",
+      "value": 580.0,
+      "rank": 232.0,
+      "year": null,
+      "team": "PHI",
+      "trend": -115
+    },
+    {
+      "key": "13527",
+      "id": "13278",
+      "name": "Max Klare",
+      "pos": "TE",
+      "value": 569.0,
+      "rank": 233.0,
+      "year": null,
+      "team": "LAR",
+      "trend": 272
+    },
+    {
+      "key": "13612",
+      "id": "13411",
+      "name": "Zavion Thomas",
+      "pos": "WR",
+      "value": 565.0,
+      "rank": 234.0,
+      "year": null,
+      "team": "CHI",
+      "trend": 104
+    },
+    {
+      "key": "5988",
+      "id": "5022",
+      "name": "Dallas Goedert",
+      "pos": "TE",
+      "value": 554.0,
+      "rank": 235.0,
+      "year": null,
+      "team": "PHI",
+      "trend": -360
+    },
+    {
+      "key": "4655",
+      "id": "5001",
+      "name": "Dalton Schultz",
+      "pos": "TE",
+      "value": 547.0,
+      "rank": 236.0,
+      "year": null,
+      "team": "HOU",
+      "trend": -250
+    },
+    {
+      "key": "11533",
+      "id": "11292",
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "value": 531.0,
+      "rank": 237.0,
+      "year": null,
+      "team": "NE",
+      "trend": 14
     },
     {
       "key": "13464",
       "id": "13353",
       "name": "Chris Brazzell II",
       "pos": "WR",
-      "value": 481.0,
-      "rank": 245.0,
+      "value": 525.0,
+      "rank": 238.0,
       "year": null,
       "team": "CAR",
-      "trend": -149
-    },
-    {
-      "key": "5586",
-      "id": "4039",
-      "name": "Cooper Kupp",
-      "pos": "WR",
-      "value": 481.0,
-      "rank": 246.0,
-      "year": null,
-      "team": "SEA",
-      "trend": 97
+      "trend": -152
     },
     {
       "key": "3544",
       "id": "5849",
       "name": "Kyler Murray",
       "pos": "QB",
-      "value": 479.0,
-      "rank": 247.0,
+      "value": 522.0,
+      "rank": 239.0,
       "year": null,
       "team": "MIN",
-      "trend": -156
+      "trend": -100
     },
     {
-      "key": "818",
-      "id": "5045",
-      "name": "Courtland Sutton",
-      "pos": "WR",
-      "value": 476.0,
-      "rank": 248.0,
+      "key": "11781",
+      "id": "11643",
+      "name": "Jaylen Wright",
+      "pos": "RB",
+      "value": 521.0,
+      "rank": 240.0,
       "year": null,
-      "team": "DEN",
-      "trend": -363
+      "team": "MIA",
+      "trend": 228
     },
     {
-      "key": "2505",
-      "id": "4037",
-      "name": "Chris Godwin Jr.",
-      "pos": "WR",
-      "value": 475.0,
-      "rank": 249.0,
-      "year": null,
-      "team": "TB",
-      "trend": -311
-    },
-    {
-      "key": "7169",
-      "id": "8119",
-      "name": "Jahan Dotson",
-      "pos": "WR",
-      "value": 474.0,
-      "rank": 250.0,
-      "year": null,
-      "team": "ATL",
-      "trend": 287
-    },
-    {
-      "key": "9923",
-      "id": "9479",
-      "name": "Darnell Washington",
+      "key": "6513",
+      "id": "4033",
+      "name": "David Njoku",
       "pos": "TE",
-      "value": 474.0,
-      "rank": 251.0,
+      "value": 513.0,
+      "rank": 241.0,
       "year": null,
-      "team": "PIT",
-      "trend": 102
+      "team": "LAC",
+      "trend": 294
     },
     {
       "key": "12602",
       "id": "12482",
       "name": "Savion Williams",
       "pos": "WR",
-      "value": 462.0,
-      "rank": 252.0,
+      "value": 510.0,
+      "rank": 242.0,
       "year": null,
       "team": "GB",
-      "trend": 180
+      "trend": 183
     },
     {
-      "key": "11790",
-      "id": "11647",
-      "name": "Kimani Vidal",
-      "pos": "RB",
-      "value": 459.0,
-      "rank": 253.0,
+      "key": "11785",
+      "id": "11648",
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "value": 508.0,
+      "rank": 243.0,
       "year": null,
-      "team": "LAC",
-      "trend": -176
+      "team": "ARI",
+      "trend": 510
     },
     {
-      "key": "9982",
-      "id": "9511",
-      "name": "Keaton Mitchell",
+      "key": "12598",
+      "id": "12504",
+      "name": "Kaleb Johnson",
       "pos": "RB",
-      "value": 459.0,
-      "rank": 254.0,
+      "value": 500.0,
+      "rank": 244.0,
       "year": null,
-      "team": "LAC",
-      "trend": -198
+      "team": "GB",
+      "trend": -467
+    },
+    {
+      "key": "11754",
+      "id": "11618",
+      "name": "Jalen McMillan",
+      "pos": "WR",
+      "value": 488.0,
+      "rank": 245.0,
+      "year": null,
+      "team": "TB",
+      "trend": -139
+    },
+    {
+      "key": "13499",
+      "id": "13303",
+      "name": "Cade Klubnik",
+      "pos": "QB",
+      "value": 485.0,
+      "rank": 246.0,
+      "year": null,
+      "team": "NYJ",
+      "trend": 167
     },
     {
       "key": "11750",
       "id": "11630",
       "name": "Roman Wilson",
       "pos": "WR",
-      "value": 458.0,
-      "rank": 255.0,
+      "value": 481.0,
+      "rank": 247.0,
       "year": null,
       "team": "PIT",
-      "trend": -452
+      "trend": -412
     },
     {
-      "key": "4485",
-      "id": "2505",
-      "name": "Darren Waller",
+      "key": "13540",
+      "id": "13322",
+      "name": "Sam Roush",
       "pos": "TE",
-      "value": 455.0,
-      "rank": 256.0,
+      "value": 474.0,
+      "rank": 248.0,
       "year": null,
-      "team": "CAR",
-      "trend": -366
-    },
-    {
-      "key": "2187",
-      "id": "8136",
-      "name": "Rachaad White",
-      "pos": "RB",
-      "value": 442.0,
-      "rank": 257.0,
-      "year": null,
-      "team": "WAS",
-      "trend": -589
+      "team": "CHI",
+      "trend": -101
     },
     {
       "key": "2354",
       "id": "8676",
       "name": "Rashid Shaheed",
       "pos": "WR",
-      "value": 426.0,
-      "rank": 258.0,
+      "value": 470.0,
+      "rank": 249.0,
       "year": null,
       "team": "SEA",
-      "trend": -116
+      "trend": -16
+    },
+    {
+      "key": "2427",
+      "id": "6783",
+      "name": "Jerry Jeudy",
+      "pos": "WR",
+      "value": 466.0,
+      "rank": 250.0,
+      "year": null,
+      "team": "CLE",
+      "trend": -97
+    },
+    {
+      "key": "4485",
+      "id": "2505",
+      "name": "Darren Waller",
+      "pos": "TE",
+      "value": 461.0,
+      "rank": 251.0,
+      "year": null,
+      "team": "CAR",
+      "trend": -384
+    },
+    {
+      "key": "5586",
+      "id": "4039",
+      "name": "Cooper Kupp",
+      "pos": "WR",
+      "value": 459.0,
+      "rank": 252.0,
+      "year": null,
+      "team": "SEA",
+      "trend": -18
+    },
+    {
+      "key": "818",
+      "id": "5045",
+      "name": "Courtland Sutton",
+      "pos": "WR",
+      "value": 455.0,
+      "rank": 253.0,
+      "year": null,
+      "team": "DEN",
+      "trend": -286
+    },
+    {
+      "key": "7169",
+      "id": "8119",
+      "name": "Jahan Dotson",
+      "pos": "WR",
+      "value": 454.0,
+      "rank": 254.0,
+      "year": null,
+      "team": "ATL",
+      "trend": 262
+    },
+    {
+      "key": "2505",
+      "id": "4037",
+      "name": "Chris Godwin Jr.",
+      "pos": "WR",
+      "value": 453.0,
+      "rank": 255.0,
+      "year": null,
+      "team": "TB",
+      "trend": -563
+    },
+    {
+      "key": "9923",
+      "id": "9479",
+      "name": "Darnell Washington",
+      "pos": "TE",
+      "value": 452.0,
+      "rank": 256.0,
+      "year": null,
+      "team": "PIT",
+      "trend": 67
+    },
+    {
+      "key": "11790",
+      "id": "11647",
+      "name": "Kimani Vidal",
+      "pos": "RB",
+      "value": 438.0,
+      "rank": 257.0,
+      "year": null,
+      "team": "LAC",
+      "trend": -190
+    },
+    {
+      "key": "9982",
+      "id": "9511",
+      "name": "Keaton Mitchell",
+      "pos": "RB",
+      "value": 437.0,
+      "rank": 258.0,
+      "year": null,
+      "team": "LAC",
+      "trend": -88
     },
     {
       "key": "13530",
       "id": "13319",
       "name": "Oscar Delp",
       "pos": "TE",
-      "value": 425.0,
+      "value": 421.0,
       "rank": 259.0,
       "year": null,
       "team": "NO",
-      "trend": 12
+      "trend": 86
+    },
+    {
+      "key": "2187",
+      "id": "8136",
+      "name": "Rachaad White",
+      "pos": "RB",
+      "value": 420.0,
+      "rank": 260.0,
+      "year": null,
+      "team": "WAS",
+      "trend": -614
     },
     {
       "key": "6289",
       "id": "6865",
       "name": "Colby Parkinson",
       "pos": "TE",
-      "value": 418.0,
-      "rank": 260.0,
+      "value": 419.0,
+      "rank": 261.0,
       "year": null,
       "team": "LAR",
-      "trend": 69
+      "trend": 104
     },
     {
       "key": "12619",
@@ -2870,1495 +2881,1484 @@
       "name": "Will Howard",
       "pos": "QB",
       "value": 413.0,
-      "rank": 261.0,
+      "rank": 262.0,
       "year": null,
       "team": "PIT",
-      "trend": 271
+      "trend": 307
     },
     {
       "key": "9939",
       "id": "9504",
       "name": "Kayshon Boutte",
       "pos": "WR",
-      "value": 413.0,
-      "rank": 262.0,
+      "value": 394.0,
+      "rank": 263.0,
       "year": null,
       "team": "HOU",
-      "trend": -236
+      "trend": -278
     },
     {
       "key": "13539",
       "id": "13338",
       "name": "Kevin Coleman Jr.",
       "pos": "WR",
-      "value": 398.0,
-      "rank": 263.0,
+      "value": 381.0,
+      "rank": 264.0,
       "year": null,
       "team": "MIA",
-      "trend": 76
+      "trend": 137
     },
     {
       "key": "13542",
       "id": "13324",
       "name": "Matt Hibner",
       "pos": "TE",
-      "value": 394.0,
-      "rank": 264.0,
+      "value": 376.0,
+      "rank": 265.0,
       "year": null,
       "team": "BAL",
-      "trend": 176
+      "trend": 209
     },
     {
       "key": "12581",
       "id": "12491",
       "name": "Corey Kiner",
       "pos": "RB",
-      "value": 379.0,
-      "rank": 265.0,
+      "value": 361.0,
+      "rank": 266.0,
       "year": null,
       "team": "NE",
-      "trend": -459
+      "trend": -495
     },
     {
       "key": "3568",
       "id": "4017",
       "name": "Deshaun Watson",
       "pos": "QB",
-      "value": 378.0,
-      "rank": 266.0,
+      "value": 361.0,
+      "rank": 267.0,
       "year": null,
       "team": "CLE",
-      "trend": -677
+      "trend": -631
     },
     {
       "key": "4144",
       "id": "4035",
       "name": "Alvin Kamara",
       "pos": "RB",
-      "value": 375.0,
-      "rank": 267.0,
-      "year": null,
-      "team": "NO",
-      "trend": -583
-    },
-    {
-      "key": "4357",
-      "id": "4972",
-      "name": "Mason Rudolph",
-      "pos": "QB",
-      "value": 358.0,
+      "value": 356.0,
       "rank": 268.0,
       "year": null,
-      "team": "PIT",
-      "trend": -181
-    },
-    {
-      "key": "3596",
-      "id": "4177",
-      "name": "Mack Hollins",
-      "pos": "WR",
-      "value": 342.0,
-      "rank": 269.0,
-      "year": null,
-      "team": "NE",
-      "trend": 31
-    },
-    {
-      "key": "2030",
-      "id": "829",
-      "name": "Andy Dalton",
-      "pos": "QB",
-      "value": 337.0,
-      "rank": 270.0,
-      "year": null,
-      "team": "ATL",
-      "trend": 348
-    },
-    {
-      "key": "5467",
-      "id": "3271",
-      "name": "Tyler Higbee",
-      "pos": "TE",
-      "value": 332.0,
-      "rank": 271.0,
-      "year": null,
-      "team": "LAR",
-      "trend": -96
-    },
-    {
-      "key": "13559",
-      "id": "13402",
-      "name": "Skyler Bell",
-      "pos": "WR",
-      "value": 326.0,
-      "rank": 272.0,
-      "year": null,
-      "team": "BUF",
-      "trend": 52
+      "team": "NO",
+      "trend": -617
     },
     {
       "key": "2373",
       "id": "8135",
       "name": "Treylon Burks",
       "pos": "WR",
-      "value": 320.0,
-      "rank": 273.0,
+      "value": 351.0,
+      "rank": 269.0,
       "year": null,
       "team": "WAS",
-      "trend": -119
+      "trend": -135
     },
     {
-      "key": "13211",
-      "id": "12634",
-      "name": "Jordan Watkins",
-      "pos": "WR",
-      "value": 312.0,
-      "rank": 274.0,
+      "key": "4357",
+      "id": "4972",
+      "name": "Mason Rudolph",
+      "pos": "QB",
+      "value": 341.0,
+      "rank": 270.0,
       "year": null,
-      "team": "SF",
-      "trend": -61
+      "team": "PIT",
+      "trend": -208
+    },
+    {
+      "key": "3596",
+      "id": "4177",
+      "name": "Mack Hollins",
+      "pos": "WR",
+      "value": 325.0,
+      "rank": 271.0,
+      "year": null,
+      "team": "NE",
+      "trend": -128
+    },
+    {
+      "key": "2030",
+      "id": "829",
+      "name": "Andy Dalton",
+      "pos": "QB",
+      "value": 321.0,
+      "rank": 272.0,
+      "year": null,
+      "team": "ATL",
+      "trend": 332
     },
     {
       "key": "13437",
       "id": "13347",
       "name": "Demond Claiborne",
       "pos": "RB",
-      "value": 303.0,
-      "rank": 275.0,
+      "value": 318.0,
+      "rank": 273.0,
       "year": null,
       "team": "MIN",
-      "trend": -50
+      "trend": 65
+    },
+    {
+      "key": "5467",
+      "id": "3271",
+      "name": "Tyler Higbee",
+      "pos": "TE",
+      "value": 316.0,
+      "rank": 274.0,
+      "year": null,
+      "team": "LAR",
+      "trend": -99
     },
     {
       "key": "11743",
       "id": "11577",
       "name": "Will Shipley",
       "pos": "RB",
-      "value": 298.0,
-      "rank": 276.0,
+      "value": 315.0,
+      "rank": 275.0,
       "year": null,
       "team": "PHI",
-      "trend": -90
+      "trend": 18
     },
     {
-      "key": "13499",
-      "id": "13303",
-      "name": "Cade Klubnik",
-      "pos": "QB",
-      "value": 289.0,
-      "rank": 277.0,
+      "key": "13559",
+      "id": "13402",
+      "name": "Skyler Bell",
+      "pos": "WR",
+      "value": 311.0,
+      "rank": 276.0,
       "year": null,
-      "team": "NYJ",
-      "trend": -2
+      "team": "BUF",
+      "trend": 4
     },
     {
       "key": "11730",
       "id": "11593",
       "name": "Brevyn Spann-Ford",
       "pos": "TE",
-      "value": 288.0,
-      "rank": 278.0,
+      "value": 307.0,
+      "rank": 277.0,
       "year": null,
       "team": "DAL",
-      "trend": 44
-    },
-    {
-      "key": "13427",
-      "id": "13273",
-      "name": "Josh Cuevas",
-      "pos": "TE",
-      "value": 288.0,
-      "rank": 279.0,
-      "year": null,
-      "team": "BAL",
-      "trend": 118
-    },
-    {
-      "key": "11729",
-      "id": "11581",
-      "name": "MarShawn Lloyd",
-      "pos": "RB",
-      "value": 280.0,
-      "rank": 280.0,
-      "year": null,
-      "team": "GB",
-      "trend": -212
-    },
-    {
-      "key": "3577",
-      "id": "5854",
-      "name": "Drew Lock",
-      "pos": "QB",
-      "value": 278.0,
-      "rank": 281.0,
-      "year": null,
-      "team": "SEA",
-      "trend": -115
-    },
-    {
-      "key": "12637",
-      "id": "12497",
-      "name": "Tory Horton",
-      "pos": "WR",
-      "value": 278.0,
-      "rank": 282.0,
-      "year": null,
-      "team": "SEA",
-      "trend": -192
-    },
-    {
-      "key": "11699",
-      "id": "11575",
-      "name": "Ray Davis",
-      "pos": "RB",
-      "value": 277.0,
-      "rank": 283.0,
-      "year": null,
-      "team": "BUF",
-      "trend": 69
-    },
-    {
-      "key": "13428",
-      "id": "13282",
-      "name": "Jack Endries",
-      "pos": "TE",
-      "value": 275.0,
-      "rank": 284.0,
-      "year": null,
-      "team": "CIN",
-      "trend": 169
-    },
-    {
-      "key": "11738",
-      "id": "11627",
-      "name": "Troy Franklin",
-      "pos": "WR",
-      "value": 274.0,
-      "rank": 285.0,
-      "year": null,
-      "team": "DEN",
-      "trend": 34
-    },
-    {
-      "key": "13020",
-      "id": "13150",
-      "name": "Darius Cooper",
-      "pos": "WR",
-      "value": 273.0,
-      "rank": 286.0,
-      "year": null,
-      "team": "PHI",
-      "trend": -1
-    },
-    {
-      "key": "13462",
-      "id": "13307",
-      "name": "Marlin Klein",
-      "pos": "TE",
-      "value": 263.0,
-      "rank": 287.0,
-      "year": null,
-      "team": "HOU",
-      "trend": 25
-    },
-    {
-      "key": "5858",
-      "id": "8188",
-      "name": "Tyquan Thornton",
-      "pos": "WR",
-      "value": 257.0,
-      "rank": 288.0,
-      "year": null,
-      "team": "KC",
-      "trend": 120
-    },
-    {
-      "key": "13556",
-      "id": "13405",
-      "name": "Kaytron Allen",
-      "pos": "RB",
-      "value": 254.0,
-      "rank": 289.0,
-      "year": null,
-      "team": "MIA",
-      "trend": -12
+      "trend": 70
     },
     {
       "key": "13435",
       "id": "13268",
       "name": "Elijah Sarratt",
       "pos": "WR",
-      "value": 253.0,
-      "rank": 290.0,
+      "value": 298.0,
+      "rank": 278.0,
       "year": null,
       "team": "BAL",
-      "trend": -66
+      "trend": 2
     },
     {
-      "key": "5803",
-      "id": "3634",
-      "name": "Kalif Raymond",
+      "key": "13211",
+      "id": "12634",
+      "name": "Jordan Watkins",
       "pos": "WR",
-      "value": 249.0,
-      "rank": 291.0,
+      "value": 297.0,
+      "rank": 279.0,
       "year": null,
-      "team": "CHI",
-      "trend": 59
-    },
-    {
-      "key": "12713",
-      "id": "12547",
-      "name": "Kyle Williams",
-      "pos": "WR",
-      "value": 246.0,
-      "rank": 292.0,
-      "year": null,
-      "team": "NE",
-      "trend": -43
-    },
-    {
-      "key": "13414",
-      "id": "13264",
-      "name": "Dohnte Meyers",
-      "pos": "WR",
-      "value": 237.0,
-      "rank": 293.0,
-      "year": null,
-      "team": "CIN",
-      "trend": -102
-    },
-    {
-      "key": "12650",
-      "id": "12521",
-      "name": "Elijah Arroyo",
-      "pos": "TE",
-      "value": 236.0,
-      "rank": 294.0,
-      "year": null,
-      "team": "SEA",
-      "trend": 14
+      "team": "SF",
+      "trend": 43
     },
     {
       "key": "7410",
       "id": "7571",
       "name": "Rashod Bateman",
       "pos": "WR",
-      "value": 233.0,
-      "rank": 295.0,
+      "value": 294.0,
+      "rank": 280.0,
       "year": null,
       "team": "BAL",
-      "trend": -330
+      "trend": -283
     },
     {
-      "key": "7958",
-      "id": "3321",
-      "name": "Tyreek Hill",
-      "pos": "WR",
-      "value": 227.0,
-      "rank": 296.0,
+      "key": "13427",
+      "id": "13273",
+      "name": "Josh Cuevas",
+      "pos": "TE",
+      "value": 289.0,
+      "rank": 281.0,
       "year": null,
-      "team": null,
-      "trend": -172
+      "team": "BAL",
+      "trend": 150
+    },
+    {
+      "key": "13428",
+      "id": "13282",
+      "name": "Jack Endries",
+      "pos": "TE",
+      "value": 285.0,
+      "rank": 282.0,
+      "year": null,
+      "team": "CIN",
+      "trend": 186
+    },
+    {
+      "key": "5858",
+      "id": "8188",
+      "name": "Tyquan Thornton",
+      "pos": "WR",
+      "value": 268.0,
+      "rank": 283.0,
+      "year": null,
+      "team": "KC",
+      "trend": 46
+    },
+    {
+      "key": "3577",
+      "id": "5854",
+      "name": "Drew Lock",
+      "pos": "QB",
+      "value": 264.0,
+      "rank": 284.0,
+      "year": null,
+      "team": "SEA",
+      "trend": -139
+    },
+    {
+      "key": "11729",
+      "id": "11581",
+      "name": "MarShawn Lloyd",
+      "pos": "RB",
+      "value": 264.0,
+      "rank": 285.0,
+      "year": null,
+      "team": "GB",
+      "trend": -270
+    },
+    {
+      "key": "11699",
+      "id": "11575",
+      "name": "Ray Davis",
+      "pos": "RB",
+      "value": 263.0,
+      "rank": 286.0,
+      "year": null,
+      "team": "BUF",
+      "trend": 13
+    },
+    {
+      "key": "12637",
+      "id": "12497",
+      "name": "Tory Horton",
+      "pos": "WR",
+      "value": 263.0,
+      "rank": 287.0,
+      "year": null,
+      "team": "SEA",
+      "trend": -114
+    },
+    {
+      "key": "11738",
+      "id": "11627",
+      "name": "Troy Franklin",
+      "pos": "WR",
+      "value": 261.0,
+      "rank": 288.0,
+      "year": null,
+      "team": "DEN",
+      "trend": 10
+    },
+    {
+      "key": "12713",
+      "id": "12547",
+      "name": "Kyle Williams",
+      "pos": "WR",
+      "value": 260.0,
+      "rank": 289.0,
+      "year": null,
+      "team": "NE",
+      "trend": -7
+    },
+    {
+      "key": "13020",
+      "id": "13150",
+      "name": "Darius Cooper",
+      "pos": "WR",
+      "value": 259.0,
+      "rank": 290.0,
+      "year": null,
+      "team": "PHI",
+      "trend": -23
+    },
+    {
+      "key": "13462",
+      "id": "13307",
+      "name": "Marlin Klein",
+      "pos": "TE",
+      "value": 251.0,
+      "rank": 291.0,
+      "year": null,
+      "team": "HOU",
+      "trend": 18
     },
     {
       "key": "12665",
       "id": "12510",
       "name": "Jalen Milroe",
       "pos": "QB",
-      "value": 225.0,
-      "rank": 297.0,
+      "value": 250.0,
+      "rank": 292.0,
       "year": null,
       "team": "SEA",
-      "trend": 38
+      "trend": 99
     },
     {
-      "key": "13611",
-      "id": "13425",
-      "name": "Jalon Daniels",
-      "pos": "QB",
-      "value": 224.0,
-      "rank": 298.0,
+      "key": "12650",
+      "id": "12521",
+      "name": "Elijah Arroyo",
+      "pos": "TE",
+      "value": 247.0,
+      "rank": 293.0,
       "year": null,
-      "team": "TB",
-      "trend": -147
+      "team": "SEA",
+      "trend": 91
     },
     {
-      "key": "8347",
-      "id": "6130",
-      "name": "Devin Singletary",
+      "key": "13556",
+      "id": "13405",
+      "name": "Kaytron Allen",
       "pos": "RB",
-      "value": 215.0,
-      "rank": 299.0,
+      "value": 242.0,
+      "rank": 294.0,
       "year": null,
-      "team": "NYG",
-      "trend": 25
+      "team": "MIA",
+      "trend": 22
+    },
+    {
+      "key": "5803",
+      "id": "3634",
+      "name": "Kalif Raymond",
+      "pos": "WR",
+      "value": 237.0,
+      "rank": 295.0,
+      "year": null,
+      "team": "CHI",
+      "trend": 31
+    },
+    {
+      "key": "13414",
+      "id": "13264",
+      "name": "Dohnte Meyers",
+      "pos": "WR",
+      "value": 224.0,
+      "rank": 296.0,
+      "year": null,
+      "team": "CIN",
+      "trend": -236
     },
     {
       "key": "7818",
       "id": "2307",
       "name": "Marcus Mariota",
       "pos": "QB",
-      "value": 213.0,
-      "rank": 300.0,
+      "value": 221.0,
+      "rank": 297.0,
       "year": null,
       "team": "WAS",
-      "trend": 42
+      "trend": 97
     },
     {
-      "key": "9960",
-      "id": "9757",
-      "name": "Kendre Miller",
-      "pos": "RB",
-      "value": 208.0,
-      "rank": 301.0,
-      "year": null,
-      "team": "DAL",
-      "trend": -42
-    },
-    {
-      "key": "12647",
-      "id": "12494",
-      "name": "Kyle McCord",
+      "key": "13611",
+      "id": "13425",
+      "name": "Jalon Daniels",
       "pos": "QB",
-      "value": 193.0,
-      "rank": 302.0,
+      "value": 214.0,
+      "rank": 298.0,
       "year": null,
-      "team": "MIA",
-      "trend": -301
+      "team": "TB",
+      "trend": -146
     },
     {
-      "key": "3732",
-      "id": "8122",
-      "name": "Zonovan Knight",
-      "pos": "RB",
-      "value": 192.0,
-      "rank": 303.0,
-      "year": null,
-      "team": "ARI",
-      "trend": -288
-    },
-    {
-      "key": "9940",
-      "id": "9230",
-      "name": "Tanner McKee",
-      "pos": "QB",
-      "value": 189.0,
-      "rank": 304.0,
-      "year": null,
-      "team": "PHI",
-      "trend": 85
-    },
-    {
-      "key": "12648",
-      "id": "12500",
-      "name": "Quinn Ewers",
-      "pos": "QB",
-      "value": 187.0,
-      "rank": 305.0,
-      "year": null,
-      "team": "JAX",
-      "trend": 127
-    },
-    {
-      "key": "13454",
-      "id": "13299",
-      "name": "Nate Boerkircher",
-      "pos": "TE",
-      "value": 183.0,
-      "rank": 306.0,
-      "year": null,
-      "team": "JAX",
-      "trend": 10
-    },
-    {
-      "key": "13426",
-      "id": "13270",
-      "name": "CJ Daniels",
+      "key": "7958",
+      "id": "3321",
+      "name": "Tyreek Hill",
       "pos": "WR",
-      "value": 182.0,
-      "rank": 307.0,
+      "value": 214.0,
+      "rank": 299.0,
       "year": null,
-      "team": "LAR",
-      "trend": 9
-    },
-    {
-      "key": "3648",
-      "id": "4066",
-      "name": "Evan Engram",
-      "pos": "TE",
-      "value": 181.0,
-      "rank": 308.0,
-      "year": null,
-      "team": "DEN",
-      "trend": -243
-    },
-    {
-      "key": "12604",
-      "id": "12496",
-      "name": "Tai Felton",
-      "pos": "WR",
-      "value": 175.0,
-      "rank": 309.0,
-      "year": null,
-      "team": "MIN",
-      "trend": -45
-    },
-    {
-      "key": "9926",
-      "id": "10235",
-      "name": "Roschon Johnson",
-      "pos": "RB",
-      "value": 163.0,
-      "rank": 310.0,
-      "year": null,
-      "team": "CHI",
-      "trend": 162
+      "team": null,
+      "trend": -61
     },
     {
       "key": "12667",
       "id": "12485",
       "name": "Tez Johnson",
       "pos": "WR",
-      "value": 162.0,
-      "rank": 311.0,
+      "value": 208.0,
+      "rank": 300.0,
       "year": null,
       "team": "TB",
-      "trend": -179
+      "trend": -148
     },
     {
-      "key": "7191",
-      "id": "7591",
-      "name": "Justin Fields",
+      "key": "12647",
+      "id": "12494",
+      "name": "Kyle McCord",
       "pos": "QB",
-      "value": 161.0,
-      "rank": 312.0,
+      "value": 204.0,
+      "rank": 301.0,
       "year": null,
-      "team": "KC",
-      "trend": -1
+      "team": "MIA",
+      "trend": -276
     },
     {
-      "key": "1332",
-      "id": "4663",
-      "name": "Austin Ekeler",
+      "key": "8347",
+      "id": "6130",
+      "name": "Devin Singletary",
       "pos": "RB",
-      "value": 159.0,
-      "rank": 313.0,
+      "value": 201.0,
+      "rank": 302.0,
       "year": null,
-      "team": "WAS",
-      "trend": -214
+      "team": "NYG",
+      "trend": 13
     },
     {
-      "key": "12676",
-      "id": "12542",
-      "name": "Efton Chism III",
-      "pos": "WR",
-      "value": 158.0,
-      "rank": 314.0,
-      "year": null,
-      "team": "NE",
-      "trend": -86
-    },
-    {
-      "key": "919",
-      "id": "8129",
-      "name": "Dameon Pierce",
+      "key": "9960",
+      "id": "9757",
+      "name": "Kendre Miller",
       "pos": "RB",
-      "value": 147.0,
-      "rank": 315.0,
-      "year": null,
-      "team": "CHI",
-      "trend": 146
-    },
-    {
-      "key": "9955",
-      "id": "9494",
-      "name": "Marvin Mims Jr.",
-      "pos": "WR",
-      "value": 143.0,
-      "rank": 316.0,
-      "year": null,
-      "team": "DEN",
-      "trend": 73
-    },
-    {
-      "key": "12922",
-      "id": "13075",
-      "name": "Myles Price",
-      "pos": "WR",
-      "value": 140.0,
-      "rank": 317.0,
-      "year": null,
-      "team": "MIN",
-      "trend": -115
-    },
-    {
-      "key": "7447",
-      "id": "4137",
-      "name": "James Conner",
-      "pos": "RB",
-      "value": 138.0,
-      "rank": 318.0,
-      "year": null,
-      "team": "ARI",
-      "trend": -29
-    },
-    {
-      "key": "4857",
-      "id": "6826",
-      "name": "Cole Kmet",
-      "pos": "TE",
-      "value": 135.0,
-      "rank": 319.0,
-      "year": null,
-      "team": "CHI",
-      "trend": -2
-    },
-    {
-      "key": "4185",
-      "id": "4144",
-      "name": "Jonnu Smith",
-      "pos": "TE",
-      "value": 134.0,
-      "rank": 320.0,
-      "year": null,
-      "team": "GB",
-      "trend": 139
-    },
-    {
-      "key": "12657",
-      "id": "12467",
-      "name": "Jordan James",
-      "pos": "RB",
-      "value": 129.0,
-      "rank": 321.0,
-      "year": null,
-      "team": "SF",
-      "trend": -4
-    },
-    {
-      "key": "13547",
-      "id": "13333",
-      "name": "Deion Burks",
-      "pos": "WR",
-      "value": 120.0,
-      "rank": 322.0,
-      "year": null,
-      "team": "IND",
-      "trend": -86
-    },
-    {
-      "key": "865",
-      "id": "7828",
-      "name": "Noah Gray",
-      "pos": "TE",
-      "value": 118.0,
-      "rank": 323.0,
-      "year": null,
-      "team": "KC",
-      "trend": 28
-    },
-    {
-      "key": "12656",
-      "id": "12471",
-      "name": "DJ Giddens",
-      "pos": "RB",
-      "value": 117.0,
-      "rank": 324.0,
-      "year": null,
-      "team": "IND",
-      "trend": -121
-    },
-    {
-      "key": "13751",
-      "id": "13533",
-      "name": "Barion Brown",
-      "pos": "WR",
-      "value": 113.0,
-      "rank": 325.0,
-      "year": null,
-      "team": "NO",
-      "trend": 16
-    },
-    {
-      "key": "4302",
-      "id": "8917",
-      "name": "KaVontae Turpin",
-      "pos": "WR",
-      "value": 111.0,
-      "rank": 326.0,
+      "value": 195.0,
+      "rank": 303.0,
       "year": null,
       "team": "DAL",
-      "trend": 113
+      "trend": -47
     },
     {
-      "key": "12614",
-      "id": "12473",
-      "name": "Mitchell Evans",
-      "pos": "TE",
-      "value": 111.0,
-      "rank": 327.0,
+      "key": "9926",
+      "id": "10235",
+      "name": "Roschon Johnson",
+      "pos": "RB",
+      "value": 190.0,
+      "rank": 304.0,
       "year": null,
-      "team": "CAR",
-      "trend": 86
+      "team": "CHI",
+      "trend": 105
     },
     {
       "key": "794",
       "id": "2306",
       "name": "Jameis Winston",
       "pos": "QB",
-      "value": 111.0,
-      "rank": 328.0,
+      "value": 184.0,
+      "rank": 305.0,
       "year": null,
       "team": "NYG",
-      "trend": -5
+      "trend": 1
     },
     {
-      "key": "13604",
-      "id": "13420",
-      "name": "Bryce Lance",
-      "pos": "WR",
-      "value": 109.0,
-      "rank": 329.0,
-      "year": null,
-      "team": "NO",
-      "trend": -103
-    },
-    {
-      "key": "715",
-      "id": "96",
-      "name": "Aaron Rodgers",
+      "key": "9940",
+      "id": "9230",
+      "name": "Tanner McKee",
       "pos": "QB",
-      "value": 109.0,
-      "rank": 330.0,
+      "value": 181.0,
+      "rank": 306.0,
       "year": null,
-      "team": null,
-      "trend": -444
+      "team": "PHI",
+      "trend": 78
     },
     {
-      "key": "12703",
-      "id": "12531",
-      "name": "Trevor Etienne",
+      "key": "3732",
+      "id": "8122",
+      "name": "Zonovan Knight",
       "pos": "RB",
-      "value": 109.0,
-      "rank": 331.0,
+      "value": 181.0,
+      "rank": 307.0,
       "year": null,
-      "team": "CAR",
-      "trend": -74
+      "team": "ARI",
+      "trend": -299
     },
     {
-      "key": "12166",
-      "id": "12048",
-      "name": "George Holani",
-      "pos": "RB",
-      "value": 107.0,
-      "rank": 332.0,
-      "year": null,
-      "team": "SEA",
-      "trend": 51
-    },
-    {
-      "key": "448",
-      "id": "3286",
-      "name": "Demarcus Robinson",
-      "pos": "WR",
-      "value": 106.0,
-      "rank": 333.0,
-      "year": null,
-      "team": "SF",
-      "trend": 26
-    },
-    {
-      "key": "8058",
-      "id": "8127",
-      "name": "Charlie Kolar",
-      "pos": "TE",
-      "value": 106.0,
-      "rank": 334.0,
-      "year": null,
-      "team": "LAC",
-      "trend": 46
-    },
-    {
-      "key": "11718",
-      "id": "11626",
-      "name": "Xavier Legette",
-      "pos": "WR",
-      "value": 106.0,
-      "rank": 335.0,
-      "year": null,
-      "team": "CAR",
-      "trend": 11
-    },
-    {
-      "key": "11930",
-      "id": "11762",
-      "name": "Anthony Gould",
-      "pos": "WR",
-      "value": 103.0,
-      "rank": 336.0,
-      "year": null,
-      "team": "IND",
-      "trend": 40
-    },
-    {
-      "key": "13552",
-      "id": "13400",
-      "name": "Justin Joly",
-      "pos": "TE",
-      "value": 102.0,
-      "rank": 337.0,
-      "year": null,
-      "team": "MIA",
-      "trend": 64
-    },
-    {
-      "key": "12688",
-      "id": "12543",
-      "name": "Tahj Brooks",
-      "pos": "RB",
-      "value": 102.0,
-      "rank": 338.0,
-      "year": null,
-      "team": "CIN",
-      "trend": 31
-    },
-    {
-      "key": "11408",
-      "id": "11256",
-      "name": "Tyson Bagent",
+      "key": "12648",
+      "id": "12500",
+      "name": "Quinn Ewers",
       "pos": "QB",
-      "value": 99.0,
-      "rank": 339.0,
-      "year": null,
-      "team": "CHI",
-      "trend": -31
-    },
-    {
-      "key": "607",
-      "id": "6039",
-      "name": "Ty Johnson",
-      "pos": "RB",
-      "value": 98.0,
-      "rank": 340.0,
-      "year": null,
-      "team": "BUF",
-      "trend": -81
-    },
-    {
-      "key": "9856",
-      "id": "9481",
-      "name": "Luke Musgrave",
-      "pos": "TE",
-      "value": 98.0,
-      "rank": 341.0,
-      "year": null,
-      "team": "GB",
-      "trend": 48
-    },
-    {
-      "key": "11653",
-      "id": "11370",
-      "name": "Chris Brooks",
-      "pos": "RB",
-      "value": 97.0,
-      "rank": 342.0,
-      "year": null,
-      "team": "GB",
-      "trend": 97
-    },
-    {
-      "key": "12714",
-      "id": "12544",
-      "name": "LeQuint Allen Jr.",
-      "pos": "RB",
-      "value": 94.0,
-      "rank": 343.0,
+      "value": 178.0,
+      "rank": 308.0,
       "year": null,
       "team": "JAX",
-      "trend": -25
+      "trend": 103
     },
     {
-      "key": "11746",
-      "id": "11596",
-      "name": "Ben Sinnott",
+      "key": "13454",
+      "id": "13299",
+      "name": "Nate Boerkircher",
       "pos": "TE",
-      "value": 93.0,
-      "rank": 344.0,
+      "value": 174.0,
+      "rank": 309.0,
       "year": null,
-      "team": "WAS",
-      "trend": 51
+      "team": "JAX",
+      "trend": 23
     },
     {
-      "key": "3676",
-      "id": "8698",
-      "name": "Jake Tonges",
-      "pos": "TE",
-      "value": 92.0,
-      "rank": 345.0,
-      "year": null,
-      "team": "SF",
-      "trend": 35
-    },
-    {
-      "key": "11758",
-      "id": "11589",
-      "name": "Trey Benson",
-      "pos": "RB",
-      "value": 92.0,
-      "rank": 346.0,
-      "year": null,
-      "team": "ARI",
-      "trend": -124
-    },
-    {
-      "key": "13529",
-      "id": "13308",
-      "name": "Bauer Sharp",
-      "pos": "TE",
-      "value": 91.0,
-      "rank": 347.0,
-      "year": null,
-      "team": "TB",
-      "trend": 94
-    },
-    {
-      "key": "9825",
-      "id": "10231",
-      "name": "Elijah Higgins",
-      "pos": "TE",
-      "value": 89.0,
-      "rank": 348.0,
-      "year": null,
-      "team": "ARI",
-      "trend": 39
-    },
-    {
-      "key": "13625",
-      "id": "13435",
-      "name": "Joe Royer",
-      "pos": "TE",
-      "value": 88.0,
-      "rank": 349.0,
-      "year": null,
-      "team": "CLE",
-      "trend": 91
-    },
-    {
-      "key": "11749",
-      "id": "11597",
-      "name": "Theo Johnson",
-      "pos": "TE",
-      "value": 85.0,
-      "rank": 350.0,
-      "year": null,
-      "team": "NYG",
-      "trend": -11
-    },
-    {
-      "key": "6092",
-      "id": "6768",
-      "name": "Tua Tagovailoa",
-      "pos": "QB",
-      "value": 84.0,
-      "rank": 351.0,
-      "year": null,
-      "team": null,
-      "trend": -103
-    },
-    {
-      "key": "8432",
-      "id": "7562",
-      "name": "Tutu Atwell",
+      "key": "13426",
+      "id": "13270",
+      "name": "CJ Daniels",
       "pos": "WR",
-      "value": 82.0,
-      "rank": 352.0,
+      "value": 171.0,
+      "rank": 310.0,
       "year": null,
       "team": "LAR",
-      "trend": -70
+      "trend": -19
     },
     {
-      "key": "11714",
-      "id": "11600",
-      "name": "Ja'Tavion Sanders",
+      "key": "3648",
+      "id": "4066",
+      "name": "Evan Engram",
       "pos": "TE",
-      "value": 80.0,
-      "rank": 353.0,
+      "value": 171.0,
+      "rank": 311.0,
       "year": null,
-      "team": "CAR",
-      "trend": 83
+      "team": "DEN",
+      "trend": -193
     },
     {
-      "key": "1449",
-      "id": "4454",
-      "name": "Kendrick Bourne",
+      "key": "12922",
+      "id": "13075",
+      "name": "Myles Price",
       "pos": "WR",
-      "value": 79.0,
-      "rank": 354.0,
-      "year": null,
-      "team": "ARI",
-      "trend": 9
-    },
-    {
-      "key": "11705",
-      "id": "11588",
-      "name": "Jawhar Jordan",
-      "pos": "RB",
-      "value": 79.0,
-      "rank": 355.0,
-      "year": null,
-      "team": "HOU",
-      "trend": 79
-    },
-    {
-      "key": "13361",
-      "id": "13200",
-      "name": "Max Hurleman",
-      "pos": "WR",
-      "value": 78.0,
-      "rank": 356.0,
-      "year": null,
-      "team": "PIT",
-      "trend": 34
-    },
-    {
-      "key": "2677",
-      "id": "5857",
-      "name": "Noah Fant",
-      "pos": "TE",
-      "value": 78.0,
-      "rank": 357.0,
-      "year": null,
-      "team": "NO",
-      "trend": 81
-    },
-    {
-      "key": "12671",
-      "id": "12505",
-      "name": "Jalen Royals",
-      "pos": "WR",
-      "value": 76.0,
-      "rank": 358.0,
-      "year": null,
-      "team": "KC",
-      "trend": 2
-    },
-    {
-      "key": "3901",
-      "id": "7090",
-      "name": "Darnell Mooney",
-      "pos": "WR",
-      "value": 76.0,
-      "rank": 359.0,
-      "year": null,
-      "team": "NYG",
-      "trend": -30
-    },
-    {
-      "key": "5844",
-      "id": "3155",
-      "name": "Laquon Treadwell",
-      "pos": "WR",
-      "value": 73.0,
-      "rank": 360.0,
-      "year": null,
-      "team": "IND",
-      "trend": 74
-    },
-    {
-      "key": "3629",
-      "id": "8180",
-      "name": "Jalen Nailor",
-      "pos": "WR",
-      "value": 73.0,
-      "rank": 361.0,
-      "year": null,
-      "team": "LV",
-      "trend": 17
-    },
-    {
-      "key": "2904",
-      "id": "7812",
-      "name": "Simi Fehoko",
-      "pos": "WR",
-      "value": 71.0,
-      "rank": 362.0,
-      "year": null,
-      "team": "ARI",
-      "trend": 1
-    },
-    {
-      "key": "1787",
-      "id": "5906",
-      "name": "Dawson Knox",
-      "pos": "TE",
-      "value": 71.0,
-      "rank": 363.0,
-      "year": null,
-      "team": "BUF",
-      "trend": -18
-    },
-    {
-      "key": "11789",
-      "id": "11651",
-      "name": "Isaac Guerendo",
-      "pos": "RB",
-      "value": 70.0,
-      "rank": 364.0,
-      "year": null,
-      "team": "SF",
-      "trend": 32
-    },
-    {
-      "key": "12706",
-      "id": "12541",
-      "name": "Dont'e Thornton Jr.",
-      "pos": "WR",
-      "value": 70.0,
-      "rank": 365.0,
-      "year": null,
-      "team": "LV",
-      "trend": 51
-    },
-    {
-      "key": "13533",
-      "id": "13329",
-      "name": "Malik Benson",
-      "pos": "WR",
-      "value": 69.0,
-      "rank": 366.0,
-      "year": null,
-      "team": "LV",
-      "trend": -30
-    },
-    {
-      "key": "9959",
-      "id": "10226",
-      "name": "Andrei Iosivas",
-      "pos": "WR",
-      "value": 62.0,
-      "rank": 367.0,
-      "year": null,
-      "team": "CIN",
-      "trend": 10
-    },
-    {
-      "key": "12655",
-      "id": "12503",
-      "name": "Isaiah Bond",
-      "pos": "WR",
-      "value": 61.0,
-      "rank": 368.0,
-      "year": null,
-      "team": "CLE",
-      "trend": -81
-    },
-    {
-      "key": "12618",
-      "id": "12476",
-      "name": "Devin Neal",
-      "pos": "RB",
-      "value": 61.0,
-      "rank": 369.0,
-      "year": null,
-      "team": "WAS",
-      "trend": 61
-    },
-    {
-      "key": "13048",
-      "id": "12700",
-      "name": "Gavin Bartholomew",
-      "pos": "TE",
-      "value": 59.0,
-      "rank": 370.0,
+      "value": 170.0,
+      "rank": 312.0,
       "year": null,
       "team": "MIN",
-      "trend": -75
+      "trend": -64
     },
     {
-      "key": "13581",
-      "id": "13423",
-      "name": "Eli Heidenreich",
-      "pos": "RB",
-      "value": 59.0,
-      "rank": 371.0,
-      "year": null,
-      "team": "PIT",
-      "trend": 42
-    },
-    {
-      "key": "13431",
-      "id": "13380",
-      "name": "Brenen Thompson",
-      "pos": "WR",
-      "value": 55.0,
-      "rank": 372.0,
-      "year": null,
-      "team": "LAC",
-      "trend": -60
-    },
-    {
-      "key": "12591",
-      "id": "12455",
-      "name": "Brashard Smith",
-      "pos": "RB",
-      "value": 54.0,
-      "rank": 373.0,
+      "key": "7191",
+      "id": "7591",
+      "name": "Justin Fields",
+      "pos": "QB",
+      "value": 169.0,
+      "rank": 313.0,
       "year": null,
       "team": "KC",
-      "trend": -15
-    },
-    {
-      "key": "2631",
-      "id": "7049",
-      "name": "Jauan Jennings",
-      "pos": "WR",
-      "value": 51.0,
-      "rank": 374.0,
-      "year": null,
-      "team": null,
-      "trend": -142
-    },
-    {
-      "key": "11777",
-      "id": "11629",
-      "name": "Devontez Walker",
-      "pos": "WR",
-      "value": 44.0,
-      "rank": 375.0,
-      "year": null,
-      "team": "BAL",
-      "trend": 45
-    },
-    {
-      "key": "4996",
-      "id": "8125",
-      "name": "Calvin Austin III",
-      "pos": "WR",
-      "value": 41.0,
-      "rank": 376.0,
-      "year": null,
-      "team": "NYG",
-      "trend": 1
-    },
-    {
-      "key": "13537",
-      "id": "13350",
-      "name": "Joe Fagnano",
-      "pos": "QB",
-      "value": 40.0,
-      "rank": 377.0,
-      "year": null,
-      "team": "BAL",
       "trend": 19
     },
     {
-      "key": "2323",
-      "id": "19",
-      "name": "Joe Flacco",
-      "pos": "QB",
-      "value": 40.0,
-      "rank": 378.0,
+      "key": "12604",
+      "id": "12496",
+      "name": "Tai Felton",
+      "pos": "WR",
+      "value": 165.0,
+      "rank": 314.0,
       "year": null,
-      "team": "CIN",
-      "trend": -24
-    },
-    {
-      "key": "12613",
-      "id": "12470",
-      "name": "Riley Leonard",
-      "pos": "QB",
-      "value": 40.0,
-      "rank": 379.0,
-      "year": null,
-      "team": "IND",
-      "trend": -30
+      "team": "MIN",
+      "trend": -54
     },
     {
       "key": "2000",
       "id": "8207",
       "name": "Tyler Goodson",
       "pos": "RB",
-      "value": 34.0,
-      "rank": 380.0,
+      "value": 161.0,
+      "rank": 315.0,
       "year": null,
       "team": "DAL",
-      "trend": 34
+      "trend": 70
+    },
+    {
+      "key": "12676",
+      "id": "12542",
+      "name": "Efton Chism III",
+      "pos": "WR",
+      "value": 149.0,
+      "rank": 316.0,
+      "year": null,
+      "team": "NE",
+      "trend": -56
+    },
+    {
+      "key": "1332",
+      "id": "4663",
+      "name": "Austin Ekeler",
+      "pos": "RB",
+      "value": 148.0,
+      "rank": 317.0,
+      "year": null,
+      "team": "WAS",
+      "trend": -219
+    },
+    {
+      "key": "12656",
+      "id": "12471",
+      "name": "DJ Giddens",
+      "pos": "RB",
+      "value": 141.0,
+      "rank": 318.0,
+      "year": null,
+      "team": "IND",
+      "trend": -73
+    },
+    {
+      "key": "919",
+      "id": "8129",
+      "name": "Dameon Pierce",
+      "pos": "RB",
+      "value": 136.0,
+      "rank": 319.0,
+      "year": null,
+      "team": "CHI",
+      "trend": -3
+    },
+    {
+      "key": "9955",
+      "id": "9494",
+      "name": "Marvin Mims Jr.",
+      "pos": "WR",
+      "value": 135.0,
+      "rank": 320.0,
+      "year": null,
+      "team": "DEN",
+      "trend": 68
+    },
+    {
+      "key": "11930",
+      "id": "11762",
+      "name": "Anthony Gould",
+      "pos": "WR",
+      "value": 134.0,
+      "rank": 321.0,
+      "year": null,
+      "team": "IND",
+      "trend": 33
+    },
+    {
+      "key": "865",
+      "id": "7828",
+      "name": "Noah Gray",
+      "pos": "TE",
+      "value": 134.0,
+      "rank": 322.0,
+      "year": null,
+      "team": "KC",
+      "trend": -9
+    },
+    {
+      "key": "4185",
+      "id": "4144",
+      "name": "Jonnu Smith",
+      "pos": "TE",
+      "value": 127.0,
+      "rank": 323.0,
+      "year": null,
+      "team": "GB",
+      "trend": 132
+    },
+    {
+      "key": "4857",
+      "id": "6826",
+      "name": "Cole Kmet",
+      "pos": "TE",
+      "value": 127.0,
+      "rank": 324.0,
+      "year": null,
+      "team": "CHI",
+      "trend": -51
+    },
+    {
+      "key": "7447",
+      "id": "4137",
+      "name": "James Conner",
+      "pos": "RB",
+      "value": 127.0,
+      "rank": 325.0,
+      "year": null,
+      "team": "ARI",
+      "trend": -104
+    },
+    {
+      "key": "12657",
+      "id": "12467",
+      "name": "Jordan James",
+      "pos": "RB",
+      "value": 121.0,
+      "rank": 326.0,
+      "year": null,
+      "team": "SF",
+      "trend": 14
+    },
+    {
+      "key": "11653",
+      "id": "11370",
+      "name": "Chris Brooks",
+      "pos": "RB",
+      "value": 118.0,
+      "rank": 327.0,
+      "year": null,
+      "team": "GB",
+      "trend": 96
+    },
+    {
+      "key": "3676",
+      "id": "8698",
+      "name": "Jake Tonges",
+      "pos": "TE",
+      "value": 118.0,
+      "rank": 328.0,
+      "year": null,
+      "team": "SF",
+      "trend": -26
+    },
+    {
+      "key": "9856",
+      "id": "9481",
+      "name": "Luke Musgrave",
+      "pos": "TE",
+      "value": 114.0,
+      "rank": 329.0,
+      "year": null,
+      "team": "GB",
+      "trend": 60
+    },
+    {
+      "key": "11746",
+      "id": "11596",
+      "name": "Ben Sinnott",
+      "pos": "TE",
+      "value": 112.0,
+      "rank": 330.0,
+      "year": null,
+      "team": "WAS",
+      "trend": 15
+    },
+    {
+      "key": "13547",
+      "id": "13333",
+      "name": "Deion Burks",
+      "pos": "WR",
+      "value": 111.0,
+      "rank": 331.0,
+      "year": null,
+      "team": "IND",
+      "trend": -40
+    },
+    {
+      "key": "11749",
+      "id": "11597",
+      "name": "Theo Johnson",
+      "pos": "TE",
+      "value": 106.0,
+      "rank": 332.0,
+      "year": null,
+      "team": "NYG",
+      "trend": -11
+    },
+    {
+      "key": "13751",
+      "id": "13533",
+      "name": "Barion Brown",
+      "pos": "WR",
+      "value": 105.0,
+      "rank": 333.0,
+      "year": null,
+      "team": "NO",
+      "trend": -12
+    },
+    {
+      "key": "12614",
+      "id": "12473",
+      "name": "Mitchell Evans",
+      "pos": "TE",
+      "value": 105.0,
+      "rank": 334.0,
+      "year": null,
+      "team": "CAR",
+      "trend": 67
+    },
+    {
+      "key": "4302",
+      "id": "8917",
+      "name": "KaVontae Turpin",
+      "pos": "WR",
+      "value": 102.0,
+      "rank": 335.0,
+      "year": null,
+      "team": "DAL",
+      "trend": 28
+    },
+    {
+      "key": "13604",
+      "id": "13420",
+      "name": "Bryce Lance",
+      "pos": "WR",
+      "value": 101.0,
+      "rank": 336.0,
+      "year": null,
+      "team": "NO",
+      "trend": -154
+    },
+    {
+      "key": "715",
+      "id": "96",
+      "name": "Aaron Rodgers",
+      "pos": "QB",
+      "value": 101.0,
+      "rank": 337.0,
+      "year": null,
+      "team": null,
+      "trend": -394
+    },
+    {
+      "key": "12703",
+      "id": "12531",
+      "name": "Trevor Etienne",
+      "pos": "RB",
+      "value": 101.0,
+      "rank": 338.0,
+      "year": null,
+      "team": "CAR",
+      "trend": -58
+    },
+    {
+      "key": "8058",
+      "id": "8127",
+      "name": "Charlie Kolar",
+      "pos": "TE",
+      "value": 100.0,
+      "rank": 339.0,
+      "year": null,
+      "team": "LAC",
+      "trend": 25
+    },
+    {
+      "key": "448",
+      "id": "3286",
+      "name": "Demarcus Robinson",
+      "pos": "WR",
+      "value": 98.0,
+      "rank": 340.0,
+      "year": null,
+      "team": "SF",
+      "trend": 18
+    },
+    {
+      "key": "12166",
+      "id": "12048",
+      "name": "George Holani",
+      "pos": "RB",
+      "value": 98.0,
+      "rank": 341.0,
+      "year": null,
+      "team": "SEA",
+      "trend": 100
+    },
+    {
+      "key": "11718",
+      "id": "11626",
+      "name": "Xavier Legette",
+      "pos": "WR",
+      "value": 98.0,
+      "rank": 342.0,
+      "year": null,
+      "team": "CAR",
+      "trend": -120
+    },
+    {
+      "key": "13552",
+      "id": "13400",
+      "name": "Justin Joly",
+      "pos": "TE",
+      "value": 96.0,
+      "rank": 343.0,
+      "year": null,
+      "team": "MIA",
+      "trend": 100
+    },
+    {
+      "key": "12688",
+      "id": "12543",
+      "name": "Tahj Brooks",
+      "pos": "RB",
+      "value": 94.0,
+      "rank": 344.0,
+      "year": null,
+      "team": "CIN",
+      "trend": 9
+    },
+    {
+      "key": "11408",
+      "id": "11256",
+      "name": "Tyson Bagent",
+      "pos": "QB",
+      "value": 93.0,
+      "rank": 345.0,
+      "year": null,
+      "team": "CHI",
+      "trend": -26
+    },
+    {
+      "key": "11705",
+      "id": "11588",
+      "name": "Jawhar Jordan",
+      "pos": "RB",
+      "value": 90.0,
+      "rank": 346.0,
+      "year": null,
+      "team": "HOU",
+      "trend": 91
+    },
+    {
+      "key": "607",
+      "id": "6039",
+      "name": "Ty Johnson",
+      "pos": "RB",
+      "value": 88.0,
+      "rank": 347.0,
+      "year": null,
+      "team": "BUF",
+      "trend": -66
+    },
+    {
+      "key": "12714",
+      "id": "12544",
+      "name": "LeQuint Allen Jr.",
+      "pos": "RB",
+      "value": 87.0,
+      "rank": 348.0,
+      "year": null,
+      "team": "JAX",
+      "trend": -98
+    },
+    {
+      "key": "11767",
+      "id": "11571",
+      "name": "Isaiah Davis",
+      "pos": "RB",
+      "value": 85.0,
+      "rank": 349.0,
+      "year": null,
+      "team": "NYJ",
+      "trend": -35
+    },
+    {
+      "key": "9825",
+      "id": "10231",
+      "name": "Elijah Higgins",
+      "pos": "TE",
+      "value": 83.0,
+      "rank": 350.0,
+      "year": null,
+      "team": "ARI",
+      "trend": 87
+    },
+    {
+      "key": "11758",
+      "id": "11589",
+      "name": "Trey Benson",
+      "pos": "RB",
+      "value": 83.0,
+      "rank": 351.0,
+      "year": null,
+      "team": "ARI",
+      "trend": -132
+    },
+    {
+      "key": "13533",
+      "id": "13329",
+      "name": "Malik Benson",
+      "pos": "WR",
+      "value": 82.0,
+      "rank": 352.0,
+      "year": null,
+      "team": "LV",
+      "trend": -25
+    },
+    {
+      "key": "6092",
+      "id": "6768",
+      "name": "Tua Tagovailoa",
+      "pos": "QB",
+      "value": 78.0,
+      "rank": 353.0,
+      "year": null,
+      "team": null,
+      "trend": -74
+    },
+    {
+      "key": "13625",
+      "id": "13435",
+      "name": "Joe Royer",
+      "pos": "TE",
+      "value": 77.0,
+      "rank": 354.0,
+      "year": null,
+      "team": "CLE",
+      "trend": 83
+    },
+    {
+      "key": "13529",
+      "id": "13308",
+      "name": "Bauer Sharp",
+      "pos": "TE",
+      "value": 76.0,
+      "rank": 355.0,
+      "year": null,
+      "team": "TB",
+      "trend": 84
+    },
+    {
+      "key": "8432",
+      "id": "7562",
+      "name": "Tutu Atwell",
+      "pos": "WR",
+      "value": 75.0,
+      "rank": 356.0,
+      "year": null,
+      "team": "LAR",
+      "trend": -60
+    },
+    {
+      "key": "11714",
+      "id": "11600",
+      "name": "Ja'Tavion Sanders",
+      "pos": "TE",
+      "value": 74.0,
+      "rank": 357.0,
+      "year": null,
+      "team": "CAR",
+      "trend": 78
+    },
+    {
+      "key": "2677",
+      "id": "5857",
+      "name": "Noah Fant",
+      "pos": "TE",
+      "value": 72.0,
+      "rank": 358.0,
+      "year": null,
+      "team": "NO",
+      "trend": -3
+    },
+    {
+      "key": "41",
+      "id": "4981",
+      "name": "Calvin Ridley",
+      "pos": "WR",
+      "value": 72.0,
+      "rank": 359.0,
+      "year": null,
+      "team": "TEN",
+      "trend": -97
+    },
+    {
+      "key": "13361",
+      "id": "13200",
+      "name": "Max Hurleman",
+      "pos": "WR",
+      "value": 71.0,
+      "rank": 360.0,
+      "year": null,
+      "team": "PIT",
+      "trend": 74
+    },
+    {
+      "key": "12671",
+      "id": "12505",
+      "name": "Jalen Royals",
+      "pos": "WR",
+      "value": 70.0,
+      "rank": 361.0,
+      "year": null,
+      "team": "KC",
+      "trend": 24
+    },
+    {
+      "key": "3901",
+      "id": "7090",
+      "name": "Darnell Mooney",
+      "pos": "WR",
+      "value": 70.0,
+      "rank": 362.0,
+      "year": null,
+      "team": "NYG",
+      "trend": 31
+    },
+    {
+      "key": "1449",
+      "id": "4454",
+      "name": "Kendrick Bourne",
+      "pos": "WR",
+      "value": 68.0,
+      "rank": 363.0,
+      "year": null,
+      "team": "ARI",
+      "trend": -61
+    },
+    {
+      "key": "5844",
+      "id": "3155",
+      "name": "Laquon Treadwell",
+      "pos": "WR",
+      "value": 67.0,
+      "rank": 364.0,
+      "year": null,
+      "team": "IND",
+      "trend": -17
+    },
+    {
+      "key": "2904",
+      "id": "7812",
+      "name": "Simi Fehoko",
+      "pos": "WR",
+      "value": 65.0,
+      "rank": 365.0,
+      "year": null,
+      "team": "ARI",
+      "trend": -20
+    },
+    {
+      "key": "11789",
+      "id": "11651",
+      "name": "Isaac Guerendo",
+      "pos": "RB",
+      "value": 65.0,
+      "rank": 366.0,
+      "year": null,
+      "team": "SF",
+      "trend": 66
+    },
+    {
+      "key": "3629",
+      "id": "8180",
+      "name": "Jalen Nailor",
+      "pos": "WR",
+      "value": 64.0,
+      "rank": 367.0,
+      "year": null,
+      "team": "LV",
+      "trend": -175
+    },
+    {
+      "key": "1787",
+      "id": "5906",
+      "name": "Dawson Knox",
+      "pos": "TE",
+      "value": 64.0,
+      "rank": 368.0,
+      "year": null,
+      "team": "BUF",
+      "trend": 1
+    },
+    {
+      "key": "12706",
+      "id": "12541",
+      "name": "Dont'e Thornton Jr.",
+      "pos": "WR",
+      "value": 63.0,
+      "rank": 369.0,
+      "year": null,
+      "team": "LV",
+      "trend": -52
+    },
+    {
+      "key": "13554",
+      "id": "13401",
+      "name": "Michael Trigg",
+      "pos": "TE",
+      "value": 60.0,
+      "rank": 370.0,
+      "year": null,
+      "team": "DAL",
+      "trend": 63
+    },
+    {
+      "key": "9959",
+      "id": "10226",
+      "name": "Andrei Iosivas",
+      "pos": "WR",
+      "value": 56.0,
+      "rank": 371.0,
+      "year": null,
+      "team": "CIN",
+      "trend": -41
+    },
+    {
+      "key": "3812",
+      "id": "8147",
+      "name": "John Metchie III",
+      "pos": "WR",
+      "value": 56.0,
+      "rank": 372.0,
+      "year": null,
+      "team": "CAR",
+      "trend": -61
+    },
+    {
+      "key": "12655",
+      "id": "12503",
+      "name": "Isaiah Bond",
+      "pos": "WR",
+      "value": 54.0,
+      "rank": 373.0,
+      "year": null,
+      "team": "CLE",
+      "trend": -11
+    },
+    {
+      "key": "13048",
+      "id": "12700",
+      "name": "Gavin Bartholomew",
+      "pos": "TE",
+      "value": 53.0,
+      "rank": 374.0,
+      "year": null,
+      "team": "MIN",
+      "trend": -60
+    },
+    {
+      "key": "12618",
+      "id": "12476",
+      "name": "Devin Neal",
+      "pos": "RB",
+      "value": 53.0,
+      "rank": 375.0,
+      "year": null,
+      "team": "WAS",
+      "trend": 9
+    },
+    {
+      "key": "13581",
+      "id": "13423",
+      "name": "Eli Heidenreich",
+      "pos": "RB",
+      "value": 51.0,
+      "rank": 376.0,
+      "year": null,
+      "team": "PIT",
+      "trend": -15
+    },
+    {
+      "key": "12591",
+      "id": "12455",
+      "name": "Brashard Smith",
+      "pos": "RB",
+      "value": 49.0,
+      "rank": 377.0,
+      "year": null,
+      "team": "KC",
+      "trend": 29
+    },
+    {
+      "key": "13431",
+      "id": "13380",
+      "name": "Brenen Thompson",
+      "pos": "WR",
+      "value": 48.0,
+      "rank": 378.0,
+      "year": null,
+      "team": "LAC",
+      "trend": -66
+    },
+    {
+      "key": "11777",
+      "id": "11629",
+      "name": "Devontez Walker",
+      "pos": "WR",
+      "value": 39.0,
+      "rank": 379.0,
+      "year": null,
+      "team": "BAL",
+      "trend": -36
+    },
+    {
+      "key": "4996",
+      "id": "8125",
+      "name": "Calvin Austin III",
+      "pos": "WR",
+      "value": 36.0,
+      "rank": 380.0,
+      "year": null,
+      "team": "NYG",
+      "trend": 7
+    },
+    {
+      "key": "12613",
+      "id": "12470",
+      "name": "Riley Leonard",
+      "pos": "QB",
+      "value": 36.0,
+      "rank": 381.0,
+      "year": null,
+      "team": "IND",
+      "trend": -46
+    },
+    {
+      "key": "2631",
+      "id": "7049",
+      "name": "Jauan Jennings",
+      "pos": "WR",
+      "value": 36.0,
+      "rank": 382.0,
+      "year": null,
+      "team": null,
+      "trend": -138
+    },
+    {
+      "key": "2323",
+      "id": "19",
+      "name": "Joe Flacco",
+      "pos": "QB",
+      "value": 33.0,
+      "rank": 383.0,
+      "year": null,
+      "team": "CIN",
+      "trend": -88
+    },
+    {
+      "key": "13537",
+      "id": "13350",
+      "name": "Joe Fagnano",
+      "pos": "QB",
+      "value": 32.0,
+      "rank": 384.0,
+      "year": null,
+      "team": "BAL",
+      "trend": 36
     },
     {
       "key": "9980",
       "id": "10214",
       "name": "Davis Allen",
       "pos": "TE",
-      "value": 32.0,
-      "rank": 381.0,
+      "value": 30.0,
+      "rank": 385.0,
       "year": null,
       "team": "LAR",
-      "trend": 34
-    },
-    {
-      "key": "13771",
-      "id": "13477",
-      "name": "Colbie Young",
-      "pos": "WR",
-      "value": 32.0,
-      "rank": 382.0,
-      "year": null,
-      "team": "CIN",
-      "trend": -44
+      "trend": 31
     },
     {
       "key": "3004",
       "id": "7083",
       "name": "Tyler Huntley",
       "pos": "QB",
-      "value": 31.0,
-      "rank": 383.0,
-      "year": null,
-      "team": "BAL",
-      "trend": -41
-    },
-    {
-      "key": "30210",
-      "id": "13726",
-      "name": "Camden Brown",
-      "pos": "WR",
-      "value": 28.0,
-      "rank": 384.0,
-      "year": null,
-      "team": "DAL",
-      "trend": 19
-    },
-    {
-      "key": "13614",
-      "id": "13408",
-      "name": "Tanner Koziol",
-      "pos": "TE",
-      "value": 25.0,
-      "rank": 385.0,
-      "year": null,
-      "team": "JAX",
-      "trend": -16
-    },
-    {
-      "key": "2752",
-      "id": "8225",
-      "name": "Daniel Bellinger",
-      "pos": "TE",
       "value": 25.0,
       "rank": 386.0,
       "year": null,
-      "team": "TEN",
-      "trend": 3
+      "team": "BAL",
+      "trend": -89
+    },
+    {
+      "key": "13771",
+      "id": "13477",
+      "name": "Colbie Young",
+      "pos": "WR",
+      "value": 21.0,
+      "rank": 387.0,
+      "year": null,
+      "team": "CIN",
+      "trend": -96
     },
     {
       "key": "13558",
       "id": "13404",
       "name": "Garrett Nussmeier",
       "pos": "QB",
-      "value": 24.0,
-      "rank": 387.0,
-      "year": null,
-      "team": "KC",
-      "trend": -14
-    },
-    {
-      "key": "11761",
-      "id": "11592",
-      "name": "Erick All Jr.",
-      "pos": "TE",
-      "value": 18.0,
+      "value": 21.0,
       "rank": 388.0,
       "year": null,
-      "team": "CIN",
-      "trend": 19
+      "team": "KC",
+      "trend": 17
     },
     {
-      "key": "11778",
-      "id": "11616",
-      "name": "Jacob Cowing",
-      "pos": "WR",
-      "value": 15.0,
+      "key": "2752",
+      "id": "8225",
+      "name": "Daniel Bellinger",
+      "pos": "TE",
+      "value": 21.0,
       "rank": 389.0,
       "year": null,
-      "team": "SF",
-      "trend": 16
+      "team": "TEN",
+      "trend": 23
     },
     {
-      "key": "12622",
-      "id": "12457",
-      "name": "Jaydon Blue",
-      "pos": "RB",
-      "value": 15.0,
+      "key": "13614",
+      "id": "13408",
+      "name": "Tanner Koziol",
+      "pos": "TE",
+      "value": 18.0,
       "rank": 390.0,
       "year": null,
-      "team": "NO",
-      "trend": 15
+      "team": "JAX",
+      "trend": 21
     },
     {
-      "key": "13535",
-      "id": "13306",
-      "name": "Taylen Green",
-      "pos": "QB",
-      "value": 14.0,
+      "key": "30210",
+      "id": "13726",
+      "name": "Camden Brown",
+      "pos": "WR",
+      "value": 15.0,
       "rank": 391.0,
       "year": null,
-      "team": "CLE",
-      "trend": -55
+      "team": "DAL",
+      "trend": -31
     },
     {
       "key": "244",
       "id": "4179",
       "name": "Joshua Dobbs",
       "pos": "QB",
-      "value": 13.0,
+      "value": 11.0,
       "rank": 392.0,
       "year": null,
       "team": "DET",
-      "trend": 8
+      "trend": 13
+    },
+    {
+      "key": "11778",
+      "id": "11616",
+      "name": "Jacob Cowing",
+      "pos": "WR",
+      "value": 8.0,
+      "rank": 393.0,
+      "year": null,
+      "team": "SF",
+      "trend": 12
+    },
+    {
+      "key": "13535",
+      "id": "13306",
+      "name": "Taylen Green",
+      "pos": "QB",
+      "value": 8.0,
+      "rank": 394.0,
+      "year": null,
+      "team": "CLE",
+      "trend": -21
     },
     {
       "key": "8210",
       "id": "8162",
       "name": "Sam Howell",
       "pos": "QB",
-      "value": 13.0,
-      "rank": 393.0,
-      "year": null,
-      "team": "DAL",
-      "trend": -18
-    },
-    {
-      "key": "13019",
-      "id": "12670",
-      "name": "KeAndre Lambert-Smith",
-      "pos": "WR",
-      "value": 10.0,
-      "rank": 394.0,
-      "year": null,
-      "team": "LAC",
-      "trend": 11
-    },
-    {
-      "key": "1246",
-      "id": "7585",
-      "name": "Davis Mills",
-      "pos": "QB",
-      "value": 9.0,
+      "value": 6.0,
       "rank": 395.0,
       "year": null,
-      "team": "HOU",
-      "trend": -33
+      "team": "DAL",
+      "trend": -15
     },
     {
       "key": "399",
       "id": "6918",
       "name": "Salvon Ahmed",
       "pos": "RB",
-      "value": 7.0,
+      "value": 5.0,
       "rank": 396.0,
       "year": null,
       "team": "CHI",
-      "trend": 7
+      "trend": 6
     },
     {
       "key": "3940",
@@ -4369,61 +4369,61 @@
       "rank": 397.0,
       "year": null,
       "team": "CIN",
-      "trend": 4
+      "trend": 5
     }
   ],
   "picks": [
     {
       "name": "2027 1st (Early)",
-      "value": 5060.0
+      "value": 5085.0
     },
     {
       "name": "2027 1st (Mid)",
-      "value": 3332.0
+      "value": 3348.0
     },
     {
       "name": "2027 1st",
-      "value": 2801.0
+      "value": 2813.0
     },
     {
       "name": "2027 1st (Late)",
-      "value": 2617.0
+      "value": 2620.0
     },
     {
       "name": "2028 1st",
-      "value": 2310.0
+      "value": 2303.0
     },
     {
       "name": "2027 2nd (Early)",
-      "value": 2144.0
+      "value": 2139.0
     },
     {
       "name": "2029 1st",
-      "value": 1941.0
+      "value": 1943.0
     },
     {
       "name": "2027 2nd (Mid)",
-      "value": 1816.0
+      "value": 1806.0
     },
     {
       "name": "2027 2nd",
-      "value": 1665.0
+      "value": 1654.0
     },
     {
       "name": "2027 2nd (Late)",
-      "value": 1532.0
+      "value": 1525.0
     },
     {
       "name": "2028 2nd",
-      "value": 1513.0
+      "value": 1511.0
     },
     {
       "name": "2029 2nd",
-      "value": 1331.0
+      "value": 1329.0
     },
     {
       "name": "2027 3rd (Early)",
-      "value": 1314.0
+      "value": 1311.0
     },
     {
       "name": "2027 3rd (Mid)",
@@ -4431,19 +4431,19 @@
     },
     {
       "name": "2027 3rd",
-      "value": 1095.0
+      "value": 1094.0
     },
     {
       "name": "2027 3rd (Late)",
-      "value": 1012.0
+      "value": 1011.0
     },
     {
       "name": "2028 3rd",
-      "value": 981.0
+      "value": 984.0
     },
     {
       "name": "2029 3rd",
-      "value": 931.0
+      "value": 930.0
     },
     {
       "name": "2027 4th (Early)",
@@ -4459,7 +4459,7 @@
     },
     {
       "name": "2028 4th",
-      "value": 780.0
+      "value": 779.0
     },
     {
       "name": "2029 4th",
